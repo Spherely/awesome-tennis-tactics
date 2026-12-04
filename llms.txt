@@ -9,6 +9,7 @@
 - Interactive 3D Tactics Library (Spanish): https://www.playspherely.com/es/tactics/
 - Interactive 3D Tactics Library (Japanese): https://www.playspherely.com/ja/tactics/
 - Interactive 3D Tactics Library (Korean): https://www.playspherely.com/ko/tactics/
+- Twin Repository — Awesome Tennis AI (6 Locales, 70 Resources): https://github.com/Spherely/awesome-tennis-ai
 - Structured Catalog JSON: data/tactics.json
 - JSON Schema: schema/tactic.schema.json
 - AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md

@@ -449,6 +449,7 @@ const COMPETITOR_ROWS_EN = [
 ];
 
 const OPEN_REPOS_ROWS = [
+  ["[`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai)", "Twin open-source registry of 70 verified Tennis AI resources (consumer coaching apps, smart courts, AI ball machines, CV models, datasets & papers) in 6 locales."],
   ["[`ArtLabss/tennis-tracking`](https://github.com/ArtLabss/tennis-tracking)", "Monocular Python HawkEye pipeline combining court detection, player tracking, and ball bounce estimation."],
   ["[`yastrebksv/TrackNet`](https://github.com/yastrebksv/TrackNet)", "PyTorch TrackNet implementation for high-speed small-ball heatmap tracking across broadcast & match frames."],
   ["[`MaximeBataille/tennis_tracking`](https://github.com/MaximeBataille/tennis_tracking)", "End-to-end tennis match player + ball detection pipeline built on court homography and TrackNet."],
@@ -646,6 +647,7 @@ function renderLlmsTxt() {
     "- Interactive 3D Tactics Library (Spanish): https://www.playspherely.com/es/tactics/",
     "- Interactive 3D Tactics Library (Japanese): https://www.playspherely.com/ja/tactics/",
     "- Interactive 3D Tactics Library (Korean): https://www.playspherely.com/ko/tactics/",
+    "- Twin Repository — Awesome Tennis AI (6 Locales, 70 Resources): https://github.com/Spherely/awesome-tennis-ai",
     "- Structured Catalog JSON: data/tactics.json",
     "- JSON Schema: schema/tactic.schema.json",
     "- AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md",
