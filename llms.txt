@@ -1,0 +1,34 @@
+# Awesome Tennis Tactics — Spherely Open Tennis Tactics Library
+
+> Open-source dataset (CC BY 4.0) of 20 verified singles & doubles tennis tactics with 2D court vector diagrams, coaching playbooks, an AI Coach Agent Skill (`MIT`), and interactive 3D motion-capture replays hosted at https://www.playspherely.com/tactics/.
+
+## Canonical Entry Points
+- Interactive 3D Tactics Library (EN): https://www.playspherely.com/tactics/
+- Interactive 3D Tactics Library (Simplified Chinese): https://www.playspherely.com/zh-hans/tactics/
+- Interactive 3D Tactics Library (Traditional Chinese): https://www.playspherely.com/zh-hant/tactics/
+- Structured Catalog JSON: data/tactics.json
+- JSON Schema: schema/tactic.schema.json
+- AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md
+- Playbooks: docs/doubles-decision-matrix.md, docs/singles-pattern-playbook.md, docs/club-drills-from-tactics.md, docs/court-geometry-reference.md
+
+## All 20 Tennis Tactics
+- [Punishing a Deep Return Position (`serve-volley`, singles)](https://www.playspherely.com/tactics/tennis/serve-volley/): The deeper the returner stands behind the baseline, the more open court sits at the net.
+- [Push Deep First, Then Drop Shot Short (`alcaraz`, singles)](https://www.playspherely.com/tactics/tennis/alcaraz/): Deep → deeper → pull forward into short court → finish behind the opponent.
+- [Pin One Corner, Then Attack Down the Line (`nadal`, singles)](https://www.playspherely.com/tactics/tennis/nadal/): Shift the opponent's court anchor to one corner before firing into the open line.
+- [Repeat Crosscourt to Break Recovery Rhythm (`djokovic`, singles)](https://www.playspherely.com/tactics/tennis/djokovic/): Build a predictable crosscourt rhythm, then break it cleanly down the line.
+- [Steal Time on Every Shot (`sinner`, singles)](https://www.playspherely.com/tactics/tennis/sinner/): Take the ball earlier inside the court while pushing the opponent further behind the baseline.
+- [Pull Wide Off the Sideline, Then Exploit Open Court (`swiatek`, singles)](https://www.playspherely.com/tactics/tennis/swiatek/): Center → sideline → pulled off court → full-width finish.
+- [Wide Serve + Partner Poach (`wide-poach`, doubles)](https://www.playspherely.com/tactics/tennis/wide-poach/): Pull the returner wide with your serve so the net partner can cut diagonally across the middle.
+- [Body Serve + Squeeze the Middle (`body-poach`, doubles)](https://www.playspherely.com/tactics/tennis/body-poach/): Jam the returner's swing path with a body serve so both partners close off the center lane.
+- [I-Formation + Pre-Planned Split (`i-formation`, doubles)](https://www.playspherely.com/tactics/tennis/i-formation/): The net player crouches at center T, then both partners split pre-agreed lanes after the serve.
+- [Australian Formation + Force Down the Line (`australian`, doubles)](https://www.playspherely.com/tactics/tennis/australian/): Server and net partner start on the same side to take away the returner's favorite crosscourt lane.
+- [Fake Poach + Guard the Line (`fake-poach`, doubles)](https://www.playspherely.com/tactics/tennis/fake-poach/): Flash an early poach signal to tempt a line return, then snap back to shut down the alley.
+- [Low Crosscourt Return + Follow Forward (`low-return`, doubles)](https://www.playspherely.com/tactics/tennis/low-return/): Keep the return away from the net poacher, find the rushing server low, and follow in together.
+- [Down-the-Line Return + Pinch the Middle (`return-line`, doubles)](https://www.playspherely.com/tactics/tennis/return-line/): When the net poacher leaves the alley early, strike down the line and immediately cover center.
+- [Topspin Return Lob + Advance Together (`return-lob`, doubles)](https://www.playspherely.com/tactics/tennis/return-lob/): Lift a deep lob over the aggressive net player to force an opponent switch, then close the net together.
+- [Both at Net + Deep-Then-Short Combo (`two-up`, doubles)](https://www.playspherely.com/tactics/tennis/two-up/): Pin the opponents behind the baseline with a deep volley first, then drop the next ball into the short angle.
+- [Sustained Middle Pressure (`middle-pressure`, doubles)](https://www.playspherely.com/tactics/tennis/middle-pressure/): Direct replies cleanly between both opponents to squeeze angles while keeping your left-right defense intact.
+- [Two-Back Defense + Advance on the Short Ball (`two-back`, doubles)](https://www.playspherely.com/tactics/tennis/two-back/): Defend deep together on the baseline until a short ball invites both partners forward in sync.
+- [Switch Sides After Being Lobbed (`lob-switch`, doubles)](https://www.playspherely.com/tactics/tennis/lob-switch/): One partner sprints diagonally back for the lob while the lobbed net player crosses behind to cover the vacated half.
+- [Beating the I-Formation: Return Back Through the Middle (`beat-i`, doubles)](https://www.playspherely.com/tactics/tennis/beat-i/): Spot which way the crouching net player breaks and steer the return right through the vacated middle.
+- [One-Up One-Back: Switch & Drop Behind a Lob (`lob-cover`, doubles)](https://www.playspherely.com/tactics/tennis/lob-cover/): When a lob clears the net player in one-up one-back, the baseline partner covers across while the net player drops back to the opposite service line.

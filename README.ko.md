@@ -46,12 +46,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **단식** · 3 샷 · 7.69초 — 리터너가 베이스라인 뒤로 깊게 설수록 네트 앞 오픈 코트가 넓어집니다.
 
-- **사용 타이밍**: Your opponent stands unusually deep on return, leaving wide space forward after your serve.
+- **사용 타이밍**: 상대가 베이스라인 뒤로 지나치게 물러서 리턴해 서브 직후 앞공간이 넓게 비어 있을 때.
 - **샷 시퀀스**:
-  1. **Serve and Move Forward** — Hit a legal diagonal serve while Red returns 4–5m behind the baseline; Blue advances immediately toward the service line.
-  2. **Absorb the Return** — Return lands toward Blue's middle; Blue adjusts footwork into the volley while Red tries to recover centrally.
-  3. **Short-Angle Volley** — Angled volley into the opposite forecourt forces Red to sprint diagonally from deep behind the baseline.
-- **실전 유의사항**: This is a positioning model; serve quality and the actual incoming return determine whether rushing the net is safe.
+  1. **서브 후 전진** — 대각선 서브를 넣고 레드가 베이스라인 뒤 4~5m에서 리턴하는 동안 블루가 서비스라인 쪽으로 빠르게 전진합니다.
+  2. **첫 리턴 처리** — 리턴이 블루의 중앙 쪽으로 오면 블루는 발리 스텝을 맞추고 레드는 중앙 복귀를 시도합니다.
+  3. **짧은 각도 발리** — 반대편 앞코트로 짧은 각도의 발리를 찔러 깊게 물러난 레드에게 긴 대각선 스프린트를 강요합니다.
+- **실전 유의사항**: 포지셔닝 모델이므로 실제 네트 대시 여부는 서브 구질과 상대 리턴의 질에 따라 판단해야 합니다.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/serve-volley/)**
 
@@ -63,14 +63,14 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **단식** · 5 샷 · 12.64초 — 깊은 톱스핀으로 상대를 뒤로 밀어낸 뒤 앞 공간에 드롭샷을 떨어뜨립니다.
 
-- **사용 타이밍**: Repeated deep balls push the opponent well behind the baseline, opening the forecourt. You arrive balanced on the incoming ball and can still cover the next reply after dropping short.
+- **사용 타이밍**: 연속된 깊은 스트로크로 상대를 베이스라인 뒤로 밀어내 앞공간이 열렸을 때. 균형 잡힌 자세로 공을 맞이해 드롭샷 이후 다음 공까지 커버할 여유가 있을 때.
 - **샷 시퀀스**:
-  1. **Heavy Depth to Backhand** — Deep topspin lands near the backhand baseline; Red steps back behind the line while Blue recovers centrally.
-  2. **Opponent Reply** — Ball returns near Blue's middle; Blue prepares on balance while Red tries to recover.
-  3. **Second Deep Push** — A second ball lands even closer to the baseline, pushing Red further back as Blue steps inside the court.
-  4. **Defended Reply** — Red hits back from deep behind the baseline, leaving the front court unguarded.
-  5. **Disguised Drop Shot** — From the same preparation, Blue drops short to the open side, forcing Red into a long diagonal sprint.
-- **실전 유의사항**: Earn space with depth first; never force a drop shot when jammed or off balance. Adjust your follow-up position based on the opponent's actual reply rather than rushing blindly.
+  1. **백핸드 쪽 깊은 압박** — 깊은 톱스핀이 백핸드 베이스라인 근처에 떨어지며 레드는 뒤로 물러나고 블루는 중앙을 잡습니다.
+  2. **상대 리턴** — 공이 블루 중앙으로 오자 블루는 균형을 유지해 다음 샷을 준비합니다.
+  3. **두 번째 깊은 푸시** — 라인 가까이 더 깊게 밀어 넣어 레드를 더 뒤로 쫓고 블루는 코트 안으로 진입합니다.
+  4. **수비적 리턴** — 레드가 베이스라인 한참 뒤에서 넘기면서 앞 코트가 텅 비게 됩니다.
+  5. **모션 속인 드롭샷** — 같은 준비 동작에서 반대편 앞공간에 드롭샷을 떨어뜨려 레드의 긴 대각선 질주를 유도합니다.
+- **실전 유의사항**: 반드시 깊은 공으로 먼저 공간을 만든 뒤 구사하며, 밀리거나 중심이 무너진 상태에서는 드롭샷을 피하세요. 무작정 전진하지 말고 상대의 실제 리턴 궤적을 보고 후속 위치를 조절하세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/alcaraz/)**
 
@@ -82,16 +82,16 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **단식** · 7 샷 · 17.66초 — 포핸드 인사이드아웃으로 한쪽을 고정한 뒤 비어 있는 직선 코스로 공격합니다.
 
-- **사용 타이밍**: Incoming ball gives you time to run around to your inside-out forehand and pressure one side. The opponent's recovery clearly biases the backhand corner, exposing the opposite sideline.
+- **사용 타이밍**: 돌아서서 인사이드아웃 포핸드를 칠 시간이 있어 한쪽 코스를 집중 압박할 수 있을 때. 상대의 리커버리가 백핸드 코너 쪽으로 쏠려 반대편 직선 라인이 열렸을 때.
 - **샷 시퀀스**:
-  1. **Run-Around Inside-Out** — Blue steps left to hit an inside-out forehand crosscourt, pulling Red toward the backhand corner.
-  2. **Opponent Reply** — Ball returns toward middle; Red attempts to recover toward center.
-  3. **Repeat Corner Pressure** — Another heavy inside-out forehand forces Red to reverse back into the same corner.
-  4. **Opponent Reply** — Red is stretched again and struggles to reclaim central court.
-  5. **Lock the Position** — A third ball into the same corner pins Red's stance further off-center.
-  6. **Late Partial Recovery** — Red takes only half a step back toward center, still shaded toward the backhand side.
-  7. **Inside-In Line Strike** — Blue accelerates inside-in down the open left line, forcing Red to sprint across the entire baseline.
-- **실전 유의사항**: Running around your backhand exposes your own wide forehand side—judge ball quality and recover quickly. Choose a balanced ball for the down-the-line change and keep margin inside the lines.
+  1. **돌아서서 인사이드아웃** — 블루가 왼쪽으로 돌아 인사이드아웃 포핸드를 쳐 레드를 백핸드 코너로 끌어냅니다.
+  2. **상대 리턴** — 공이 중앙으로 돌아오며 레드는 코트 중앙 복귀를 시도합니다.
+  3. **같은 코너 반복 압박** — 무거운 인사이드아웃 포핸드를 한 번 더 구사해 레드를 같은 코너로 되돌립니다.
+  4. **상대 리턴** — 레드가 다시 밀리며 중앙 자리를 되찾기 어려워집니다.
+  5. **포지션 고정** — 세 번째 공까지 같은 코너를 노려 레드의 스탠스를 바깥쪽에 묶습니다.
+  6. **늦은 반쪽 리커버리** — 레드가 중앙 쪽으로 반 걸음만 움직이며 백핸드 쪽 치우침이 남습니다.
+  7. **인사이드인 다운더라인 마무리** — 블루가 비어 있는 왼쪽 직선으로 강하게 찔러 레드가 코트 끝까지 뛰게 만듭니다.
+- **실전 유의사항**: 백핸드 쪽으로 돌아서면 자신의 넓은 포핸드 공간이 비므로 타구 후 빠르게 중앙으로 복귀해야 합니다. 다운더라인 전환은 중심이 안정된 공으로 시도하고 사이드라인 여유를 두세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/nadal/)**
 
@@ -103,16 +103,16 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **단식** · 7 샷 · 17.77초 — 일정한 크로스 랠리로 예측을 유도한 뒤 직선 전환으로 타이밍을 빼앗습니다.
 
-- **사용 타이밍**: Your backhand crosscourt rally is steady enough to repeatedly drive balls deep into the same zone. You spot the opponent cheating early toward center after each shot, opening the line.
+- **사용 타이밍**: 백핸드 크로스 랠리를 같은 깊은 구역에 꾸준히 보낼 수 있는 안정감이 있을 때. 상대가 타구 직후마다 미리 중앙으로 움직이며 직선 코스를 비우는 습관이 보일 때.
 - **샷 시퀀스**:
-  1. **Deep Backhand Crosscourt** — Blue establishes a steady deep backhand crosscourt and recovers one step toward center.
-  2. **Opponent Reply** — Red answers crosscourt and begins standard recovery toward the middle.
-  3. **Repeat the Crosscourt** — Same direction and tempo lock both players into a predictable crosscourt exchange.
-  4. **Opponent Reply** — Red continues recovering automatically toward the middle after contact.
-  5. **Lock the Expectation** — A third crosscourt deepens Red's habit of anticipating another diagonal ball.
-  6. **Early Recovery Tell** — Red takes an early step toward the middle, exposing the backhand line.
-  7. **Backhand Line Strike** — With identical preparation, Blue redirects sharply down the line as Red freezes on the wrong foot.
-- **실전 유의사항**: Changing direction requires solid balance, clean contact out in front, and safe net/sideline margin. Read the opponent's actual recovery trigger instead of forcing the line change after a fixed shot count.
+  1. **깊은 백핸드 크로스** — 블루가 안정적인 깊은 백핸드 크로스를 보내고 중앙으로 한 발 복귀합니다.
+  2. **상대 리턴** — 레드가 크로스로 받아치며 일반적인 중앙 복귀를 시작합니다.
+  3. **크로스 리듬 반복** — 같은 방향과 템포를 반복해 예측 가능한 대각선 랠리를 굳힙니다.
+  4. **상대 리턴** — 레드는 타구 후 관성적으로 중앙 복귀 동작을 이어갑니다.
+  5. **기대감 고정** — 세 번째 크로스가 들어가며 레드는 다음 공도 대각선일 것이라 확신합니다.
+  6. **이른 복귀 신호** — 레드가 중앙으로 한 발 먼저 움직여 백핸드 직선 통로가 열립니다.
+  7. **백핸드 다운더라인 공격** — 동일한 준비 동작에서 직선으로 날카롭게 꺾어 상대의 역동작을 유도합니다.
+- **실전 유의사항**: 방향 전환에는 탄탄한 균형, 앞쪽 임팩트, 네트/라인 여유가 반드시 필요합니다. 정해진 샷 횟수에 집착하지 말고 상대의 실제 리커버리 출발을 보고 전환하세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/djokovic/)**
 
@@ -124,12 +124,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 7.51초 — 와이드 서브로 리터너를 바깥으로 끌어내고 네트 파트너가 중앙을 가로질러 발리합니다.
 
-- **사용 타이밍**: The returner favors crosscourt returns and your wide serve reliably pulls them off the court.
+- **사용 타이밍**: 리터너가 크로스 리턴을 선호하고 와이드 서브로 상대를 코트 밖으로 끌어낼 수 있을 때.
 - **샷 시퀀스**:
-  1. **Wide Serve** — A serves wide into the diagonal box while net partner C watches the returner's contact.
-  2. **C Cuts Diagonally** — C poaches across the middle while A slides laterally to cover the left sideline left by C.
-  3. **Angled Volley to Open Forecourt** — With the returner still pinned deep, C volleys into the open short angle while A guards behind.
-- **실전 유의사항**: Once the net partner poaches, the server must slide across to cover the vacated sideline against a down-the-line reply.
+  1. **와이드 서브** — A가 서비스 박스 바깥쪽으로 서브를 넣고 네트 파트너 C가 리터너의 임팩트를 주시합니다.
+  2. **C의 대각선 포치** — C가 중앙을 가로질러 포치하는 동안 A는 옆으로 이동해 C가 비운 왼쪽 직선을 커버합니다.
+  3. **오픈 앞코트 앵글 발리** — 리터너가 아직 뒤쪽에 묶여 있는 틈에 C가 짧은 각도로 발리를 마무리합니다.
+- **실전 유의사항**: 네트 파트너가 포치로 움직이면 서버는 반드시 비워진 직선 알리 쪽으로 슬라이드해 커버해야 합니다.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/wide-poach/)**
 
@@ -141,12 +141,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 7.55초 — 몸쪽 서브로 스윙 공간을 줄여 두 선수가 함께 중앙 코스를 차단합니다.
 
-- **사용 타이밍**: The returner uses a big backswing and struggles when jammed by a serve into the body.
+- **사용 타이밍**: 리터너의 테이크백이 커서 몸쪽 서브에 스윙이 쉽게 막힐 때.
 - **샷 시퀀스**:
-  1. **Body Serve** — A serves directly at the returner's hip/body while C stays low and balanced at the net.
-  2. **Middle Volley Intercept** — C steps from the left to cut off the jammed middle reply while A holds the right lane without switching early.
-  3. **Finish Into Open Space** — C punches the volley into the open space ahead of the returner and resets left while A tracks forward.
-- **실전 유의사항**: A short, weak body serve invites an aggressive swing; the net player should stay still until contact so they don't tip their move.
+  1. **바디 서브** — A가 리터너의 몸쪽을 향해 서브를 넣고 C는 네트 앞에서 낮은 자세로 균형을 잡습니다.
+  2. **중앙 발리 차단** — C가 왼쪽에서 들어와 막힌 중앙 리턴을 끊어내고 A는 먼저 교차하지 않고 오른쪽을 지킵니다.
+  3. **오픈 공간 마무리** — C가 리터너 앞쪽 빈 공간으로 발리를 보내고 왼쪽으로 재정비하며 A가 전진합니다.
+- **실전 유의사항**: 짧고 약한 바디 서브는 역공을 당하기 쉽습니다. 전위는 임팩트 순간까지 움직이지 말아야 합니다.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/body-poach/)**
 
@@ -158,12 +158,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 7.51초 — 네트 플레이어가 중앙에 낮게 웅크린 뒤 서브 후 약속된 좌우 코스를 분담합니다.
 
-- **사용 타이밍**: The returner is too comfortable against standard doubles positioning and you can signal moves beforehand.
+- **사용 타이밍**: 상대가 일반적인 복식 포메이션에 너무 익숙해져 사전 사인으로 움직임을 맞출 수 있을 때.
 - **샷 시퀀스**:
-  1. **Center Serve Over Low Partner** — C crouches low in the middle out of the serve path as A serves diagonally.
-  2. **Pre-Planned Left Coverage** — C breaks left to take the left half while A covers the right side and deep lane behind.
-  3. **Short-Angle Finish** — Holding the left lane, C punches a volley into the open short angle as A maintains lateral spacing.
-- **실전 유의사항**: The net player must stay low below the serve trajectory and both partners must never cover the same side.
+  1. **낮은 파트너 위로 중앙 서브** — C가 서브 경로를 피해 중앙에 낮게 웅크린 상태에서 A가 대각선 서브를 넣습니다.
+  2. **사전 약속된 왼쪽 커버** — C가 왼쪽으로 움직여 왼쪽 반 코트를 맡고 A는 오른쪽과 후방을 커버합니다.
+  3. **짧은 각도 마무리 발리** — 왼쪽 레인을 지킨 C가 열린 짧은 각도로 발리를 찌르고 A는 좌우 간격을 유지합니다.
+- **실전 유의사항**: 네트 파트너는 서브 궤적 아래로 낮게 웅크려야 하며 두 사람이 같은 방향을 커버해서는 안 됩니다.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/i-formation/)**
 
@@ -175,13 +175,13 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 4 샷 · 8.29초 — 서버와 파트너가 같은 쪽에 서서 상대가 선호하는 크로스 리턴을 차단합니다.
 
-- **사용 타이밍**: The opponent hits steady crosscourt returns but lacks comfort redirecting down the line.
+- **사용 타이밍**: 상대의 크로스 리턴은 안정적이지만 직선(다운더라인) 리턴에는 부담을 느낄 때.
 - **샷 시퀀스**:
-  1. **Same-Side Serve Setup** — C starts on the same side as server A; A immediately moves left after contact.
-  2. **Cover the Line Return** — A intercepts the forced down-the-line return on the left while C pinches toward center.
-  3. **Test Crosscourt vs Net** — A sends a crosscourt ball toward D at net while C stays ready on the right side.
-  4. **Net Volley Reply** — D volleys back toward A's side, requiring both sides to adjust for the next exchange.
-- **실전 유의사항**: The server must sprint across immediately after serving to cover the exposed down-the-line alley.
+  1. **같은 편 포메이션 서브** — C가 서버 A와 같은 편에 서서 출발하고 A는 서브 직후 즉시 왼쪽으로 이동합니다.
+  2. **유도된 직선 리턴 수비** — A가 왼쪽으로 들어오는 직선 리턴을 처리하고 C는 중앙 쪽으로 좁혀 들어갑니다.
+  3. **네트 앞 D를 향한 크로스 시험** — A가 네트 앞 D 쪽으로 크로스 볼을 보내고 C는 오른쪽에서 다음 공을 대비합니다.
+  4. **네트 발리 응수 대비** — D가 A 쪽으로 발리를 되돌리며 양 팀 모두 다음 랠리를 위해 위치를 재조정합니다.
+- **실전 유의사항**: 서버는 서브 임팩트 직후 곧바로 반대쪽으로 뛰어 비어 있는 직선 알리를 반드시 커버해야 합니다.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/australian/)**
 
@@ -193,12 +193,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 6.81초 — 네트 파트너를 피해 들어오는 서버 발밑으로 낮게 리턴하고 함께 전진합니다.
 
-- **사용 타이밍**: Facing a serve-and-volleyer when the net partner has not sealed the crosscourt return lane.
+- **사용 타이밍**: 서브 앤 발리어를 상대로 상대 전위가 크로스 리턴 코스를 완전히 막지 못했을 때.
 - **샷 시퀀스**:
-  1. **Crosscourt to the Server** — A steers the return past net player D toward incoming server B as C steps up the left lane.
-  2. **Absorb the First Volley** — A handles B's reply on the right while C guards the left and center without crossing lanes.
-  3. **Drive Through the Middle** — With both opponents up at net, A drives the reply firmly deep between them while C covers the open side.
-- **실전 유의사항**: A crosscourt return does not guarantee a low volley—watch the server's contact and split-step before closing in.
+  1. **서버 발밑으로 낮은 크로스** — A가 네트 앞 D를 피해 들어오는 서버 B 쪽으로 낮게 리턴하고 C는 왼쪽 레인을 따라 전진합니다.
+  2. **첫 발리 받아내기** — A가 오른쪽에서 B의 리턴을 처리하고 C는 레인을 넘지 않은 채 왼쪽과 중앙을 지킵니다.
+  3. **중앙 돌파 드라이브** — 두 상대가 모두 전진해 있는 틈을 타 A가 두 선수 사이 깊숙이 공을 보냅니다.
+- **실전 유의사항**: 크로스 리턴이 항상 낮은 발리를 보장하진 않으므로 전진 전 서버의 임팩트를 보고 스플릿 스텝을 맞추세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/low-return/)**
 
@@ -210,12 +210,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 7.16초 — 네트에 바짝 붙은 전위 키를 넘기는 깊은 로브로 포지션 교체를 강제하고 함께 전진합니다.
 
-- **사용 타이밍**: The opposing net player crowds the net tightly, leaving high space overhead for a deep lob.
+- **사용 타이밍**: 상대 네트 플레이어가 네트에 바짝 붙어 있어 머리 위로 넘길 로브 공간이 충분할 때.
 - **샷 시퀀스**:
-  1. **Lob Over the Net Player** — B scrambles across to chase the lob as D switches back; A and C advance together once the ball clears.
-  2. **Step In on the Defensive Reply** — A meets the scrambled reply inside the court while C covers left and center.
-  3. **Short-Angle Volley Finish** — Before B can recover forward, A punches a volley into the open short angle in front of them.
-- **실전 유의사항**: A short or low lob will be put away with an overhead—confirm the ball clears the net player before moving forward.
+  1. **전위 머리 위 로브** — B가 로브를 쫓아가고 D가 스위치해 물러나는 사이 A와 C가 함께 네트로 전진합니다.
+  2. **수비 리턴 압박** — 어렵게 넘어온 공을 A가 코트 안에서 받아치고 C는 왼쪽과 중앙을 커버합니다.
+  3. **짧은 각도 발리 마무리** — B가 앞으로 복귀하기 전에 A가 앞쪽 열린 짧은 각도로 발리를 꽂아 넣습니다.
+- **실전 유의사항**: 짧거나 낮은 로브는 스매시로 연결되므로 공이 전위 키를 확실히 넘긴 것을 보고 함께 전진하세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/return-lob/)**
 
@@ -227,12 +227,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 6.59초 — 깊은 발리로 상대를 베이스라인에 묶은 뒤 다음 발리를 짧은 각도로 떨어뜨립니다.
 
-- **사용 타이밍**: Your pair holds both spots at the net while the opponents remain pinned near the baseline.
+- **사용 타이밍**: 우리 팀 두 명 모두 네트에 자리 잡았고 상대가 베이스라인 뒤쪽에 묶여 있을 때.
 - **샷 시퀀스**:
-  1. **Deep Pinning Volley** — A punches a deep volley to hold the opponents back as C slides gently toward center.
-  2. **Partner Covers Middle Reply** — C handles the middle reply on their side while A protects the opposite half.
-  3. **Short-Angle Putaway** — With the opponents still stuck deep, C angles the next volley softly into the open forecourt.
-- **실전 유의사항**: Avoid crowding right on top of the net together—stay alert for lobs and protect the center gap.
+  1. **상대를 묶는 깊은 발리** — A가 깊은 발리로 상대를 뒤쪽에 고정하고 C는 부드럽게 중앙 쪽으로 좁혀줍니다.
+  2. **파트너의 중앙 볼 처리** — C가 자기 쪽으로 온 중앙 공을 안정적으로 처리하고 A는 반대쪽을 지킵니다.
+  3. **짧은 각도 마무리** — 상대가 여전히 뒤에 있는 틈을 타 C가 다음 발리를 앞쪽 짧은 각도로 떨어뜨립니다.
+- **실전 유의사항**: 두 선수가 동시에 네트에 너무 바짝 붙지 말고 로브와 두 사람 사이 중앙 빈틈을 늘 경계하세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/two-up/)**
 
@@ -244,12 +244,12 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 > **복식** · 3 샷 · 7.06초 — 전위가 움직이는 방향을 읽고 비워진 중앙으로 리턴을 보냅니다.
 
-- **사용 타이밍**: Against an I-formation where the net player visibly commits toward one sideline after the serve.
+- **사용 타이밍**: 상대의 I 포메이션 전위가 서브 후 한쪽 사이드라인으로 움직이는 방향이 뚜렷할 때.
 - **샷 시퀀스**:
-  1. **Drive Into the Vacated Middle** — With D committing wide, A sends the return past D's reach so deep server B has to play from the center.
-  2. **Partner Closes on the High Reply** — Spotting a lifted reply from B, C steps forward to intercept while A watches for a lob.
-  3. **Angled Putaway** — With D still pinned on the far side, C volleys into the open short angle ahead of B.
-- **실전 유의사항**: If the net player holds the middle instead of breaking wide, adjust to the open wing rather than hitting mechanically.
+  1. **비워진 중앙으로 리턴** — D가 바깥으로 움직이자 A가 손이 닿지 않는 중앙으로 공을 보내 서버 B가 중앙에서 치게 만듭니다.
+  2. **뜬 공에 파트너 전진 차단** — B의 리턴이 살짝 뜨자 C가 앞으로 치고 나가 가로채고 A는 로브를 경계합니다.
+  3. **빈 공간 앵글 발리 마무리** — D가 반대쪽 사이드에 묶여 있는 사이 C가 B 앞쪽 짧은 각도로 발리를 꽂습니다.
+- **실전 유의사항**: 전위가 옆으로 빠지지 않고 중앙에 머무른다면 기계적으로 중앙을 노리지 말고 열린 측면을 공략하세요.
 
 **[👉 3D 인터랙티브 리플레이 보기 →](https://www.playspherely.com/tactics/tennis/beat-i/)**
 

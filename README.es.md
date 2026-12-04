@@ -46,12 +46,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Individual** · 3 golpes · 7.69s — Cuanto más atrás resta el rival, mayor espacio libre queda en la red.
 
-- **Cuándo usarlo**: Your opponent stands unusually deep on return, leaving wide space forward after your serve.
+- **Cuándo usarlo**: El rival se coloca muy retrasado al resto, dejando mucho espacio libre hacia adelante tras tu saque.
 - **Secuencia de golpes**:
-  1. **Serve and Move Forward** — Hit a legal diagonal serve while Red returns 4–5m behind the baseline; Blue advances immediately toward the service line.
-  2. **Absorb the Return** — Return lands toward Blue's middle; Blue adjusts footwork into the volley while Red tries to recover centrally.
-  3. **Short-Angle Volley** — Angled volley into the opposite forecourt forces Red to sprint diagonally from deep behind the baseline.
-- **Límites y precauciones**: This is a positioning model; serve quality and the actual incoming return determine whether rushing the net is safe.
+  1. **Saquear y Avanzar** — Saque diagonal legal mientras el Rojo resta a 4–5m detrás de la línea de fondo; el Azul avanza hacia la línea de saque.
+  2. **Absorber el Resto** — El resto vuelve al centro del Azul, que ajusta los pies para la volea mientras el Rojo intenta recuperar el centro.
+  3. **Volea en Ángulo Corto** — Volea angular al cuadro opuesto, obligando al Rojo a esprintar en diagonal desde muy atrás.
+- **Límites y precauciones**: Es un modelo posicional; la calidad del saque y el resto real determinan si subir a la red es seguro.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/serve-volley/)**
 
@@ -63,14 +63,14 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Individual** · 5 golpes · 12.64s — Profundo → más profundo → atraer a la red con dejada → definir detrás del rival.
 
-- **Cuándo usarlo**: Repeated deep balls push the opponent well behind the baseline, opening the forecourt. You arrive balanced on the incoming ball and can still cover the next reply after dropping short.
+- **Cuándo usarlo**: Las bolas profundas repetidas empujan al rival detrás de la línea de fondo, abriendo la zona delantera. Llegas equilibrado a la bola y puedes cubrir la siguiente respuesta tras tirar la dejada.
 - **Secuencia de golpes**:
-  1. **Heavy Depth to Backhand** — Deep topspin lands near the backhand baseline; Red steps back behind the line while Blue recovers centrally.
-  2. **Opponent Reply** — Ball returns near Blue's middle; Blue prepares on balance while Red tries to recover.
-  3. **Second Deep Push** — A second ball lands even closer to the baseline, pushing Red further back as Blue steps inside the court.
-  4. **Defended Reply** — Red hits back from deep behind the baseline, leaving the front court unguarded.
-  5. **Disguised Drop Shot** — From the same preparation, Blue drops short to the open side, forcing Red into a long diagonal sprint.
-- **Límites y precauciones**: Earn space with depth first; never force a drop shot when jammed or off balance. Adjust your follow-up position based on the opponent's actual reply rather than rushing blindly.
+  1. **Profundidad Pesada al Revés** — Liftado profundo al revés; el Rojo retrocede detrás de la línea y el Azul recupera el centro.
+  2. **Respuesta del Rival** — La bola regresa al centro del Azul, que prepara equilibrado mientras el Rojo vuelve al medio.
+  3. **Segundo Empuje Profundo** — Una segunda bola cae aún más cerca de la línea de fondo, echando atrás al Rojo y adelantando al Azul.
+  4. **Resto Defensivo** — El Rojo devuelve desde muy atrás de la línea, dejando descubierta la parte delantera.
+  5. **Dejada Disfrazada** — Con la misma preparación, el Azul suelta una dejada al lado libre obligando al Rojo a un largo sprint.
+- **Límites y precauciones**: Gana espacio con profundidad primero; nunca fuerces una dejada apurado o sin equilibrio. Ajusta tu siguiente posición según la respuesta real del rival en lugar de correr sin leer la jugada.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/alcaraz/)**
 
@@ -82,16 +82,16 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Individual** · 7 golpes · 17.66s — Desplaza el anclaje del rival a un lado antes de acelerar al pasillo libre.
 
-- **Cuándo usarlo**: Incoming ball gives you time to run around to your inside-out forehand and pressure one side. The opponent's recovery clearly biases the backhand corner, exposing the opposite sideline.
+- **Cuándo usarlo**: La bola entrante te da tiempo para invertirte de derecha (inside-out) y castigar un solo lado. La recuperación del rival queda claramente cargada hacia su revés, abriendo el pasillo paralelo.
 - **Secuencia de golpes**:
-  1. **Run-Around Inside-Out** — Blue steps left to hit an inside-out forehand crosscourt, pulling Red toward the backhand corner.
-  2. **Opponent Reply** — Ball returns toward middle; Red attempts to recover toward center.
-  3. **Repeat Corner Pressure** — Another heavy inside-out forehand forces Red to reverse back into the same corner.
-  4. **Opponent Reply** — Red is stretched again and struggles to reclaim central court.
-  5. **Lock the Position** — A third ball into the same corner pins Red's stance further off-center.
-  6. **Late Partial Recovery** — Red takes only half a step back toward center, still shaded toward the backhand side.
-  7. **Inside-In Line Strike** — Blue accelerates inside-in down the open left line, forcing Red to sprint across the entire baseline.
-- **Límites y precauciones**: Running around your backhand exposes your own wide forehand side—judge ball quality and recover quickly. Choose a balanced ball for the down-the-line change and keep margin inside the lines.
+  1. **Derecha Invertida Cruzada** — El Azul se mueve a la izquierda para golpear inside-out cruzado y abrir al Rojo.
+  2. **Respuesta del Rival** — La bola vuelve hacia el medio y el Rojo intenta recuperar el centro.
+  3. **Repetir Presión a la Esquina** — Otra derecha invertida pesada obliga al Rojo a volver corriendo al mismo rincón.
+  4. **Respuesta del Rival** — El Rojo vuelve a ser estirado y no logra retomar el centro de la pista.
+  5. **Fijar la Posición** — Una tercera bola al mismo ángulo fija al Rojo aún más descentrado.
+  6. **Recuperación Tardía y Parcial** — El Rojo solo da medio paso hacia el centro, aún volcado sobre el revés.
+  7. **Ataque Inside-In al Paralelo** — El Azul acelera al pasillo izquierdo libre, obligando al Rojo a cruzar toda la línea.
+- **Límites y precauciones**: Invertirse deja abierto tu propio lado derecho: valora la calidad de tu golpe y recupera rápido. Elige una bola equilibrada para el cambio al paralelo y deja margen respecto a las líneas.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/nadal/)**
 
@@ -103,16 +103,16 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Individual** · 7 golpes · 17.77s — Crea una expectativa cruzada predecible y rómpela limpiamente al paralelo.
 
-- **Cuándo usarlo**: Your backhand crosscourt rally is steady enough to repeatedly drive balls deep into the same zone. You spot the opponent cheating early toward center after each shot, opening the line.
+- **Cuándo usarlo**: Tu revés cruzado es lo bastante sólido como para mantener la bola profunda en la misma zona. Detectas que el rival se anticipa volviendo al centro demasiado pronto tras cada golpe.
 - **Secuencia de golpes**:
-  1. **Deep Backhand Crosscourt** — Blue establishes a steady deep backhand crosscourt and recovers one step toward center.
-  2. **Opponent Reply** — Red answers crosscourt and begins standard recovery toward the middle.
-  3. **Repeat the Crosscourt** — Same direction and tempo lock both players into a predictable crosscourt exchange.
-  4. **Opponent Reply** — Red continues recovering automatically toward the middle after contact.
-  5. **Lock the Expectation** — A third crosscourt deepens Red's habit of anticipating another diagonal ball.
-  6. **Early Recovery Tell** — Red takes an early step toward the middle, exposing the backhand line.
-  7. **Backhand Line Strike** — With identical preparation, Blue redirects sharply down the line as Red freezes on the wrong foot.
-- **Límites y precauciones**: Changing direction requires solid balance, clean contact out in front, and safe net/sideline margin. Read the opponent's actual recovery trigger instead of forcing the line change after a fixed shot count.
+  1. **Revés Cruzado Profundo** — El Azul establece un revés cruzado profundo estable y recupera un paso hacia el centro.
+  2. **Respuesta del Rival** — El Rojo responde cruzado e inicia su recuperación habitual hacia el medio.
+  3. **Repetir el Cruzado** — La misma dirección y ritmo fijan un intercambio diagonal predecible.
+  4. **Respuesta del Rival** — El Rojo sigue recuperando automáticamente hacia el centro tras golpear.
+  5. **Fijar la Expectativa** — Un tercer cruzado refuerza el hábito del Rojo de anticipar otra bola diagonal.
+  6. **Señal de Recuperación Prematura** — El Rojo adelanta un paso al centro, dejando libre el pasillo paralelo de revés.
+  7. **Ataque Paralelo de Revés** — Con idéntica preparación, el Azul redirige limpio al paralelo y clava al Rojo a contrapié.
+- **Límites y precauciones**: Cambiar de dirección exige buen equilibrio, impacto delante y margen seguro sobre red y línea. Lee el movimiento real del oponente en lugar de forzar el cambio tras un número fijo de golpes.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/djokovic/)**
 
@@ -124,12 +124,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 7.51s — Saca abierto para estirar al restador mientras tu compañero corta por el medio.
 
-- **Cuándo usarlo**: The returner favors crosscourt returns and your wide serve reliably pulls them off the court.
+- **Cuándo usarlo**: El restador prefiere el resto cruzado y tu saque abierto logra sacarlo fuera de pista.
 - **Secuencia de golpes**:
-  1. **Wide Serve** — A serves wide into the diagonal box while net partner C watches the returner's contact.
-  2. **C Cuts Diagonally** — C poaches across the middle while A slides laterally to cover the left sideline left by C.
-  3. **Angled Volley to Open Forecourt** — With the returner still pinned deep, C volleys into the open short angle while A guards behind.
-- **Límites y precauciones**: Once the net partner poaches, the server must slide across to cover the vacated sideline against a down-the-line reply.
+  1. **Saque Abierto** — A saca abierto al cuadro diagonal mientras C en la red lee el impacto del restador.
+  2. **C Corta en Diagonal** — C cruza el centro y A se desplaza lateralmente para cubrir la línea izquierda dejada por C.
+  3. **Volea Angular al Hueco Delantero** — Con el restador aún lejos atrás, C volea al ángulo corto libre mientras A protege detrás.
+- **Límites y precauciones**: En cuanto el compañero cruza, el sacador debe deslizarse para cubrir el pasillo paralelo libre.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/wide-poach/)**
 
@@ -141,12 +141,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 7.55s — Encoge el swing del restador con un saque al cuerpo y bloquea el pasillo central.
 
-- **Cuándo usarlo**: The returner uses a big backswing and struggles when jammed by a serve into the body.
+- **Cuándo usarlo**: El restador prepara muy amplio el golpe y sufre cuando el saque va directo al cuerpo.
 - **Secuencia de golpes**:
-  1. **Body Serve** — A serves directly at the returner's hip/body while C stays low and balanced at the net.
-  2. **Middle Volley Intercept** — C steps from the left to cut off the jammed middle reply while A holds the right lane without switching early.
-  3. **Finish Into Open Space** — C punches the volley into the open space ahead of the returner and resets left while A tracks forward.
-- **Límites y precauciones**: A short, weak body serve invites an aggressive swing; the net player should stay still until contact so they don't tip their move.
+  1. **Saque al Cuerpo** — A saca directo al cuerpo del restador mientras C espera bajo y equilibrado en la red.
+  2. **Interceptar en el Centro** — C cierra desde la izquierda la bola encogida al centro mientras A aguanta su lado derecho sin cambiar antes.
+  3. **Definir al Espacio Abierto** — C volea al hueco frente al restador y vuelve a izquierda mientras A acompaña hacia adelante.
+- **Límites y precauciones**: Un saque corto y flojo al cuerpo invita a atacar; el de la red debe quedar quieto hasta el impacto.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/body-poach/)**
 
@@ -158,12 +158,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 7.51s — El jugador de red se agacha en el centro y ambos dividen lados tras el saque.
 
-- **Cuándo usarlo**: The returner is too comfortable against standard doubles positioning and you can signal moves beforehand.
+- **Cuándo usarlo**: El restador está demasiado cómodo ante la posición estándar y podéis pactar señales antes de sacar.
 - **Secuencia de golpes**:
-  1. **Center Serve Over Low Partner** — C crouches low in the middle out of the serve path as A serves diagonally.
-  2. **Pre-Planned Left Coverage** — C breaks left to take the left half while A covers the right side and deep lane behind.
-  3. **Short-Angle Finish** — Holding the left lane, C punches a volley into the open short angle as A maintains lateral spacing.
-- **Límites y precauciones**: The net player must stay low below the serve trajectory and both partners must never cover the same side.
+  1. **Saque al Centro sobre Compañero Agachado** — C se agacha bajo en el medio fuera de la línea de saque mientras A saca diagonal.
+  2. **Cobertura Izquierda Pactada** — C rompe hacia la izquierda para tomar ese lado y A cubre el pasillo derecho y el fondo.
+  3. **Definición en Ángulo Corto** — Manteniendo su lado izquierdo, C volea al ángulo corto libre mientras A guarda distancia lateral.
+- **Límites y precauciones**: El jugador de red debe agacharse bajo la trayectoria del saque y nunca cubrir ambos el mismo lado.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/i-formation/)**
 
@@ -175,13 +175,13 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 4 golpes · 8.29s — Servidor y compañero arrancan en el mismo lado para quitar el resto cruzado.
 
-- **Cuándo usarlo**: The opponent hits steady crosscourt returns but lacks comfort redirecting down the line.
+- **Cuándo usarlo**: El rival resta muy seguro en cruzado pero sufre al tener que dirigir el golpe por el paralelo.
 - **Secuencia de golpes**:
-  1. **Same-Side Serve Setup** — C starts on the same side as server A; A immediately moves left after contact.
-  2. **Cover the Line Return** — A intercepts the forced down-the-line return on the left while C pinches toward center.
-  3. **Test Crosscourt vs Net** — A sends a crosscourt ball toward D at net while C stays ready on the right side.
-  4. **Net Volley Reply** — D volleys back toward A's side, requiring both sides to adjust for the next exchange.
-- **Límites y precauciones**: The server must sprint across immediately after serving to cover the exposed down-the-line alley.
+  1. **Inicio en el Mismo Lado** — C arranca en el mismo lado que A; tras golpear, A se mueve inmediatamente a la izquierda.
+  2. **Cubrir el Resto al Paralelo** — A intercepta a la izquierda el resto forzado al paralelo mientras C cierra hacia el centro.
+  3. **Probar Cruzado sobre la Red Rival** — A envía una bola cruzada hacia D en la red mientras C queda preparado en la derecha.
+  4. **Respuesta de Volea en Red** — D volea de vuelta hacia el lado de A, obligando a ambas parejas a reajustarse.
+- **Límites y precauciones**: El sacador debe esprintar de inmediato hacia el lado opuesto para tapar el pasillo paralelo descubierto.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/australian/)**
 
@@ -193,12 +193,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 6.81s — Pasa lejos del jugador de red hacia los pies del sacador y avanza junto a tu pareja.
 
-- **Cuándo usarlo**: Facing a serve-and-volleyer when the net partner has not sealed the crosscourt return lane.
+- **Cuándo usarlo**: Ante un jugador de saque y volea cuando su compañero en la red no ha sellado el ángulo cruzado.
 - **Secuencia de golpes**:
-  1. **Crosscourt to the Server** — A steers the return past net player D toward incoming server B as C steps up the left lane.
-  2. **Absorb the First Volley** — A handles B's reply on the right while C guards the left and center without crossing lanes.
-  3. **Drive Through the Middle** — With both opponents up at net, A drives the reply firmly deep between them while C covers the open side.
-- **Límites y precauciones**: A crosscourt return does not guarantee a low volley—watch the server's contact and split-step before closing in.
+  1. **Cruzado Bajo hacia el Sacador** — A evita a D dirigiendo el resto al sacador B que sube, mientras C avanza por el pasillo izquierdo.
+  2. **Absorber la Primera Volea** — A controla la volea de B por derecha mientras C protege izquierda y centro sin invadir carriles.
+  3. **Pasar Firme por el Centro** — Con ambos rivales en la red, A pasa profundo entre los dos mientras C cubre el lado libre.
+- **Límites y precauciones**: Un resto cruzado no garantiza una volea baja: observa el impacto del sacador y haz split-step antes de cerrar.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/low-return/)**
 
@@ -210,12 +210,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 7.16s — Supera al jugador de red con un globo profundo y sube en paralelo una vez pase la bola.
 
-- **Cuándo usarlo**: The opposing net player crowds the net tightly, leaving high space overhead for a deep lob.
+- **Cuándo usarlo**: El jugador de red rival se pega demasiado a la cinta, dejando espacio arriba para un globo profundo.
 - **Secuencia de golpes**:
-  1. **Lob Over the Net Player** — B scrambles across to chase the lob as D switches back; A and C advance together once the ball clears.
-  2. **Step In on the Defensive Reply** — A meets the scrambled reply inside the court while C covers left and center.
-  3. **Short-Angle Volley Finish** — Before B can recover forward, A punches a volley into the open short angle in front of them.
-- **Límites y precauciones**: A short or low lob will be put away with an overhead—confirm the ball clears the net player before moving forward.
+  1. **Globo sobre el Jugador de Red** — B corre en diagonal tras el globo y D cambia hacia atrás; A y C suben juntos al pasar la bola.
+  2. **Entrar en Pista ante la Defensa** — A golpea dentro de pista la respuesta apurada mientras C cubre izquierda y centro.
+  3. **Volea en Ángulo Corto** — Antes de que B pueda volver adelante, A define al ángulo corto libre frente a él.
+- **Límites y precauciones**: Un globo corto o bajo acaba en remate: confirma que supera al jugador de red antes de subir juntos.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/return-lob/)**
 
@@ -227,12 +227,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 6.59s — Mantén atrás a los rivales con una volea profunda y define al ángulo corto siguiente.
 
-- **Cuándo usarlo**: Your pair holds both spots at the net while the opponents remain pinned near the baseline.
+- **Cuándo usarlo**: Tu pareja domina ambas posiciones en la red mientras los rivales siguen clavados en el fondo.
 - **Secuencia de golpes**:
-  1. **Deep Pinning Volley** — A punches a deep volley to hold the opponents back as C slides gently toward center.
-  2. **Partner Covers Middle Reply** — C handles the middle reply on their side while A protects the opposite half.
-  3. **Short-Angle Putaway** — With the opponents still stuck deep, C angles the next volley softly into the open forecourt.
-- **Límites y precauciones**: Avoid crowding right on top of the net together—stay alert for lobs and protect the center gap.
+  1. **Volea Profunda de Fijación** — A volea profundo para mantener atrás al rival mientras C desliza suave hacia el centro.
+  2. **El Compañero Cubre el Centro** — C resuelve la bola al medio de su lado mientras A protege la otra mitad.
+  3. **Definición en Ángulo Corto** — Con los rivales aún en el fondo, C coloca suavemente la siguiente volea al ángulo corto.
+- **Límites y precauciones**: Evitad pegaros juntos a la cinta: vigilad el globo y cerrad el pasillo entre ambos.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/two-up/)**
 
@@ -244,12 +244,12 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 > **Dobles** · 3 golpes · 7.06s — Lee hacia dónde rompe el jugador de red y envía el resto por el centro libre.
 
-- **Cuándo usarlo**: Against an I-formation where the net player visibly commits toward one sideline after the serve.
+- **Cuándo usarlo**: Frente a una formación en I donde el jugador de red rompe claramente hacia una banda tras el saque.
 - **Secuencia de golpes**:
-  1. **Drive Into the Vacated Middle** — With D committing wide, A sends the return past D's reach so deep server B has to play from the center.
-  2. **Partner Closes on the High Reply** — Spotting a lifted reply from B, C steps forward to intercept while A watches for a lob.
-  3. **Angled Putaway** — With D still pinned on the far side, C volleys into the open short angle ahead of B.
-- **Límites y precauciones**: If the net player holds the middle instead of breaking wide, adjust to the open wing rather than hitting mechanically.
+  1. **Atacar el Centro Libre** — Al abrirse D, A pasa el resto fuera de su alcance obligando a B a jugar desde el centro.
+  2. **El Compañero Cierra sobre Bola Alta** — Al ver una respuesta elevada de B, C avanza para interceptar mientras A vigila el globo.
+  3. **Definición Angular** — Con D aún fijado en la banda opuesta, C volea al ángulo corto delante de B.
+- **Límites y precauciones**: Si el jugador de red aguanta el centro en lugar de abrirse, ajústate al lado libre sin golpear mecánico.
 
 **[👉 Abrir Repetición 3D Interactiva →](https://www.playspherely.com/tactics/tennis/beat-i/)**
 

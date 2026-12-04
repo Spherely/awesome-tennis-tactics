@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { EXTRA_TACTIC_LOCALES, README_META } from "./translations-i18n.mjs";
+import { FEATURED_FULL_LOCALES } from "./translations-featured-i18n.mjs";
 
 const repoRoot = path.resolve(import.meta.url.replace("file://", ""), "..", "..");
 const catalog = JSON.parse(fs.readFileSync(path.join(repoRoot, "data", "tactics.json"), "utf8"));
@@ -470,13 +471,14 @@ function getTacticText(tactic, lang) {
     return tactic.locales[lang];
   }
   const extra = EXTRA_TACTIC_LOCALES[tactic.slug]?.[lang];
+  const full = FEATURED_FULL_LOCALES[tactic.slug]?.[lang];
   const baseEn = tactic.locales.en;
   return {
     title: extra?.title || baseEn.title,
     summary: extra?.summary || baseEn.summary,
-    whenToUse: baseEn.whenToUse,
-    cautions: baseEn.cautions,
-    steps: baseEn.steps,
+    whenToUse: full?.whenToUse || baseEn.whenToUse,
+    cautions: full?.cautions || baseEn.cautions,
+    steps: full?.steps || baseEn.steps,
   };
 }
 
@@ -631,9 +633,37 @@ function renderReadme(meta) {
   return lines.join("\n");
 }
 
+function renderLlmsTxt() {
+  const lines = [
+    "# Awesome Tennis Tactics — Spherely Open Tennis Tactics Library",
+    "",
+    "> Open-source dataset (CC BY 4.0) of 20 verified singles & doubles tennis tactics with 2D court vector diagrams, coaching playbooks, an AI Coach Agent Skill (`MIT`), and interactive 3D motion-capture replays hosted at https://www.playspherely.com/tactics/.",
+    "",
+    "## Canonical Entry Points",
+    "- Interactive 3D Tactics Library (EN): https://www.playspherely.com/tactics/",
+    "- Interactive 3D Tactics Library (Simplified Chinese): https://www.playspherely.com/zh-hans/tactics/",
+    "- Interactive 3D Tactics Library (Traditional Chinese): https://www.playspherely.com/zh-hant/tactics/",
+    "- Structured Catalog JSON: data/tactics.json",
+    "- JSON Schema: schema/tactic.schema.json",
+    "- AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md",
+    "- Playbooks: docs/doubles-decision-matrix.md, docs/singles-pattern-playbook.md, docs/club-drills-from-tactics.md, docs/court-geometry-reference.md",
+    "",
+    "## All 20 Tennis Tactics",
+  ];
+  for (const t of catalog.tactics) {
+    lines.push(
+      `- [${t.locales.en.title} (\`${t.slug}\`, ${t.mode})](${t.webUrl.en}): ${t.locales.en.summary}`
+    );
+  }
+  lines.push("");
+  return lines.join("\n");
+}
+
 for (const meta of README_META) {
   const md = renderReadme(meta);
   fs.writeFileSync(path.join(repoRoot, meta.file), md, "utf8");
 }
 
-console.log(`Generated ${README_META.length} README files cleanly.`);
+fs.writeFileSync(path.join(repoRoot, "llms.txt"), renderLlmsTxt(), "utf8");
+
+console.log(`Generated ${README_META.length} README files and llms.txt cleanly.`);
