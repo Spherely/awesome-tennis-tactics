@@ -257,9 +257,9 @@ const COPY = {
       ["フットワーク理解", "文字シーケンス", "60fps 3Dモーション＋コマ送り", "自身の試合映像で実行確認"],
       ["カメラ視点", "俯瞰固定", "俯瞰 / ベースライン / 全体 切替", "スマホ1台の試合撮影映像"],
       ["フィードバック", "オープンJSONデータ", "試合シチュエーション比較", "AIラリー自動編集 ＋ AIフォーム診断"],
-      ["利用条件", "オープンソース（CC BY 4.0）", "ブラウザで無料（登録不要）", "[Spherelyアプリをダウンロード](https://www.playspherely.com/download/)"],
+      ["利用条件", "オープンソース（CC BY 4.0）", "ブラウザで無料（登録不要）", "[Spherelyアプリをダウンロード](https://www.playspherely.com/download/?lang=ja)"],
     ],
-    ctaBannerLine: "**[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/tactics/)**",
+    ctaBannerLine: "**[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/ja/tactics/)**",
     navHeading: "クイックナビゲーション",
     navItems: [
       ["#featured-tactics", "注目12戦術カード（SVG図解プレビュー）"],
@@ -285,7 +285,7 @@ const COPY = {
     cautionLabel: "注意点・前提条件",
     replayLinkText: "👉 3Dインタラクティブ再生を開く →",
     allHeading: "全20戦術パターン一覧",
-    allIntro: "構造化データは `data/tactics.json` に収録されています。検索対応の3D版は **[playspherely.com/tactics/](https://www.playspherely.com/tactics/)** から利用できます。",
+    allIntro: "構造化データは `data/tactics.json` に収録されています。検索対応の3D版は **[playspherely.com/ja/tactics/](https://www.playspherely.com/ja/tactics/)** から利用できます。",
     allCols: ["#", "戦術パターン", "種目", "カテゴリ", "球数", "要点", "3D再生"],
     skillHeading: "プレイブック＆AIコーチ Agent Skill",
     skillBody:
@@ -303,7 +303,7 @@ const COPY = {
     ],
     contribHeading: "戦術コントリビュート",
     contribBody: "**[Submit a Tennis Tactic Issue](.github/ISSUE_TEMPLATE/submit-tactic.yml)** または PR（`CONTRIBUTING.md`）から新しい戦術を提案できます。",
-    footerNote: "Maintained by [Spherely](https://www.playspherely.com/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
+    footerNote: "Maintained by [Spherely](https://www.playspherely.com/ja/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
   },
   es: {
     title: "Awesome Tennis Tactics",
@@ -322,9 +322,9 @@ const COPY = {
       ["Movimiento y ritmo", "Secuencia en texto", "Captura 3D a 60fps paso a paso", "Tus propios vídeos reales de partido"],
       ["Ángulos de cámara", "Vista cenital fija", "Vistas General / Fondo / Cenital", "Grabación con un solo teléfono"],
       ["Análisis práctico", "Dataset JSON CC BY 4.0", "Comparar patrones antes de jugar", "Edición automática de rallies + Coach IA"],
-      ["Acceso", "Código y datos abiertos", "Gratis en la web sin registro", "[Descargar Spherely App](https://www.playspherely.com/download/)"],
+      ["Acceso", "Código y datos abiertos", "Gratis en la web sin registro", "[Descargar Spherely App](https://www.playspherely.com/download/?lang=es)"],
     ],
-    ctaBannerLine: "**[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/tactics/)**",
+    ctaBannerLine: "**[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/es/tactics/)**",
     navHeading: "Navegación Rápida",
     navItems: [
       ["#featured-tactics", "12 Tarjetas Destacadas con Diagramas SVG"],
@@ -350,7 +350,7 @@ const COPY = {
     cautionLabel: "Límites y precauciones",
     replayLinkText: "👉 Abrir Repetición 3D Interactiva →",
     allHeading: "Directorio Completo de los 20 Patrones",
-    allIntro: "Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[playspherely.com/tactics/](https://www.playspherely.com/tactics/)**.",
+    allIntro: "Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[playspherely.com/es/tactics/](https://www.playspherely.com/es/tactics/)**.",
     allCols: ["#", "Patrón", "Modalidad", "Categoría", "Golpes", "Idea clave", "Vista 3D"],
     skillHeading: "Manuales Tácticos y Agent Skill",
     skillBody:
@@ -368,7 +368,7 @@ const COPY = {
     ],
     contribHeading: "Cómo Contribuir",
     contribBody: "Propón nuevos patrones mediante el **[formulario Issue](.github/ISSUE_TEMPLATE/submit-tactic.yml)** o un Pull Request (`CONTRIBUTING.md`).",
-    footerNote: "Mantenido por [Spherely](https://www.playspherely.com/) · Datos y Guías: CC BY 4.0 · Scripts y Skill: MIT",
+    footerNote: "Mantenido por [Spherely](https://www.playspherely.com/es/) · Datos y Guías: CC BY 4.0 · Scripts y Skill: MIT",
   },
   ko: {
     title: "Awesome Tennis Tactics",
@@ -433,7 +433,7 @@ const COPY = {
     ],
     contribHeading: "전술 기여하기",
     contribBody: "**[전술 제안 Issue 양식](.github/ISSUE_TEMPLATE/submit-tactic.yml)** 또는 Pull Request(`CONTRIBUTING.md`)로 새로운 전술을 제안해 주세요.",
-    footerNote: "Maintained by [Spherely](https://www.playspherely.com/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
+    footerNote: "Maintained by [Spherely](https://www.playspherely.com/ja/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
   },
 };
 
@@ -643,6 +643,8 @@ function renderLlmsTxt() {
     "- Interactive 3D Tactics Library (EN): https://www.playspherely.com/tactics/",
     "- Interactive 3D Tactics Library (Simplified Chinese): https://www.playspherely.com/zh-hans/tactics/",
     "- Interactive 3D Tactics Library (Traditional Chinese): https://www.playspherely.com/zh-hant/tactics/",
+    "- Interactive 3D Tactics Library (Spanish): https://www.playspherely.com/es/tactics/",
+    "- Interactive 3D Tactics Library (Japanese): https://www.playspherely.com/ja/tactics/",
     "- Structured Catalog JSON: data/tactics.json",
     "- JSON Schema: schema/tactic.schema.json",
     "- AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md",

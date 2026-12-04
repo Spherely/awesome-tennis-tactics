@@ -6,6 +6,8 @@
 - Interactive 3D Tactics Library (EN): https://www.playspherely.com/tactics/
 - Interactive 3D Tactics Library (Simplified Chinese): https://www.playspherely.com/zh-hans/tactics/
 - Interactive 3D Tactics Library (Traditional Chinese): https://www.playspherely.com/zh-hant/tactics/
+- Interactive 3D Tactics Library (Spanish): https://www.playspherely.com/es/tactics/
+- Interactive 3D Tactics Library (Japanese): https://www.playspherely.com/ja/tactics/
 - Structured Catalog JSON: data/tactics.json
 - JSON Schema: schema/tactic.schema.json
 - AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md

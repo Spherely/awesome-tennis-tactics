@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.playspherely.com/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Abrir Tablero Táctico 3D en Spherely" width="100%" /></a>
+<a href="https://www.playspherely.com/es/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Abrir Tablero Táctico 3D en Spherely" width="100%" /></a>
 
 # Awesome Tennis Tactics
 
@@ -10,7 +10,7 @@ Biblioteca abierta de 20 patrones tácticos de tenis (individual y dobles) con d
 
 ![20 Patrones-Individual y Dobles](https://img.shields.io/badge/20%20Patrones-Individual%20y%20Dobles-2563eb?style=flat-square) ![Repetición 3D-playspherely.com](https://img.shields.io/badge/Repetici%C3%B3n%203D-playspherely.com-0f766e?style=flat-square) ![Agent Skill-Incluido](https://img.shields.io/badge/Agent%20Skill-Incluido-7c3aed?style=flat-square) ![Licencia-CC BY 4.0 / MIT](https://img.shields.io/badge/Licencia-CC%20BY%204.0%20%2F%20MIT-334155?style=flat-square)
 
-**[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/tactics/)**
+**[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/es/tactics/)**
 
 </div>
 
@@ -24,7 +24,7 @@ Biblioteca abierta de 20 patrones tácticos de tenis (individual y dobles) con d
 | Movimiento y ritmo | Secuencia en texto | Captura 3D a 60fps paso a paso | Tus propios vídeos reales de partido |
 | Ángulos de cámara | Vista cenital fija | Vistas General / Fondo / Cenital | Grabación con un solo teléfono |
 | Análisis práctico | Dataset JSON CC BY 4.0 | Comparar patrones antes de jugar | Edición automática de rallies + Coach IA |
-| Acceso | Código y datos abiertos | Gratis en la web sin registro | [Descargar Spherely App](https://www.playspherely.com/download/) |
+| Acceso | Código y datos abiertos | Gratis en la web sin registro | [Descargar Spherely App](https://www.playspherely.com/download/?lang=es) |
 
 ## Navegación Rápida
 
@@ -259,7 +259,7 @@ Mostramos 12 patrones destacados con diagrama SVG para mantener la lectura ágil
 
 <h2 id="all-20-tactics">Directorio Completo de los 20 Patrones</h2>
 
-Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[playspherely.com/tactics/](https://www.playspherely.com/tactics/)**.
+Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[playspherely.com/es/tactics/](https://www.playspherely.com/es/tactics/)**.
 
 | # | Patrón | Modalidad | Categoría | Golpes | Idea clave | Vista 3D |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -284,7 +284,7 @@ Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[pl
 | 19 | **Cómo Romper la Formación en I: Resto al Centro** (`beat-i`) | Dobles | Red y Defensa en Dobles (6) | 3 | Lee hacia dónde rompe el jugador de red y envía el resto por el centro libre. | [3D →](https://www.playspherely.com/tactics/tennis/beat-i/) |
 | 20 | **Uno Arriba Uno Atrás: Cambio y Repliegue ante Globo** (`lob-cover`) | Dobles | Red y Defensa en Dobles (6) | 3 | El fondo cruza por el globo y el jugador de red retrocede a la línea de saque opuesta. | [3D →](https://www.playspherely.com/tactics/tennis/lob-cover/) |
 
-> **[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/tactics/)**
+> **[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/es/tactics/)**
 
 ---
 
@@ -340,4 +340,4 @@ Propón nuevos patrones mediante el **[formulario Issue](.github/ISSUE_TEMPLATE/
 
 ---
 
-<div align="center"><sub>Mantenido por [Spherely](https://www.playspherely.com/) · Datos y Guías: CC BY 4.0 · Scripts y Skill: MIT</sub></div>
+<div align="center"><sub>Mantenido por [Spherely](https://www.playspherely.com/es/) · Datos y Guías: CC BY 4.0 · Scripts y Skill: MIT</sub></div>

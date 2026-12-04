@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.playspherely.com/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Spherely 3D戦術ボードを開く" width="100%" /></a>
+<a href="https://www.playspherely.com/ja/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Spherely 3D戦術ボードを開く" width="100%" /></a>
 
 # Awesome Tennis Tactics（オープンテニス戦術ライブラリ）
 
@@ -10,7 +10,7 @@
 
 ![20 パターン-シングルス＆ダブルス](https://img.shields.io/badge/20%20%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3-%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%B9%EF%BC%86%E3%83%80%E3%83%96%E3%83%AB%E3%82%B9-2563eb?style=flat-square) ![3D 再生-playspherely.com](https://img.shields.io/badge/3D%20%E5%86%8D%E7%94%9F-playspherely.com-0f766e?style=flat-square) ![Agent Skill-収録済み](https://img.shields.io/badge/Agent%20Skill-%E5%8F%8E%E9%8C%B2%E6%B8%88%E3%81%BF-7c3aed?style=flat-square) ![ライセンス-CC BY 4.0 / MIT](https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC%20BY%204.0%20%2F%20MIT-334155?style=flat-square)
 
-**[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/tactics/)**
+**[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/ja/tactics/)**
 
 </div>
 
@@ -24,7 +24,7 @@
 | フットワーク理解 | 文字シーケンス | 60fps 3Dモーション＋コマ送り | 自身の試合映像で実行確認 |
 | カメラ視点 | 俯瞰固定 | 俯瞰 / ベースライン / 全体 切替 | スマホ1台の試合撮影映像 |
 | フィードバック | オープンJSONデータ | 試合シチュエーション比較 | AIラリー自動編集 ＋ AIフォーム診断 |
-| 利用条件 | オープンソース（CC BY 4.0） | ブラウザで無料（登録不要） | [Spherelyアプリをダウンロード](https://www.playspherely.com/download/) |
+| 利用条件 | オープンソース（CC BY 4.0） | ブラウザで無料（登録不要） | [Spherelyアプリをダウンロード](https://www.playspherely.com/download/?lang=ja) |
 
 ## クイックナビゲーション
 
@@ -259,7 +259,7 @@
 
 <h2 id="all-20-tactics">全20戦術パターン一覧</h2>
 
-構造化データは `data/tactics.json` に収録されています。検索対応の3D版は **[playspherely.com/tactics/](https://www.playspherely.com/tactics/)** から利用できます。
+構造化データは `data/tactics.json` に収録されています。検索対応の3D版は **[playspherely.com/ja/tactics/](https://www.playspherely.com/ja/tactics/)** から利用できます。
 
 | # | 戦術パターン | 種目 | カテゴリ | 球数 | 要点 | 3D再生 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -284,7 +284,7 @@
 | 19 | **Iフォーメーション攻略：空いたセンター返し** (`beat-i`) | ダブルス | ダブルス・ネット＆守備（6種） | 3 | 前衛が動いた逆のオープンセンターを突き、前衛のカバー範囲を外す。 | [3D →](https://www.playspherely.com/tactics/tennis/beat-i/) |
 | 20 | **雁行陣：ロブを越された後のスイッチ退避** (`lob-cover`) | ダブルス | ダブルス・ネット＆守備（6種） | 3 | 後衛がロブを追う間に前衛は反対側サービスラインへ下がりギャップを閉じる。 | [3D →](https://www.playspherely.com/tactics/tennis/lob-cover/) |
 
-> **[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/tactics/)**
+> **[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/ja/tactics/)**
 
 ---
 
@@ -340,4 +340,4 @@
 
 ---
 
-<div align="center"><sub>Maintained by [Spherely](https://www.playspherely.com/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT</sub></div>
+<div align="center"><sub>Maintained by [Spherely](https://www.playspherely.com/ja/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT</sub></div>
