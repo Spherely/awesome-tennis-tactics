@@ -1,0 +1,196 @@
+{
+  "id": "library-i-formation",
+  "slug": "i-formation",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-serving",
+  "shotsCount": 3,
+  "durationSec": 7.51,
+  "diagramSvg": "assets/diagrams/i-formation.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/i-formation/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/i-formation/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/i-formation/"
+  },
+  "locales": {
+    "en": {
+      "title": "I-Formation + Pre-Planned Split",
+      "summary": "The net player crouches at center T, then both partners split pre-agreed lanes after the serve.",
+      "whenToUse": [
+        "The returner is too comfortable against standard doubles positioning and you can signal moves beforehand."
+      ],
+      "cautions": [
+        "The net player must stay low below the serve trajectory and both partners must never cover the same side."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Center Serve Over Low Partner",
+          "description": "C crouches low in the middle out of the serve path as A serves diagonally."
+        },
+        {
+          "shot": 2,
+          "title": "Pre-Planned Left Coverage",
+          "description": "C breaks left to take the left half while A covers the right side and deep lane behind."
+        },
+        {
+          "shot": 3,
+          "title": "Short-Angle Finish",
+          "description": "Holding the left lane, C punches a volley into the open short angle as A maintains lateral spacing."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "I 字阵型 + 约定分边",
+      "summary": "网前人居中蹲守，发球后按约定分边。",
+      "whenToUse": [
+        "接发人已适应常规站位，两人能提前约定移动方向。"
+      ],
+      "cautions": [
+        "网前人起身和移动要避开发球线路，不能两人同时守同一侧。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "中路发球",
+          "description": "C 以低姿态避开球路，A 发向对角发球区。"
+        },
+        {
+          "shot": 2,
+          "title": "按约定守左侧",
+          "description": "C 封左半场，A 守右侧和身后空间。"
+        },
+        {
+          "shot": 3,
+          "title": "截击打开短角",
+          "description": "C 守住约定的左侧后加速截向开放短角，A 在右侧补位并保留横向间距。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "I 字陣型 + 約定分邊",
+      "summary": "網前人居中蹲守，發球後依約定分邊。",
+      "whenToUse": [
+        "接發人已適應常規站位，兩人能提前約定移動方向。"
+      ],
+      "cautions": [
+        "網前人起身與移動要避開發球線路，不能兩人同時守同一側。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "中路發球",
+          "description": "C 以低姿態避開球路，A 發向對角發球區。"
+        },
+        {
+          "shot": 2,
+          "title": "依約定守左側",
+          "description": "C 封左半場，A 守右側與身後空間。"
+        },
+        {
+          "shot": 3,
+          "title": "截擊打開短角",
+          "description": "C 守住約定的左側後加速截向開放短角，A 在右側補位並保留橫向間距。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 0.7,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": 0,
+          "y": 3.5
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "serve",
+        "target": {
+          "x": -1.6039999999999999,
+          "y": -5.5
+        },
+        "recovery": {
+          "A": {
+            "x": 2.2,
+            "y": 9
+          },
+          "C": {
+            "x": -1.8,
+            "y": 3
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": -2.6,
+          "y": 2.3000000000000007
+        },
+        "recovery": {
+          "A": {
+            "x": 2.2,
+            "y": 7
+          },
+          "B": {
+            "x": -2,
+            "y": -11.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -5.00033,
+          "y": -3.0000400000000003
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 5
+          },
+          "C": {
+            "x": -2,
+            "y": 2.2
+          }
+        }
+      }
+    ]
+  }
+}

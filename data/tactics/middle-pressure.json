@@ -1,0 +1,200 @@
+{
+  "id": "library-middle-pressure",
+  "slug": "middle-pressure",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-net-defense",
+  "shotsCount": 3,
+  "durationSec": 5.54,
+  "diagramSvg": "assets/diagrams/middle-pressure.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/middle-pressure/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/middle-pressure/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/middle-pressure/"
+  },
+  "locales": {
+    "en": {
+      "title": "Sustained Middle Pressure",
+      "summary": "Direct replies cleanly between both opponents to squeeze angles while keeping your left-right defense intact.",
+      "whenToUse": [
+        "Both opponents are at the net or their middle communication looks hesitant."
+      ],
+      "cautions": [
+        "The middle is not unguarded—floating balls high or soft will still be volleyed away, so keep outer lanes protected."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Topspin Through the Middle",
+          "description": "A sends a heavy ball between B and D while C recovers toward center without surrendering the left lane."
+        },
+        {
+          "shot": 2,
+          "title": "Partner Stabilizes the Reply",
+          "description": "C absorbs the reply and A recovers cleanly rather than rushing alone."
+        },
+        {
+          "shot": 3,
+          "title": "Repeat Center Pressure",
+          "description": "C directs another ball into the middle seam while A guards the right half for the next shot."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "连续压中路",
+      "summary": "连续向两人之间回球，保持左右防守，等待更好的进攻机会。",
+      "whenToUse": [
+        "对手双上网，或两人中间的沟通不稳定。"
+      ],
+      "cautions": [
+        "中路并非无人防守；回球过软或过高仍会被截击，两人要留住左右底线通道。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "上旋送向中路",
+          "description": "A 把球送向两人之间，B 仍可横移截击；C 向中央恢复但保留左侧间距。"
+        },
+        {
+          "shot": 2,
+          "title": "搭档稳住来球",
+          "description": "C 接球，A 随球恢复，不独自冲网。"
+        },
+        {
+          "shot": 3,
+          "title": "继续回向中间",
+          "description": "C 再把球送向中间，A 留住右半场并准备下一拍；这段展示持续组织，不保证直接得分。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "連續壓中路",
+      "summary": "連續向兩人之間回球，保持左右防守，等待更好的進攻機會。",
+      "whenToUse": [
+        "對手雙上網，或兩人中間的溝通不穩定。"
+      ],
+      "cautions": [
+        "中路並非無人防守；回球過軟或過高仍會被截擊，兩人要留住左右底線通道。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "上旋送向中路",
+          "description": "A 把球送向兩人之間，B 仍可橫移截擊；C 向中央恢復但保留左側間距。"
+        },
+        {
+          "shot": 2,
+          "title": "搭檔穩住來球",
+          "description": "C 接球，A 隨球恢復，不獨自衝網。"
+        },
+        {
+          "shot": 3,
+          "title": "繼續回向中間",
+          "description": "C 再把球送向中間，A 留住右半場並準備下一拍；這段展示持續組織，不保證直接得分。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -2,
+          "y": -3
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -0.3999999999999999,
+          "y": -3.5
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 11
+          },
+          "C": {
+            "x": -1.8,
+            "y": 11
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "volley",
+        "target": {
+          "x": -2.053,
+          "y": 9.724
+        },
+        "recovery": {
+          "A": {
+            "x": 1.5,
+            "y": 10.8
+          },
+          "B": {
+            "x": -1.5,
+            "y": -3
+          },
+          "D": {
+            "x": 1.8,
+            "y": -3
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "D",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.5,
+          "y": -3.5
+        },
+        "recovery": {
+          "A": {
+            "x": 1.6,
+            "y": 9
+          },
+          "C": {
+            "x": -1.5,
+            "y": 10
+          }
+        }
+      }
+    ]
+  }
+}

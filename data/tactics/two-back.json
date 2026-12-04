@@ -1,0 +1,243 @@
+{
+  "id": "library-two-back",
+  "slug": "two-back",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-net-defense",
+  "shotsCount": 4,
+  "durationSec": 6.07,
+  "diagramSvg": "assets/diagrams/two-back.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/two-back/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/two-back/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/two-back/"
+  },
+  "locales": {
+    "en": {
+      "title": "Two-Back Defense + Advance on the Short Ball",
+      "summary": "Defend deep together on the baseline until a short ball invites both partners forward in sync.",
+      "whenToUse": [
+        "Returns are under heavy pressure and a lone net player keeps getting targeted."
+      ],
+      "cautions": [
+        "Staying back indefinitely cedes control—recognize short balls quickly and move forward together."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Crosscourt Deep Build",
+          "description": "A sends a steady ball toward B while C anchors the opposite baseline waiting for a short reply."
+        },
+        {
+          "shot": 2,
+          "title": "C Reads the Short Ball",
+          "description": "C sprints forward to attack the short ball while A advances in sync so front-back spacing doesn't tear."
+        },
+        {
+          "shot": 3,
+          "title": "Step Inside to Pressure D",
+          "description": "C hits from inside the court toward D while A closes to the service line, watching the net reply."
+        },
+        {
+          "shot": 4,
+          "title": "Net Volley Reply",
+          "description": "D volleys back toward C's side, requiring coordinated adjustment for the next exchange."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "双底线防守 + 等短球",
+      "summary": "两人退后平衡防守，等来短球再共同推进。",
+      "whenToUse": [
+        "接发受到压制，单个网前人容易被针对。"
+      ],
+      "cautions": [
+        "长期站后会让出主动权，不能忽略短球后的前压机会。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "斜线送向网前",
+          "description": "A 沿斜线把球送向 B，C 守另一侧底线，等待对方回出可以前移的球。"
+        },
+        {
+          "shot": 2,
+          "title": "C 识别短球",
+          "description": "C 前冲接短球，A 同步向前避免前后脱节。"
+        },
+        {
+          "shot": 3,
+          "title": "进场继续组织",
+          "description": "C 从场内将球送向 D，A 跟进到发球线附近；两人继续观察对方回球，不把前移当成已经得分。"
+        },
+        {
+          "shot": 4,
+          "title": "网前截击回压",
+          "description": "D 在网前截击，将球回压 C 一侧；对手需要调整站位并准备下一拍。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "雙底線防守 + 等短球",
+      "summary": "兩人退後平衡防守，等來短球再共同推進。",
+      "whenToUse": [
+        "接發受到壓制，單個網前人容易被針對。"
+      ],
+      "cautions": [
+        "長期站後會讓出主動權，不能忽略短球後的前壓機會。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "斜線送向網前",
+          "description": "A 沿斜線把球送向 B，C 守另一側底線，等待對方回出可以前移的球。"
+        },
+        {
+          "shot": 2,
+          "title": "C 識別短球",
+          "description": "C 前衝接短球，A 同步向前避免前後脫節。"
+        },
+        {
+          "shot": 3,
+          "title": "進場繼續組織",
+          "description": "C 從場內將球送向 D，A 跟進到發球線附近；兩人繼續觀察對方回球，不把前移當成已經得分。"
+        },
+        {
+          "shot": 4,
+          "title": "網前截擊回壓",
+          "description": "D 在網前截擊，將球回壓 C 一側；對手需要調整站位並準備下一拍。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -2,
+          "y": -3
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -2.2,
+          "y": -3
+        },
+        "recovery": {
+          "A": {
+            "x": 1.8,
+            "y": 11.5
+          },
+          "C": {
+            "x": -2,
+            "y": 11.5
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "volley",
+        "target": {
+          "x": -2.287,
+          "y": 6.135
+        },
+        "recovery": {
+          "A": {
+            "x": 1.8,
+            "y": 8.5
+          },
+          "B": {
+            "x": -2,
+            "y": -3
+          },
+          "D": {
+            "x": 2,
+            "y": -2.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "D",
+        "stroke": "topspin",
+        "target": {
+          "x": 1.6,
+          "y": -4
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 5.5
+          },
+          "C": {
+            "x": -2,
+            "y": 5
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "D",
+        "receiver": "C",
+        "stroke": "volley",
+        "target": {
+          "x": -4,
+          "y": 5.5
+        },
+        "recovery": {
+          "A": {
+            "x": 2.8947418986888067,
+            "y": 4.8
+          },
+          "B": {
+            "x": -4.360742235282409,
+            "y": -3.15
+          },
+          "C": {
+            "x": -4.352591815831323,
+            "y": 6.046057699706515
+          },
+          "D": {
+            "x": 1.1656345623669706,
+            "y": -2.5
+          }
+        }
+      }
+    ]
+  }
+}

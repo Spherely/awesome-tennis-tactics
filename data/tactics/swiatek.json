@@ -1,0 +1,236 @@
+{
+  "id": "library-swiatek",
+  "slug": "swiatek",
+  "sport": "tennis",
+  "mode": "singles",
+  "category": "singles-construction",
+  "shotsCount": 5,
+  "durationSec": 12.52,
+  "diagramSvg": "assets/diagrams/swiatek.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/swiatek/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/swiatek/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/swiatek/"
+  },
+  "locales": {
+    "en": {
+      "title": "Pull Wide Off the Sideline, Then Exploit Open Court",
+      "summary": "Center → sideline → pulled off court → full-width finish.",
+      "whenToUse": [
+        "Your angled topspin forehand reliably pulls opponents toward or past the singles sideline.",
+        "Once the opponent is dragged wide off court, the opposite half opens for a clean redirect."
+      ],
+      "cautions": [
+        "Keep net clearance and sideline margin even on sharp angles rather than aiming purely for lines.",
+        "Complete your recovery first and choose the next shot based on the real return."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Sharp-Angle Forehand",
+          "description": "Blue targets wide near the sideline, prioritizing angle over raw depth, and recovers to center."
+        },
+        {
+          "shot": 2,
+          "title": "Opponent Reply",
+          "description": "Ball returns toward middle while Red starts scrambling back from wide."
+        },
+        {
+          "shot": 3,
+          "title": "Wider Diagonal Angle",
+          "description": "Blue widens the crosscourt angle again, dragging Red completely outside the singles sideline."
+        },
+        {
+          "shot": 4,
+          "title": "Opponent Reply",
+          "description": "Strretched off court, Red sends a neutral reply while facing a huge open gap."
+        },
+        {
+          "shot": 5,
+          "title": "Attack the Open Half",
+          "description": "Keeping safe margin inside the lines, Blue drives cleanly into the open opposite side."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "拉出边线，再利用全场",
+      "summary": "中央 → 边线 → 场外 → 全场追赶",
+      "whenToUse": [
+        "自己有稳定的正手斜线角度，能在平衡击球时把对手拉向边线。",
+        "对手被调动到场外，另一半场出现空间，可以改变进攻方向。"
+      ],
+      "cautions": [
+        "大角度落点仍要保留过网高度和边线余量，不只追求把球打得更宽。",
+        "先完成回位，再根据对手实际回球选择下一拍；并非每次拉开都适合立即变线。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "大角度正手",
+          "description": "落点靠边线，角度大于深度；红方被拉到单打边线；蓝方迅速回中"
+        },
+        {
+          "shot": 2,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 3,
+          "title": "更大的角度",
+          "description": "再次扩大斜线角度；红方跑出单打边线接球；蓝方恢复到中央附近"
+        },
+        {
+          "shot": 4,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 5,
+          "title": "加速攻击空档",
+          "description": "在界内留出余量，加速打到另一半场；红方从场外横穿全场；蓝方占据场内中路"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "拉出邊線，再利用全場",
+      "summary": "中央 → 邊線 → 場外 → 全場追趕。",
+      "whenToUse": [
+        "自己有穩定的正手斜線角度，能在平衡擊球時把對手拉向邊線。",
+        "對手被調動到場外，另一半場出現空間時可改變進攻方向。"
+      ],
+      "cautions": [
+        "大角度落點仍要保留過網高度與邊線餘量，不只追求把球打得更寬。",
+        "先完成回位，再依對手實際回球選擇下一拍；並非每次拉開都適合立即變線。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "大角度正手",
+          "description": "落點靠邊線，角度大於深度；紅方被拉到單打邊線；藍方迅速回中。"
+        },
+        {
+          "shot": 2,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 3,
+          "title": "更大的角度",
+          "description": "再次擴大斜線角度；紅方跑出單打邊線接球；藍方恢復到中央附近。"
+        },
+        {
+          "shot": 4,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 5,
+          "title": "加速攻擊空檔",
+          "description": "在界內留出餘量，加速打到另一半場；紅方從場外橫穿全場；藍方佔據場內中路。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2.7,
+          "y": 12.1
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": 0,
+          "y": -12.2
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.6,
+          "y": -7.8
+        },
+        "recovery": {
+          "A": {
+            "x": 0.3,
+            "y": 11.8
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 2.5,
+          "y": 9.4
+        },
+        "recovery": {
+          "B": {
+            "x": -2.8,
+            "y": -12
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -4,
+          "y": -6.8
+        },
+        "recovery": {
+          "A": {
+            "x": 0.5,
+            "y": 10.8
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.7,
+          "y": 8.6
+        },
+        "recovery": {
+          "B": {
+            "x": -3.8,
+            "y": -11
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.9,
+          "y": -8
+        },
+        "recovery": {
+          "A": {
+            "x": 0.5,
+            "y": 10
+          }
+        }
+      }
+    ]
+  }
+}

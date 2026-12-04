@@ -1,0 +1,298 @@
+{
+  "id": "library-djokovic",
+  "slug": "djokovic",
+  "sport": "tennis",
+  "mode": "singles",
+  "category": "singles-construction",
+  "shotsCount": 7,
+  "durationSec": 17.77,
+  "diagramSvg": "assets/diagrams/djokovic.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/djokovic/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/djokovic/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/djokovic/"
+  },
+  "locales": {
+    "en": {
+      "title": "Repeat Crosscourt to Break Recovery Rhythm",
+      "summary": "Build a predictable crosscourt rhythm, then break it cleanly down the line.",
+      "whenToUse": [
+        "Your backhand crosscourt rally is steady enough to repeatedly drive balls deep into the same zone.",
+        "You spot the opponent cheating early toward center after each shot, opening the line."
+      ],
+      "cautions": [
+        "Changing direction requires solid balance, clean contact out in front, and safe net/sideline margin.",
+        "Read the opponent's actual recovery trigger instead of forcing the line change after a fixed shot count."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Deep Backhand Crosscourt",
+          "description": "Blue establishes a steady deep backhand crosscourt and recovers one step toward center."
+        },
+        {
+          "shot": 2,
+          "title": "Opponent Reply",
+          "description": "Red answers crosscourt and begins standard recovery toward the middle."
+        },
+        {
+          "shot": 3,
+          "title": "Repeat the Crosscourt",
+          "description": "Same direction and tempo lock both players into a predictable crosscourt exchange."
+        },
+        {
+          "shot": 4,
+          "title": "Opponent Reply",
+          "description": "Red continues recovering automatically toward the middle after contact."
+        },
+        {
+          "shot": 5,
+          "title": "Lock the Expectation",
+          "description": "A third crosscourt deepens Red's habit of anticipating another diagonal ball."
+        },
+        {
+          "shot": 6,
+          "title": "Early Recovery Tell",
+          "description": "Red takes an early step toward the middle, exposing the backhand line."
+        },
+        {
+          "shot": 7,
+          "title": "Backhand Line Strike",
+          "description": "With identical preparation, Blue redirects sharply down the line as Red freezes on the wrong foot."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "重复斜线，打破恢复节奏",
+      "summary": "重复建立预期，变线打破节奏",
+      "whenToUse": [
+        "反手斜线相持较稳定，能连续把球送到同一深区。",
+        "观察到对手提前向中央恢复，直线一侧出现空间。"
+      ],
+      "cautions": [
+        "变线需要站位平衡、击球点合适，并给边线和球网留出余量。",
+        "根据对手的实际恢复方向选择时机，不机械地打满固定拍数后变线。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "反手斜线",
+          "description": "稳定的反手深斜线；红方在反手侧迎球；蓝方向中央恢复一步"
+        },
+        {
+          "shot": 2,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 3,
+          "title": "重复斜线",
+          "description": "同方向、同节奏施压；红方再次回到反手角；双方形成击球后回中的节奏"
+        },
+        {
+          "shot": 4,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 5,
+          "title": "锁住反手",
+          "description": "继续维持斜线交换；红方开始惯性向中央恢复；蓝方仍在反手位准备"
+        },
+        {
+          "shot": 6,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方先稳定受压回球，再向中路恢复半步"
+        },
+        {
+          "shot": 7,
+          "title": "反手直线抢攻",
+          "description": "相同准备，向空出来的直线加速；红方停顿判断，再向另一侧启动；蓝方保持平衡"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "重複斜線，打破恢復節奏",
+      "summary": "重複建立預期，變線打破節奏。",
+      "whenToUse": [
+        "反手斜線相持較穩定，能連續將球送到同一深區。",
+        "觀察到對手提前向中央恢復，直線一側出現空間。"
+      ],
+      "cautions": [
+        "變線需要站位平衡、擊球點合適，並為邊線與球網留出餘量。",
+        "依對手實際恢復方向選擇時機，不機械地打滿固定拍數才變線。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "反手斜線",
+          "description": "穩定的反手深斜線；紅方在反手側迎球；藍方向中央恢復一步。"
+        },
+        {
+          "shot": 2,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 3,
+          "title": "重複斜線",
+          "description": "同方向、同節奏施壓；紅方再次回到反手角；雙方形成擊球後回中的節奏。"
+        },
+        {
+          "shot": 4,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 5,
+          "title": "鎖住反手",
+          "description": "繼續維持斜線交換；紅方開始慣性向中央恢復；藍方仍在反手位準備。"
+        },
+        {
+          "shot": 6,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方先穩定受壓回球，再向中路恢復半步。"
+        },
+        {
+          "shot": 7,
+          "title": "反手直線搶攻",
+          "description": "相同準備，向空出來的直線加速；紅方停頓判斷後再向另一側啟動；藍方保持平衡。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": -3,
+          "y": 12.3
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": 2.7,
+          "y": -12.3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3,
+          "y": -10.5
+        },
+        "recovery": {
+          "A": {
+            "x": -1.5,
+            "y": 12
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3,
+          "y": 10.5
+        },
+        "recovery": {
+          "B": {
+            "x": 1.9,
+            "y": -12
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.2,
+          "y": -10.7
+        },
+        "recovery": {
+          "A": {
+            "x": -1.6,
+            "y": 12
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.1,
+          "y": 10.4
+        },
+        "recovery": {
+          "B": {
+            "x": 1.7,
+            "y": -12
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.3,
+          "y": -10.8
+        },
+        "recovery": {
+          "A": {
+            "x": -1.8,
+            "y": 12
+          }
+        }
+      },
+      {
+        "shot": 6,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.2,
+          "y": 10.5
+        },
+        "recovery": {
+          "B": {
+            "x": 3,
+            "y": -11.6
+          }
+        }
+      },
+      {
+        "shot": 7,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.9,
+          "y": -8
+        },
+        "recovery": {
+          "A": {
+            "x": -1,
+            "y": 11.8
+          }
+        }
+      }
+    ]
+  }
+}

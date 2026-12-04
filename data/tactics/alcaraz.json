@@ -1,0 +1,268 @@
+{
+  "id": "library-alcaraz",
+  "slug": "alcaraz",
+  "sport": "tennis",
+  "mode": "singles",
+  "category": "singles-construction",
+  "shotsCount": 5,
+  "durationSec": 12.64,
+  "diagramSvg": "assets/diagrams/alcaraz.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/alcaraz/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/alcaraz/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/alcaraz/"
+  },
+  "locales": {
+    "en": {
+      "title": "Push Deep First, Then Drop Shot Short",
+      "summary": "Deep → deeper → pull forward into short court → finish behind the opponent.",
+      "whenToUse": [
+        "Repeated deep balls push the opponent well behind the baseline, opening the forecourt.",
+        "You arrive balanced on the incoming ball and can still cover the next reply after dropping short."
+      ],
+      "cautions": [
+        "Earn space with depth first; never force a drop shot when jammed or off balance.",
+        "Adjust your follow-up position based on the opponent's actual reply rather than rushing blindly."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Heavy Depth to Backhand",
+          "description": "Deep topspin lands near the backhand baseline; Red steps back behind the line while Blue recovers centrally."
+        },
+        {
+          "shot": 2,
+          "title": "Opponent Reply",
+          "description": "Ball returns near Blue's middle; Blue prepares on balance while Red tries to recover."
+        },
+        {
+          "shot": 3,
+          "title": "Second Deep Push",
+          "description": "A second ball lands even closer to the baseline, pushing Red further back as Blue steps inside the court."
+        },
+        {
+          "shot": 4,
+          "title": "Defended Reply",
+          "description": "Red hits back from deep behind the baseline, leaving the front court unguarded."
+        },
+        {
+          "shot": 5,
+          "title": "Disguised Drop Shot",
+          "description": "From the same preparation, Blue drops short to the open side, forcing Red into a long diagonal sprint."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "先推后，再拉前",
+      "summary": "后 → 更后 → 冲到前场 → 球到身后",
+      "whenToUse": [
+        "对手被连续深球压到底线后，前场出现可利用的空间。",
+        "自己能在平衡的站位下处理来球，具备放短后继续覆盖下一拍的条件。"
+      ],
+      "cautions": [
+        "先用深度建立优势；被来球顶住或失去平衡时，不强行放短。",
+        "放短后根据对手实际回球决定上前或恢复；动画中的追球路线是教学示意。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "深压反手",
+          "description": "深球落在反手底线内；红方横移并退到底线后；蓝方回到中路"
+        },
+        {
+          "shot": 2,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 3,
+          "title": "再次压深",
+          "description": "第二球更接近底线；红方进一步退后；蓝方开始进入底线"
+        },
+        {
+          "shot": 4,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 5,
+          "title": "突然放短",
+          "description": "从相同准备位置改放另一侧前场；红方从右后场斜向加速；蓝方进入底线内约两米"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "先推後，再拉前",
+      "summary": "後 → 更後 → 拉到前場 → 球到身後。",
+      "whenToUse": [
+        "對手被連續深球壓到底線後方，前場出現可利用空間。",
+        "自身能在平衡站位下處理來球，具備放短後繼續覆蓋下一拍的條件。"
+      ],
+      "cautions": [
+        "先以深度建立優勢；被來球頂住或失去平衡時不強行放短。",
+        "放短後依對手實際回球決定上前或回位，畫面追球路徑為教學示意。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "深壓反手",
+          "description": "深球落在反手底線內；紅方橫移並退到底線後；藍方回到中路。"
+        },
+        {
+          "shot": 2,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 3,
+          "title": "再次壓深",
+          "description": "第二球更接近底線；紅方進一步退後；藍方開始進入底線。"
+        },
+        {
+          "shot": 4,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 5,
+          "title": "突然放短",
+          "description": "從相同準備位置改放另一側前場；紅方從右後場斜向加速；藍方進入底線內約兩公尺。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 1,
+          "y": 12.1
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": 0,
+          "y": -12.5
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.2,
+          "y": -11
+        },
+        "recovery": {
+          "A": {
+            "x": 0.2,
+            "y": 12
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 0,
+          "y": 9.5
+        },
+        "recovery": {
+          "B": {
+            "x": 2,
+            "y": -12.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.6,
+          "y": -11.55
+        },
+        "recovery": {
+          "A": {
+            "x": 0.3,
+            "y": 10.8
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.8,
+          "y": 9.2
+        },
+        "recovery": {
+          "B": {
+            "x": 3,
+            "y": -14
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "drop",
+        "target": {
+          "x": -2.4,
+          "y": -3.2
+        },
+        "recovery": {
+          "A": {
+            "x": 0.4,
+            "y": 9.8
+          }
+        }
+      },
+      {
+        "shot": 6,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.8,
+          "y": 8
+        },
+        "recovery": {
+          "B": {
+            "x": -2,
+            "y": -2
+          }
+        }
+      },
+      {
+        "shot": 7,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3,
+          "y": -10
+        },
+        "recovery": {
+          "A": {
+            "x": 0.2,
+            "y": 8.8
+          }
+        }
+      }
+    ]
+  }
+}

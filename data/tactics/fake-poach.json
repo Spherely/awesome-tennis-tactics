@@ -1,0 +1,196 @@
+{
+  "id": "library-fake-poach",
+  "slug": "fake-poach",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-serving",
+  "shotsCount": 3,
+  "durationSec": 7.56,
+  "diagramSvg": "assets/diagrams/fake-poach.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/fake-poach/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/fake-poach/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/fake-poach/"
+  },
+  "locales": {
+    "en": {
+      "title": "Fake Poach + Guard the Line",
+      "summary": "Flash an early poach signal to tempt a line return, then snap back to shut down the alley.",
+      "whenToUse": [
+        "You notice the returner watching the net player and redirecting down the line whenever they see movement."
+      ],
+      "cautions": [
+        "Keep your weight balanced during the fake step—never overcommit so far that you cannot recover to the alley."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Serve & Fake Step",
+          "description": "C takes one controlled step toward the middle while A stays ready to cover crosscourt."
+        },
+        {
+          "shot": 2,
+          "title": "Snap Back to Shut the Line",
+          "description": "C pulls back into the alley and intercepts the baited down-the-line return."
+        },
+        {
+          "shot": 3,
+          "title": "Short-Angle Volley Finish",
+          "description": "After cutting off the line return, C puts the volley away into the open short angle ahead of the returner."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "假抢网 + 守直线",
+      "summary": "先给出抢网信号，再回到直线通道。",
+      "whenToUse": [
+        "对手会根据网前人的提前移动改变接发方向。"
+      ],
+      "cautions": [
+        "假动作要留得住重心，不能真把直线完全让开。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "发球与假移动",
+          "description": "C 向中路迈一步，A 保持对斜线的覆盖。"
+        },
+        {
+          "shot": 2,
+          "title": "回撤封直线",
+          "description": "C 收回重心守直线，截住接发人的变线。"
+        },
+        {
+          "shot": 3,
+          "title": "封直线后截短角",
+          "description": "C 截住直线来球后，加速截向后场接发人前方的短角空档。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "假搶網 + 守直線",
+      "summary": "先給出搶網訊號，再回到直線通道。",
+      "whenToUse": [
+        "對手會根據網前人的提前移動改變接發方向。"
+      ],
+      "cautions": [
+        "假動作要留得住重心，不能真把直線完全讓開。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "發球與假移動",
+          "description": "C 向中路邁一步，A 保持對斜線的覆蓋。"
+        },
+        {
+          "shot": 2,
+          "title": "回撤封直線",
+          "description": "C 收回重心守直線，截住接發人的變線。"
+        },
+        {
+          "shot": 3,
+          "title": "封直線後截短角",
+          "description": "C 截住直線來球後，加速截向後場接發人前方的短角空檔。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "serve",
+        "target": {
+          "x": -1.5999999999999996,
+          "y": -5.5
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 9
+          },
+          "C": {
+            "x": -0.3,
+            "y": 2.8
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": -3,
+          "y": 2.8000000000000007
+        },
+        "recovery": {
+          "A": {
+            "x": 1.5,
+            "y": 8
+          },
+          "B": {
+            "x": -2.3,
+            "y": -11.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -5.00013,
+          "y": -1.5004099999999996
+        },
+        "recovery": {
+          "A": {
+            "x": 1.8,
+            "y": 6
+          },
+          "C": {
+            "x": -2.1,
+            "y": 2.3
+          }
+        }
+      }
+    ]
+  }
+}

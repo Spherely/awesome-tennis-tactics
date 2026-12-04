@@ -1,0 +1,196 @@
+{
+  "id": "library-wide-poach",
+  "slug": "wide-poach",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-serving",
+  "shotsCount": 3,
+  "durationSec": 7.51,
+  "diagramSvg": "assets/diagrams/wide-poach.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/wide-poach/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/wide-poach/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/wide-poach/"
+  },
+  "locales": {
+    "en": {
+      "title": "Wide Serve + Partner Poach",
+      "summary": "Pull the returner wide with your serve so the net partner can cut diagonally across the middle.",
+      "whenToUse": [
+        "The returner favors crosscourt returns and your wide serve reliably pulls them off the court."
+      ],
+      "cautions": [
+        "Once the net partner poaches, the server must slide across to cover the vacated sideline against a down-the-line reply."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Wide Serve",
+          "description": "A serves wide into the diagonal box while net partner C watches the returner's contact."
+        },
+        {
+          "shot": 2,
+          "title": "C Cuts Diagonally",
+          "description": "C poaches across the middle while A slides laterally to cover the left sideline left by C."
+        },
+        {
+          "shot": 3,
+          "title": "Angled Volley to Open Forecourt",
+          "description": "With the returner still pinned deep, C volleys into the open short angle while A guards behind."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "外角发球 + 搭档抢网",
+      "summary": "发球拉开接发人，搭档向前斜切截击。",
+      "whenToUse": [
+        "接发人习惯回斜线，发球能稳定拉开角度。"
+      ],
+      "cautions": [
+        "搭档抢网后，发球人必须补到另一侧，警惕直线回球。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "外角发球",
+          "description": "A 发向对角发球区，C 观察接发人的触球。"
+        },
+        {
+          "shot": 2,
+          "title": "C 斜向抢网",
+          "description": "C 向前斜切，A 横移补住 C 留出的左侧。"
+        },
+        {
+          "shot": 3,
+          "title": "斜截开放前场",
+          "description": "接发人仍在后场，C 把截击送向其前方的短角空档，A 继续覆盖后场。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "外角發球 + 搭檔搶網",
+      "summary": "發球拉開接發人，搭檔向前斜切截擊。",
+      "whenToUse": [
+        "接發人習慣回斜線，發球能穩定拉開角度。"
+      ],
+      "cautions": [
+        "搭檔搶網後，發球人必須補到另一側，防範直線回球。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "外角發球",
+          "description": "A 發向對角發球區，C 觀察接發人的觸球。"
+        },
+        {
+          "shot": 2,
+          "title": "C 斜向搶網",
+          "description": "C 向前斜切，A 橫移補住 C 留出的左側。"
+        },
+        {
+          "shot": 3,
+          "title": "斜截開放前場",
+          "description": "接發人仍在後場，C 把截擊送向其前方的短角空檔，A 繼續覆蓋後場。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "serve",
+        "target": {
+          "x": -2.5882352941176476,
+          "y": -5.5
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 9
+          },
+          "C": {
+            "x": -1.4,
+            "y": 2.8
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.9000000000000004,
+          "y": 2.5
+        },
+        "recovery": {
+          "A": {
+            "x": -2.5,
+            "y": 8
+          },
+          "B": {
+            "x": -3,
+            "y": -11.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -4.5027,
+          "y": -2.9984
+        },
+        "recovery": {
+          "A": {
+            "x": -2.5,
+            "y": 6.5
+          },
+          "C": {
+            "x": 1.5,
+            "y": 2
+          }
+        }
+      }
+    ]
+  }
+}

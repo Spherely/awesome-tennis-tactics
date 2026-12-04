@@ -1,0 +1,236 @@
+{
+  "id": "library-sinner",
+  "slug": "sinner",
+  "sport": "tennis",
+  "mode": "singles",
+  "category": "singles-construction",
+  "shotsCount": 5,
+  "durationSec": 13.11,
+  "diagramSvg": "assets/diagrams/sinner.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/sinner/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/sinner/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/sinner/"
+  },
+  "locales": {
+    "en": {
+      "title": "Steal Time on Every Shot",
+      "summary": "Take the ball earlier inside the court while pushing the opponent further behind the baseline.",
+      "whenToUse": [
+        "You can reliably take the ball on the rise to compress your opponent's preparation window.",
+        "Passive deep replies produce a shorter ball that lets you step inside the baseline to finish."
+      ],
+      "cautions": [
+        "Only step inside when ball depth and your balance permit—never rush blindly.",
+        "Taking time away does not mean swinging recklessly; stay ready to cover a redirected counter."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Fast Deep Crosscourt",
+          "description": "Blue drives a fast deep crosscourt, pushing Red near the sideline while holding baseline position."
+        },
+        {
+          "shot": 2,
+          "title": "Opponent Reply",
+          "description": "Red replies under time pressure toward middle."
+        },
+        {
+          "shot": 3,
+          "title": "Step In Early",
+          "description": "Blue takes the next ball earlier to the same side, shrinking Red's recovery time and stepping inside."
+        },
+        {
+          "shot": 4,
+          "title": "Short Forced Reply",
+          "description": "Rushed by pace, Red leaves a shorter ball and barely recovers one step inside."
+        },
+        {
+          "shot": 5,
+          "title": "Inside-Court Redirect",
+          "description": "Blue steps in on the short ball and accelerates into the open space before Red can recover."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "每一拍，都抢走一点时间",
+      "summary": "蓝方更靠前，红方更靠后",
+      "whenToUse": [
+        "自己能稳定提前击球，利用深度和节奏压缩对手的准备时间。",
+        "对手在底线后被动回球，出现较短来球时可以进入场内进攻。"
+      ],
+      "cautions": [
+        "是否前压取决于来球深度和自身平衡，不为抢时间盲目进入场内。",
+        "提前击球不等于一味加力；进攻后仍需覆盖对手可能的变线回球。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "深快斜线",
+          "description": "快速深斜线压制；红方退到边线附近；蓝方不再退后"
+        },
+        {
+          "shot": 2,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 3,
+          "title": "向前抢点",
+          "description": "更早击球，再压同侧；红方恢复时间继续缩短；蓝方进入底线内"
+        },
+        {
+          "shot": 4,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方勉强回出短球，只来得及向内恢复一步"
+        },
+        {
+          "shot": 5,
+          "title": "场内加速变线",
+          "description": "抢短球，加速攻击另一侧空档；红方来不及回中就要横向追球；蓝方占住场内"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "每一拍，都搶走一點時間",
+      "summary": "藍方更靠前，紅方更靠後。",
+      "whenToUse": [
+        "自己能穩定提前擊球，利用深度與節奏壓縮對手的準備時間。",
+        "對手在底線後被動回球，出現較短來球時可進入場內進攻。"
+      ],
+      "cautions": [
+        "是否前壓取決於來球深度與自身平衡，不為搶時間盲目進入場內。",
+        "提前擊球不等於一味加力；進攻後仍須覆蓋對手可能的變線回球。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "深快斜線",
+          "description": "快速深斜線壓制；紅方退到邊線附近；藍方不再退後。"
+        },
+        {
+          "shot": 2,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 3,
+          "title": "向前搶點",
+          "description": "更早擊球再壓同側；紅方恢復時間繼續縮短；藍方進入底線內。"
+        },
+        {
+          "shot": 4,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方勉強回出短球，僅來得及向內恢復一步。"
+        },
+        {
+          "shot": 5,
+          "title": "場內加速變線",
+          "description": "搶短球，加速攻擊另一側空檔；紅方來不及回中就需橫向追球；藍方佔住場內。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.4
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -1,
+          "y": -12
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.1,
+          "y": -10.8
+        },
+        "recovery": {
+          "A": {
+            "x": 1,
+            "y": 11.9
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 2,
+          "y": 8.8
+        },
+        "recovery": {
+          "B": {
+            "x": -2,
+            "y": -12.8
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.5,
+          "y": -11
+        },
+        "recovery": {
+          "A": {
+            "x": 1,
+            "y": 11.1
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 1.8,
+          "y": 7.7
+        },
+        "recovery": {
+          "B": {
+            "x": -3.2,
+            "y": -12.5
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.9,
+          "y": -8.5
+        },
+        "recovery": {
+          "A": {
+            "x": 1,
+            "y": 10.8
+          }
+        }
+      }
+    ]
+  }
+}

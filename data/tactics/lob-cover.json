@@ -1,0 +1,200 @@
+{
+  "id": "library-lob-cover",
+  "slug": "lob-cover",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-net-defense",
+  "shotsCount": 3,
+  "durationSec": 8.5,
+  "diagramSvg": "assets/diagrams/lob-cover.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/lob-cover/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/lob-cover/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/lob-cover/"
+  },
+  "locales": {
+    "en": {
+      "title": "One-Up One-Back: Switch & Drop Behind a Lob",
+      "summary": "When a lob clears the net player in one-up one-back, the baseline partner covers across while the net player drops back to the opposite service line.",
+      "whenToUse": [
+        "Baseline partner A has time to reach a lob over net player C and the pair needs to close the gap between them."
+      ],
+      "cautions": [
+        "C must cross and drop to guard the open half first—only move back up once your deep reply pushes the opponents back."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Deep Baseline Rally",
+          "description": "A anchors the baseline while C holds net presence without hugging the tape."
+        },
+        {
+          "shot": 2,
+          "title": "Switch & Drop Behind the Lob",
+          "description": "A moves laterally for the lob behind C; C calls the switch and drops back to the right service line facing play."
+        },
+        {
+          "shot": 3,
+          "title": "Reset Deep and Hold Defense",
+          "description": "A sends a deep neutral ball from the left while C holds the right service line until an offensive chance appears."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "一前一后：挑高后换边退守",
+      "summary": "从一前一后开始；挑高越过 C 后，A 横移接球，C 换边退到发球线后。",
+      "whenToUse": [
+        "后场 A 有时间接住挑过 C 的球，需要通过换边缩小两人之间的空档。"
+      ],
+      "cautions": [
+        "C 先横移并后退保护空档；只有确认回球压住对手或逼出弱球后才重新向网前推进。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "底线深斜线",
+          "description": "A 留后场，C 保持网前威胁但不贴网。"
+        },
+        {
+          "shot": 2,
+          "title": "换边并退守挑高",
+          "description": "A 横移接 C 身后的球；C 喊出换位，向右后方退到发球线后，面向对手守住空档。"
+        },
+        {
+          "shot": 3,
+          "title": "送深后保持防守",
+          "description": "A 稳住后送回深球并守左侧；C 留在右侧发球线后等对方回应，此时还没有出现重新上网的机会。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "一前一後：挑高後換邊退守",
+      "summary": "從一前一後開始；挑高越過 C 後，A 橫移接球，C 換邊退到發球線後。",
+      "whenToUse": [
+        "後場 A 有時間接住挑過 C 的球，需要透過換邊縮小兩人之間的空檔。"
+      ],
+      "cautions": [
+        "C 先橫移並後退保護空檔；只有確認回球壓住對手或逼出弱球後才重新向網前推進。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "底線深斜線",
+          "description": "A 留後場，C 保持網前威脅但不貼網。"
+        },
+        {
+          "shot": 2,
+          "title": "換邊並退守挑高",
+          "description": "A 橫移接 C 身後的球；C 喊出換位，向右後方退到發球線後，面向對手守住空檔。"
+        },
+        {
+          "shot": 3,
+          "title": "送深後保持防守",
+          "description": "A 穩住後送回深球並守左側；C 留在右側發球線後等對方回應，此時還沒有出現重新上網的機會。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -2.6980000000000004,
+          "y": -9.076
+        },
+        "recovery": {
+          "A": {
+            "x": 1,
+            "y": 11.5
+          },
+          "C": {
+            "x": -1.8,
+            "y": 3.5
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "lob",
+        "target": {
+          "x": -3.3129999999999997,
+          "y": 9.363
+        },
+        "recovery": {
+          "B": {
+            "x": -2.5,
+            "y": -10
+          },
+          "C": {
+            "x": 2.3,
+            "y": 7
+          },
+          "D": {
+            "x": 2,
+            "y": -3
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -2.604,
+          "y": -9.063
+        },
+        "recovery": {
+          "A": {
+            "x": -1.5,
+            "y": 11
+          },
+          "C": {
+            "x": 2,
+            "y": 7
+          }
+        }
+      }
+    ]
+  }
+}

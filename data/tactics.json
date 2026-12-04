@@ -1,0 +1,4418 @@
+{
+  "schemaVersion": 1,
+  "license": "CC-BY-4.0",
+  "sourceWebHub": "https://www.playspherely.com/tactics/",
+  "total": 20,
+  "tactics": [
+    {
+      "id": "library-serve-volley",
+      "slug": "serve-volley",
+      "sport": "tennis",
+      "mode": "singles",
+      "category": "singles-construction",
+      "shotsCount": 3,
+      "durationSec": 7.69,
+      "diagramSvg": "assets/diagrams/serve-volley.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/serve-volley/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/serve-volley/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/serve-volley/"
+      },
+      "locales": {
+        "en": {
+          "title": "Punishing a Deep Return Position",
+          "summary": "The deeper the returner stands behind the baseline, the more open court sits at the net.",
+          "whenToUse": [
+            "Your opponent stands unusually deep on return, leaving wide space forward after your serve."
+          ],
+          "cautions": [
+            "This is a positioning model; serve quality and the actual incoming return determine whether rushing the net is safe."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Serve and Move Forward",
+              "description": "Hit a legal diagonal serve while Red returns 4–5m behind the baseline; Blue advances immediately toward the service line."
+            },
+            {
+              "shot": 2,
+              "title": "Absorb the Return",
+              "description": "Return lands toward Blue's middle; Blue adjusts footwork into the volley while Red tries to recover centrally."
+            },
+            {
+              "shot": 3,
+              "title": "Short-Angle Volley",
+              "description": "Angled volley into the opposite forecourt forces Red to sprint diagonally from deep behind the baseline."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "惩罚过深的接发站位",
+          "summary": "接发站得更深，前场就更远",
+          "whenToUse": [
+            "对手接发站位明显偏深，发球后有前压空间。"
+          ],
+          "cautions": [
+            "这是站位选择的教学示意；发球质量和实际来球决定能否上网。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "发球后向前",
+              "description": "合法对角发球；红方在底线后四至五米接发；蓝方立刻向发球线前进"
+            },
+            {
+              "shot": 2,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 3,
+              "title": "短角截击",
+              "description": "截击放到另一侧前场；红方从深后场斜向冲刺；蓝方继续向网前压进"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "懲罰過深的接發站位",
+          "summary": "接發站得越深，前場空檔就越大。",
+          "whenToUse": [
+            "對手接發站位明顯偏深，發球後擁有充足向前壓進空間。"
+          ],
+          "cautions": [
+            "這是站位選擇的教學示意；發球品質與實際來球決定能否上網。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "發球後向前",
+              "description": "合法對角發球；紅方在底線後四至五公尺接發；藍方立刻向發球線推進。"
+            },
+            {
+              "shot": 2,
+              "title": "對手回球",
+              "description": "球回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 3,
+              "title": "短角截擊",
+              "description": "截擊放到另一側前場；紅方從深後場斜向衝刺；藍方繼續向網前壓進。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 1,
+              "y": 12.3
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -1.6,
+              "y": -16.4
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "serve",
+            "target": {
+              "x": -1.2,
+              "y": -5.7
+            },
+            "recovery": {
+              "A": {
+                "x": 0.6,
+                "y": 6.6
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.8036679536679534,
+              "y": 5
+            },
+            "recovery": {
+              "B": {
+                "x": -1.4,
+                "y": -15.8
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": 2.8,
+              "y": -2.5
+            },
+            "recovery": {
+              "A": {
+                "x": 0.8,
+                "y": 2.2
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 1.5633423967226783,
+              "y": 2.5
+            },
+            "recovery": {
+              "B": {
+                "x": 2,
+                "y": -2
+              }
+            }
+          },
+          {
+            "shot": 5,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -2.8,
+              "y": -3.5
+            },
+            "recovery": {
+              "A": {
+                "x": 0,
+                "y": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-alcaraz",
+      "slug": "alcaraz",
+      "sport": "tennis",
+      "mode": "singles",
+      "category": "singles-construction",
+      "shotsCount": 5,
+      "durationSec": 12.64,
+      "diagramSvg": "assets/diagrams/alcaraz.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/alcaraz/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/alcaraz/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/alcaraz/"
+      },
+      "locales": {
+        "en": {
+          "title": "Push Deep First, Then Drop Shot Short",
+          "summary": "Deep → deeper → pull forward into short court → finish behind the opponent.",
+          "whenToUse": [
+            "Repeated deep balls push the opponent well behind the baseline, opening the forecourt.",
+            "You arrive balanced on the incoming ball and can still cover the next reply after dropping short."
+          ],
+          "cautions": [
+            "Earn space with depth first; never force a drop shot when jammed or off balance.",
+            "Adjust your follow-up position based on the opponent's actual reply rather than rushing blindly."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Heavy Depth to Backhand",
+              "description": "Deep topspin lands near the backhand baseline; Red steps back behind the line while Blue recovers centrally."
+            },
+            {
+              "shot": 2,
+              "title": "Opponent Reply",
+              "description": "Ball returns near Blue's middle; Blue prepares on balance while Red tries to recover."
+            },
+            {
+              "shot": 3,
+              "title": "Second Deep Push",
+              "description": "A second ball lands even closer to the baseline, pushing Red further back as Blue steps inside the court."
+            },
+            {
+              "shot": 4,
+              "title": "Defended Reply",
+              "description": "Red hits back from deep behind the baseline, leaving the front court unguarded."
+            },
+            {
+              "shot": 5,
+              "title": "Disguised Drop Shot",
+              "description": "From the same preparation, Blue drops short to the open side, forcing Red into a long diagonal sprint."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "先推后，再拉前",
+          "summary": "后 → 更后 → 冲到前场 → 球到身后",
+          "whenToUse": [
+            "对手被连续深球压到底线后，前场出现可利用的空间。",
+            "自己能在平衡的站位下处理来球，具备放短后继续覆盖下一拍的条件。"
+          ],
+          "cautions": [
+            "先用深度建立优势；被来球顶住或失去平衡时，不强行放短。",
+            "放短后根据对手实际回球决定上前或恢复；动画中的追球路线是教学示意。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "深压反手",
+              "description": "深球落在反手底线内；红方横移并退到底线后；蓝方回到中路"
+            },
+            {
+              "shot": 2,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 3,
+              "title": "再次压深",
+              "description": "第二球更接近底线；红方进一步退后；蓝方开始进入底线"
+            },
+            {
+              "shot": 4,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 5,
+              "title": "突然放短",
+              "description": "从相同准备位置改放另一侧前场；红方从右后场斜向加速；蓝方进入底线内约两米"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "先推後，再拉前",
+          "summary": "後 → 更後 → 拉到前場 → 球到身後。",
+          "whenToUse": [
+            "對手被連續深球壓到底線後方，前場出現可利用空間。",
+            "自身能在平衡站位下處理來球，具備放短後繼續覆蓋下一拍的條件。"
+          ],
+          "cautions": [
+            "先以深度建立優勢；被來球頂住或失去平衡時不強行放短。",
+            "放短後依對手實際回球決定上前或回位，畫面追球路徑為教學示意。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "深壓反手",
+              "description": "深球落在反手底線內；紅方橫移並退到底線後；藍方回到中路。"
+            },
+            {
+              "shot": 2,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 3,
+              "title": "再次壓深",
+              "description": "第二球更接近底線；紅方進一步退後；藍方開始進入底線。"
+            },
+            {
+              "shot": 4,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 5,
+              "title": "突然放短",
+              "description": "從相同準備位置改放另一側前場；紅方從右後場斜向加速；藍方進入底線內約兩公尺。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 1,
+              "y": 12.1
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": 0,
+              "y": -12.5
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.2,
+              "y": -11
+            },
+            "recovery": {
+              "A": {
+                "x": 0.2,
+                "y": 12
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 0,
+              "y": 9.5
+            },
+            "recovery": {
+              "B": {
+                "x": 2,
+                "y": -12.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.6,
+              "y": -11.55
+            },
+            "recovery": {
+              "A": {
+                "x": 0.3,
+                "y": 10.8
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.8,
+              "y": 9.2
+            },
+            "recovery": {
+              "B": {
+                "x": 3,
+                "y": -14
+              }
+            }
+          },
+          {
+            "shot": 5,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "drop",
+            "target": {
+              "x": -2.4,
+              "y": -3.2
+            },
+            "recovery": {
+              "A": {
+                "x": 0.4,
+                "y": 9.8
+              }
+            }
+          },
+          {
+            "shot": 6,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.8,
+              "y": 8
+            },
+            "recovery": {
+              "B": {
+                "x": -2,
+                "y": -2
+              }
+            }
+          },
+          {
+            "shot": 7,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3,
+              "y": -10
+            },
+            "recovery": {
+              "A": {
+                "x": 0.2,
+                "y": 8.8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-nadal",
+      "slug": "nadal",
+      "sport": "tennis",
+      "mode": "singles",
+      "category": "singles-construction",
+      "shotsCount": 7,
+      "durationSec": 17.66,
+      "diagramSvg": "assets/diagrams/nadal.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/nadal/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/nadal/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/nadal/"
+      },
+      "locales": {
+        "en": {
+          "title": "Pin One Corner, Then Attack Down the Line",
+          "summary": "Shift the opponent's court anchor to one corner before firing into the open line.",
+          "whenToUse": [
+            "Incoming ball gives you time to run around to your inside-out forehand and pressure one side.",
+            "The opponent's recovery clearly biases the backhand corner, exposing the opposite sideline."
+          ],
+          "cautions": [
+            "Running around your backhand exposes your own wide forehand side—judge ball quality and recover quickly.",
+            "Choose a balanced ball for the down-the-line change and keep margin inside the lines."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Run-Around Inside-Out",
+              "description": "Blue steps left to hit an inside-out forehand crosscourt, pulling Red toward the backhand corner."
+            },
+            {
+              "shot": 2,
+              "title": "Opponent Reply",
+              "description": "Ball returns toward middle; Red attempts to recover toward center."
+            },
+            {
+              "shot": 3,
+              "title": "Repeat Corner Pressure",
+              "description": "Another heavy inside-out forehand forces Red to reverse back into the same corner."
+            },
+            {
+              "shot": 4,
+              "title": "Opponent Reply",
+              "description": "Red is stretched again and struggles to reclaim central court."
+            },
+            {
+              "shot": 5,
+              "title": "Lock the Position",
+              "description": "A third ball into the same corner pins Red's stance further off-center."
+            },
+            {
+              "shot": 6,
+              "title": "Late Partial Recovery",
+              "description": "Red takes only half a step back toward center, still shaded toward the backhand side."
+            },
+            {
+              "shot": 7,
+              "title": "Inside-In Line Strike",
+              "description": "Blue accelerates inside-in down the open left line, forcing Red to sprint across the entire baseline."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "压偏一侧，再打直线",
+          "summary": "先让站位偏移，再利用另一侧",
+          "whenToUse": [
+            "来球给自己留下绕到正手击球的时间，能持续压住对手的一侧。",
+            "对手站位明显偏向反手角，另一侧出现可利用的空档。"
+          ],
+          "cautions": [
+            "绕正手会暴露自己的另一侧；需判断来球质量，并及时恢复覆盖。",
+            "直线进攻应选择平衡的击球机会，保留落点余量，不只追求贴边。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "绕正手 · 反斜线",
+              "description": "蓝方向左绕到反手位，用正手斜线；红方被带向右侧反手角；蓝方只向中央恢复一部分"
+            },
+            {
+              "shot": 2,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 3,
+              "title": "再压反手",
+              "description": "重复正手反斜线；红方刚回中又被迫折返；保持绕正手准备位置"
+            },
+            {
+              "shot": 4,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 5,
+              "title": "固定站位",
+              "description": "第三次攻击相同角落；红方站位越来越偏右；蓝方准备同样的绕正手动作"
+            },
+            {
+              "shot": 6,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方受压后向内回位半步，仍偏在反手侧"
+            },
+            {
+              "shot": 7,
+              "title": "正手直线抢攻",
+              "description": "沿蓝方左侧直线加速攻击空档；红方横跨整个底线追球；蓝方向中央恢复"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "壓偏一側，再打直線",
+          "summary": "先讓站位偏移，再利用另一側空檔。",
+          "whenToUse": [
+            "來球留有繞到正手擊球的時間，能持續壓住對手同一側。",
+            "對手站位明顯偏向反手角，另一側出現可利用空間。"
+          ],
+          "cautions": [
+            "繞正手會暴露自身另一側；須判斷來球品質並及時回位覆蓋。",
+            "直線進攻應挑選平衡機會，保留落點餘量而非只求貼邊。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "繞正手・反斜線",
+              "description": "藍方向左繞到反手位打出正手斜線；紅方被帶向右側反手角；藍方僅向中央恢復部分站位。"
+            },
+            {
+              "shot": 2,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 3,
+              "title": "再壓反手",
+              "description": "重複正手反斜線；紅方剛回中又被迫折返；維持繞正手準備位置。"
+            },
+            {
+              "shot": 4,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 5,
+              "title": "固定站位",
+              "description": "第三次攻擊相同角落；紅方站位越來越偏右；藍方維持相同準備動作。"
+            },
+            {
+              "shot": 6,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方受壓後僅向內回位半步，仍偏在反手側。"
+            },
+            {
+              "shot": 7,
+              "title": "正手直線搶攻",
+              "description": "沿藍方左側直線加速攻擊空檔；紅方橫跨整條底線追球；藍方向中央恢復。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": -3.5,
+              "y": 12.2
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": 0,
+              "y": -12.3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.2,
+              "y": -10.6
+            },
+            "recovery": {
+              "A": {
+                "x": -1.2,
+                "y": 12
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.4,
+              "y": 10
+            },
+            "recovery": {
+              "B": {
+                "x": 2.2,
+                "y": -12
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.5,
+              "y": -10.9
+            },
+            "recovery": {
+              "A": {
+                "x": -1.5,
+                "y": 11.8
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.5,
+              "y": 10
+            },
+            "recovery": {
+              "B": {
+                "x": 2.4,
+                "y": -12
+              }
+            }
+          },
+          {
+            "shot": 5,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.7,
+              "y": -11
+            },
+            "recovery": {
+              "A": {
+                "x": -1.8,
+                "y": 11.5
+              }
+            }
+          },
+          {
+            "shot": 6,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.4,
+              "y": 9.8
+            },
+            "recovery": {
+              "B": {
+                "x": 3.3,
+                "y": -11.8
+              }
+            }
+          },
+          {
+            "shot": 7,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.9,
+              "y": -8.5
+            },
+            "recovery": {
+              "A": {
+                "x": -1,
+                "y": 11
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-djokovic",
+      "slug": "djokovic",
+      "sport": "tennis",
+      "mode": "singles",
+      "category": "singles-construction",
+      "shotsCount": 7,
+      "durationSec": 17.77,
+      "diagramSvg": "assets/diagrams/djokovic.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/djokovic/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/djokovic/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/djokovic/"
+      },
+      "locales": {
+        "en": {
+          "title": "Repeat Crosscourt to Break Recovery Rhythm",
+          "summary": "Build a predictable crosscourt rhythm, then break it cleanly down the line.",
+          "whenToUse": [
+            "Your backhand crosscourt rally is steady enough to repeatedly drive balls deep into the same zone.",
+            "You spot the opponent cheating early toward center after each shot, opening the line."
+          ],
+          "cautions": [
+            "Changing direction requires solid balance, clean contact out in front, and safe net/sideline margin.",
+            "Read the opponent's actual recovery trigger instead of forcing the line change after a fixed shot count."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Deep Backhand Crosscourt",
+              "description": "Blue establishes a steady deep backhand crosscourt and recovers one step toward center."
+            },
+            {
+              "shot": 2,
+              "title": "Opponent Reply",
+              "description": "Red answers crosscourt and begins standard recovery toward the middle."
+            },
+            {
+              "shot": 3,
+              "title": "Repeat the Crosscourt",
+              "description": "Same direction and tempo lock both players into a predictable crosscourt exchange."
+            },
+            {
+              "shot": 4,
+              "title": "Opponent Reply",
+              "description": "Red continues recovering automatically toward the middle after contact."
+            },
+            {
+              "shot": 5,
+              "title": "Lock the Expectation",
+              "description": "A third crosscourt deepens Red's habit of anticipating another diagonal ball."
+            },
+            {
+              "shot": 6,
+              "title": "Early Recovery Tell",
+              "description": "Red takes an early step toward the middle, exposing the backhand line."
+            },
+            {
+              "shot": 7,
+              "title": "Backhand Line Strike",
+              "description": "With identical preparation, Blue redirects sharply down the line as Red freezes on the wrong foot."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "重复斜线，打破恢复节奏",
+          "summary": "重复建立预期，变线打破节奏",
+          "whenToUse": [
+            "反手斜线相持较稳定，能连续把球送到同一深区。",
+            "观察到对手提前向中央恢复，直线一侧出现空间。"
+          ],
+          "cautions": [
+            "变线需要站位平衡、击球点合适，并给边线和球网留出余量。",
+            "根据对手的实际恢复方向选择时机，不机械地打满固定拍数后变线。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "反手斜线",
+              "description": "稳定的反手深斜线；红方在反手侧迎球；蓝方向中央恢复一步"
+            },
+            {
+              "shot": 2,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 3,
+              "title": "重复斜线",
+              "description": "同方向、同节奏施压；红方再次回到反手角；双方形成击球后回中的节奏"
+            },
+            {
+              "shot": 4,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 5,
+              "title": "锁住反手",
+              "description": "继续维持斜线交换；红方开始惯性向中央恢复；蓝方仍在反手位准备"
+            },
+            {
+              "shot": 6,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方先稳定受压回球，再向中路恢复半步"
+            },
+            {
+              "shot": 7,
+              "title": "反手直线抢攻",
+              "description": "相同准备，向空出来的直线加速；红方停顿判断，再向另一侧启动；蓝方保持平衡"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "重複斜線，打破恢復節奏",
+          "summary": "重複建立預期，變線打破節奏。",
+          "whenToUse": [
+            "反手斜線相持較穩定，能連續將球送到同一深區。",
+            "觀察到對手提前向中央恢復，直線一側出現空間。"
+          ],
+          "cautions": [
+            "變線需要站位平衡、擊球點合適，並為邊線與球網留出餘量。",
+            "依對手實際恢復方向選擇時機，不機械地打滿固定拍數才變線。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "反手斜線",
+              "description": "穩定的反手深斜線；紅方在反手側迎球；藍方向中央恢復一步。"
+            },
+            {
+              "shot": 2,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 3,
+              "title": "重複斜線",
+              "description": "同方向、同節奏施壓；紅方再次回到反手角；雙方形成擊球後回中的節奏。"
+            },
+            {
+              "shot": 4,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 5,
+              "title": "鎖住反手",
+              "description": "繼續維持斜線交換；紅方開始慣性向中央恢復；藍方仍在反手位準備。"
+            },
+            {
+              "shot": 6,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方先穩定受壓回球，再向中路恢復半步。"
+            },
+            {
+              "shot": 7,
+              "title": "反手直線搶攻",
+              "description": "相同準備，向空出來的直線加速；紅方停頓判斷後再向另一側啟動；藍方保持平衡。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": -3,
+              "y": 12.3
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": 2.7,
+              "y": -12.3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3,
+              "y": -10.5
+            },
+            "recovery": {
+              "A": {
+                "x": -1.5,
+                "y": 12
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3,
+              "y": 10.5
+            },
+            "recovery": {
+              "B": {
+                "x": 1.9,
+                "y": -12
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.2,
+              "y": -10.7
+            },
+            "recovery": {
+              "A": {
+                "x": -1.6,
+                "y": 12
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.1,
+              "y": 10.4
+            },
+            "recovery": {
+              "B": {
+                "x": 1.7,
+                "y": -12
+              }
+            }
+          },
+          {
+            "shot": 5,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.3,
+              "y": -10.8
+            },
+            "recovery": {
+              "A": {
+                "x": -1.8,
+                "y": 12
+              }
+            }
+          },
+          {
+            "shot": 6,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.2,
+              "y": 10.5
+            },
+            "recovery": {
+              "B": {
+                "x": 3,
+                "y": -11.6
+              }
+            }
+          },
+          {
+            "shot": 7,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.9,
+              "y": -8
+            },
+            "recovery": {
+              "A": {
+                "x": -1,
+                "y": 11.8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-sinner",
+      "slug": "sinner",
+      "sport": "tennis",
+      "mode": "singles",
+      "category": "singles-construction",
+      "shotsCount": 5,
+      "durationSec": 13.11,
+      "diagramSvg": "assets/diagrams/sinner.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/sinner/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/sinner/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/sinner/"
+      },
+      "locales": {
+        "en": {
+          "title": "Steal Time on Every Shot",
+          "summary": "Take the ball earlier inside the court while pushing the opponent further behind the baseline.",
+          "whenToUse": [
+            "You can reliably take the ball on the rise to compress your opponent's preparation window.",
+            "Passive deep replies produce a shorter ball that lets you step inside the baseline to finish."
+          ],
+          "cautions": [
+            "Only step inside when ball depth and your balance permit—never rush blindly.",
+            "Taking time away does not mean swinging recklessly; stay ready to cover a redirected counter."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Fast Deep Crosscourt",
+              "description": "Blue drives a fast deep crosscourt, pushing Red near the sideline while holding baseline position."
+            },
+            {
+              "shot": 2,
+              "title": "Opponent Reply",
+              "description": "Red replies under time pressure toward middle."
+            },
+            {
+              "shot": 3,
+              "title": "Step In Early",
+              "description": "Blue takes the next ball earlier to the same side, shrinking Red's recovery time and stepping inside."
+            },
+            {
+              "shot": 4,
+              "title": "Short Forced Reply",
+              "description": "Rushed by pace, Red leaves a shorter ball and barely recovers one step inside."
+            },
+            {
+              "shot": 5,
+              "title": "Inside-Court Redirect",
+              "description": "Blue steps in on the short ball and accelerates into the open space before Red can recover."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "每一拍，都抢走一点时间",
+          "summary": "蓝方更靠前，红方更靠后",
+          "whenToUse": [
+            "自己能稳定提前击球，利用深度和节奏压缩对手的准备时间。",
+            "对手在底线后被动回球，出现较短来球时可以进入场内进攻。"
+          ],
+          "cautions": [
+            "是否前压取决于来球深度和自身平衡，不为抢时间盲目进入场内。",
+            "提前击球不等于一味加力；进攻后仍需覆盖对手可能的变线回球。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "深快斜线",
+              "description": "快速深斜线压制；红方退到边线附近；蓝方不再退后"
+            },
+            {
+              "shot": 2,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 3,
+              "title": "向前抢点",
+              "description": "更早击球，再压同侧；红方恢复时间继续缩短；蓝方进入底线内"
+            },
+            {
+              "shot": 4,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方勉强回出短球，只来得及向内恢复一步"
+            },
+            {
+              "shot": 5,
+              "title": "场内加速变线",
+              "description": "抢短球，加速攻击另一侧空档；红方来不及回中就要横向追球；蓝方占住场内"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "每一拍，都搶走一點時間",
+          "summary": "藍方更靠前，紅方更靠後。",
+          "whenToUse": [
+            "自己能穩定提前擊球，利用深度與節奏壓縮對手的準備時間。",
+            "對手在底線後被動回球，出現較短來球時可進入場內進攻。"
+          ],
+          "cautions": [
+            "是否前壓取決於來球深度與自身平衡，不為搶時間盲目進入場內。",
+            "提前擊球不等於一味加力；進攻後仍須覆蓋對手可能的變線回球。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "深快斜線",
+              "description": "快速深斜線壓制；紅方退到邊線附近；藍方不再退後。"
+            },
+            {
+              "shot": 2,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 3,
+              "title": "向前搶點",
+              "description": "更早擊球再壓同側；紅方恢復時間繼續縮短；藍方進入底線內。"
+            },
+            {
+              "shot": 4,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方勉強回出短球，僅來得及向內恢復一步。"
+            },
+            {
+              "shot": 5,
+              "title": "場內加速變線",
+              "description": "搶短球，加速攻擊另一側空檔；紅方來不及回中就需橫向追球；藍方佔住場內。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.4
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -1,
+              "y": -12
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.1,
+              "y": -10.8
+            },
+            "recovery": {
+              "A": {
+                "x": 1,
+                "y": 11.9
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 2,
+              "y": 8.8
+            },
+            "recovery": {
+              "B": {
+                "x": -2,
+                "y": -12.8
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.5,
+              "y": -11
+            },
+            "recovery": {
+              "A": {
+                "x": 1,
+                "y": 11.1
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 1.8,
+              "y": 7.7
+            },
+            "recovery": {
+              "B": {
+                "x": -3.2,
+                "y": -12.5
+              }
+            }
+          },
+          {
+            "shot": 5,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.9,
+              "y": -8.5
+            },
+            "recovery": {
+              "A": {
+                "x": 1,
+                "y": 10.8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-swiatek",
+      "slug": "swiatek",
+      "sport": "tennis",
+      "mode": "singles",
+      "category": "singles-construction",
+      "shotsCount": 5,
+      "durationSec": 12.52,
+      "diagramSvg": "assets/diagrams/swiatek.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/swiatek/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/swiatek/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/swiatek/"
+      },
+      "locales": {
+        "en": {
+          "title": "Pull Wide Off the Sideline, Then Exploit Open Court",
+          "summary": "Center → sideline → pulled off court → full-width finish.",
+          "whenToUse": [
+            "Your angled topspin forehand reliably pulls opponents toward or past the singles sideline.",
+            "Once the opponent is dragged wide off court, the opposite half opens for a clean redirect."
+          ],
+          "cautions": [
+            "Keep net clearance and sideline margin even on sharp angles rather than aiming purely for lines.",
+            "Complete your recovery first and choose the next shot based on the real return."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Sharp-Angle Forehand",
+              "description": "Blue targets wide near the sideline, prioritizing angle over raw depth, and recovers to center."
+            },
+            {
+              "shot": 2,
+              "title": "Opponent Reply",
+              "description": "Ball returns toward middle while Red starts scrambling back from wide."
+            },
+            {
+              "shot": 3,
+              "title": "Wider Diagonal Angle",
+              "description": "Blue widens the crosscourt angle again, dragging Red completely outside the singles sideline."
+            },
+            {
+              "shot": 4,
+              "title": "Opponent Reply",
+              "description": "Strretched off court, Red sends a neutral reply while facing a huge open gap."
+            },
+            {
+              "shot": 5,
+              "title": "Attack the Open Half",
+              "description": "Keeping safe margin inside the lines, Blue drives cleanly into the open opposite side."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "拉出边线，再利用全场",
+          "summary": "中央 → 边线 → 场外 → 全场追赶",
+          "whenToUse": [
+            "自己有稳定的正手斜线角度，能在平衡击球时把对手拉向边线。",
+            "对手被调动到场外，另一半场出现空间，可以改变进攻方向。"
+          ],
+          "cautions": [
+            "大角度落点仍要保留过网高度和边线余量，不只追求把球打得更宽。",
+            "先完成回位，再根据对手实际回球选择下一拍；并非每次拉开都适合立即变线。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "大角度正手",
+              "description": "落点靠边线，角度大于深度；红方被拉到单打边线；蓝方迅速回中"
+            },
+            {
+              "shot": 2,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 3,
+              "title": "更大的角度",
+              "description": "再次扩大斜线角度；红方跑出单打边线接球；蓝方恢复到中央附近"
+            },
+            {
+              "shot": 4,
+              "title": "对手回球",
+              "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+            },
+            {
+              "shot": 5,
+              "title": "加速攻击空档",
+              "description": "在界内留出余量，加速打到另一半场；红方从场外横穿全场；蓝方占据场内中路"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "拉出邊線，再利用全場",
+          "summary": "中央 → 邊線 → 場外 → 全場追趕。",
+          "whenToUse": [
+            "自己有穩定的正手斜線角度，能在平衡擊球時把對手拉向邊線。",
+            "對手被調動到場外，另一半場出現空間時可改變進攻方向。"
+          ],
+          "cautions": [
+            "大角度落點仍要保留過網高度與邊線餘量，不只追求把球打得更寬。",
+            "先完成回位，再依對手實際回球選擇下一拍；並非每次拉開都適合立即變線。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "大角度正手",
+              "description": "落點靠邊線，角度大於深度；紅方被拉到單打邊線；藍方迅速回中。"
+            },
+            {
+              "shot": 2,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 3,
+              "title": "更大的角度",
+              "description": "再次擴大斜線角度；紅方跑出單打邊線接球；藍方恢復到中央附近。"
+            },
+            {
+              "shot": 4,
+              "title": "對手回球",
+              "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+            },
+            {
+              "shot": 5,
+              "title": "加速攻擊空檔",
+              "description": "在界內留出餘量，加速打到另一半場；紅方從場外橫穿全場；藍方佔據場內中路。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2.7,
+              "y": 12.1
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": 0,
+              "y": -12.2
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.6,
+              "y": -7.8
+            },
+            "recovery": {
+              "A": {
+                "x": 0.3,
+                "y": 11.8
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 2.5,
+              "y": 9.4
+            },
+            "recovery": {
+              "B": {
+                "x": -2.8,
+                "y": -12
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -4,
+              "y": -6.8
+            },
+            "recovery": {
+              "A": {
+                "x": 0.5,
+                "y": 10.8
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.7,
+              "y": 8.6
+            },
+            "recovery": {
+              "B": {
+                "x": -3.8,
+                "y": -11
+              }
+            }
+          },
+          {
+            "shot": 5,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 3.9,
+              "y": -8
+            },
+            "recovery": {
+              "A": {
+                "x": 0.5,
+                "y": 10
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-wide-poach",
+      "slug": "wide-poach",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-serving",
+      "shotsCount": 3,
+      "durationSec": 7.51,
+      "diagramSvg": "assets/diagrams/wide-poach.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/wide-poach/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/wide-poach/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/wide-poach/"
+      },
+      "locales": {
+        "en": {
+          "title": "Wide Serve + Partner Poach",
+          "summary": "Pull the returner wide with your serve so the net partner can cut diagonally across the middle.",
+          "whenToUse": [
+            "The returner favors crosscourt returns and your wide serve reliably pulls them off the court."
+          ],
+          "cautions": [
+            "Once the net partner poaches, the server must slide across to cover the vacated sideline against a down-the-line reply."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Wide Serve",
+              "description": "A serves wide into the diagonal box while net partner C watches the returner's contact."
+            },
+            {
+              "shot": 2,
+              "title": "C Cuts Diagonally",
+              "description": "C poaches across the middle while A slides laterally to cover the left sideline left by C."
+            },
+            {
+              "shot": 3,
+              "title": "Angled Volley to Open Forecourt",
+              "description": "With the returner still pinned deep, C volleys into the open short angle while A guards behind."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "外角发球 + 搭档抢网",
+          "summary": "发球拉开接发人，搭档向前斜切截击。",
+          "whenToUse": [
+            "接发人习惯回斜线，发球能稳定拉开角度。"
+          ],
+          "cautions": [
+            "搭档抢网后，发球人必须补到另一侧，警惕直线回球。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "外角发球",
+              "description": "A 发向对角发球区，C 观察接发人的触球。"
+            },
+            {
+              "shot": 2,
+              "title": "C 斜向抢网",
+              "description": "C 向前斜切，A 横移补住 C 留出的左侧。"
+            },
+            {
+              "shot": 3,
+              "title": "斜截开放前场",
+              "description": "接发人仍在后场，C 把截击送向其前方的短角空档，A 继续覆盖后场。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "外角發球 + 搭檔搶網",
+          "summary": "發球拉開接發人，搭檔向前斜切截擊。",
+          "whenToUse": [
+            "接發人習慣回斜線，發球能穩定拉開角度。"
+          ],
+          "cautions": [
+            "搭檔搶網後，發球人必須補到另一側，防範直線回球。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "外角發球",
+              "description": "A 發向對角發球區，C 觀察接發人的觸球。"
+            },
+            {
+              "shot": 2,
+              "title": "C 斜向搶網",
+              "description": "C 向前斜切，A 橫移補住 C 留出的左側。"
+            },
+            {
+              "shot": 3,
+              "title": "斜截開放前場",
+              "description": "接發人仍在後場，C 把截擊送向其前方的短角空檔，A 繼續覆蓋後場。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "serve",
+            "target": {
+              "x": -2.5882352941176476,
+              "y": -5.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 9
+              },
+              "C": {
+                "x": -1.4,
+                "y": 2.8
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.9000000000000004,
+              "y": 2.5
+            },
+            "recovery": {
+              "A": {
+                "x": -2.5,
+                "y": 8
+              },
+              "B": {
+                "x": -3,
+                "y": -11.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -4.5027,
+              "y": -2.9984
+            },
+            "recovery": {
+              "A": {
+                "x": -2.5,
+                "y": 6.5
+              },
+              "C": {
+                "x": 1.5,
+                "y": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-body-poach",
+      "slug": "body-poach",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-serving",
+      "shotsCount": 3,
+      "durationSec": 7.55,
+      "diagramSvg": "assets/diagrams/body-poach.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/body-poach/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/body-poach/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/body-poach/"
+      },
+      "locales": {
+        "en": {
+          "title": "Body Serve + Squeeze the Middle",
+          "summary": "Jam the returner's swing path with a body serve so both partners close off the center lane.",
+          "whenToUse": [
+            "The returner uses a big backswing and struggles when jammed by a serve into the body."
+          ],
+          "cautions": [
+            "A short, weak body serve invites an aggressive swing; the net player should stay still until contact so they don't tip their move."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Body Serve",
+              "description": "A serves directly at the returner's hip/body while C stays low and balanced at the net."
+            },
+            {
+              "shot": 2,
+              "title": "Middle Volley Intercept",
+              "description": "C steps from the left to cut off the jammed middle reply while A holds the right lane without switching early."
+            },
+            {
+              "shot": 3,
+              "title": "Finish Into Open Space",
+              "description": "C punches the volley into the open space ahead of the returner and resets left while A tracks forward."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "追身发球 + 封中路",
+          "summary": "限制接发挥拍空间，两人一起压缩中路。",
+          "whenToUse": [
+            "对手接发准备幅度大，追身发球能限制角度。"
+          ],
+          "cautions": [
+            "发球落点过浅会给对手抢攻机会，网前人不要过早暴露方向。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "追身发球",
+              "description": "A 发向对手身体方向，C 保持低重心等待。"
+            },
+            {
+              "shot": 2,
+              "title": "中路截击",
+              "description": "C 从左侧封住中路回球，A 留在右侧覆盖直线和身后，不提前换边。"
+            },
+            {
+              "shot": 3,
+              "title": "封中路后截向空档",
+              "description": "C 截向接发人前方的空档后回到左侧，A 沿右侧跟进，两人保持左右分工。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "追身發球 + 封中路",
+          "summary": "限制接發揮拍空間，兩人一起壓縮中路。",
+          "whenToUse": [
+            "對手接發準備幅度大，追身發球能限制角度。"
+          ],
+          "cautions": [
+            "發球落點過淺會給對手搶攻機會，網前人不要過早暴露方向。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "追身發球",
+              "description": "A 發向對手身體方向，C 保持低重心等待。"
+            },
+            {
+              "shot": 2,
+              "title": "中路截擊",
+              "description": "C 從左側封住中路回球，A 留在右側覆蓋直線與身後，不提前換邊。"
+            },
+            {
+              "shot": 3,
+              "title": "封中路後截向空檔",
+              "description": "C 截向接發人前方的空檔後回到左側，A 沿右側跟進，兩人保持左右分工。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "serve",
+            "target": {
+              "x": -1.3975903614457832,
+              "y": -5.5
+            },
+            "recovery": {
+              "A": {
+                "x": 1.8,
+                "y": 9
+              },
+              "C": {
+                "x": -1,
+                "y": 2.5
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.20000000000000018,
+              "y": 2.799999999999999
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 8
+              },
+              "B": {
+                "x": -2,
+                "y": -11.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -4.50061,
+              "y": -5.000420000000001
+            },
+            "recovery": {
+              "A": {
+                "x": 2.2,
+                "y": 5.5
+              },
+              "C": {
+                "x": -1.3,
+                "y": 2.6
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-i-formation",
+      "slug": "i-formation",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-serving",
+      "shotsCount": 3,
+      "durationSec": 7.51,
+      "diagramSvg": "assets/diagrams/i-formation.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/i-formation/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/i-formation/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/i-formation/"
+      },
+      "locales": {
+        "en": {
+          "title": "I-Formation + Pre-Planned Split",
+          "summary": "The net player crouches at center T, then both partners split pre-agreed lanes after the serve.",
+          "whenToUse": [
+            "The returner is too comfortable against standard doubles positioning and you can signal moves beforehand."
+          ],
+          "cautions": [
+            "The net player must stay low below the serve trajectory and both partners must never cover the same side."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Center Serve Over Low Partner",
+              "description": "C crouches low in the middle out of the serve path as A serves diagonally."
+            },
+            {
+              "shot": 2,
+              "title": "Pre-Planned Left Coverage",
+              "description": "C breaks left to take the left half while A covers the right side and deep lane behind."
+            },
+            {
+              "shot": 3,
+              "title": "Short-Angle Finish",
+              "description": "Holding the left lane, C punches a volley into the open short angle as A maintains lateral spacing."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "I 字阵型 + 约定分边",
+          "summary": "网前人居中蹲守，发球后按约定分边。",
+          "whenToUse": [
+            "接发人已适应常规站位，两人能提前约定移动方向。"
+          ],
+          "cautions": [
+            "网前人起身和移动要避开发球线路，不能两人同时守同一侧。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "中路发球",
+              "description": "C 以低姿态避开球路，A 发向对角发球区。"
+            },
+            {
+              "shot": 2,
+              "title": "按约定守左侧",
+              "description": "C 封左半场，A 守右侧和身后空间。"
+            },
+            {
+              "shot": 3,
+              "title": "截击打开短角",
+              "description": "C 守住约定的左侧后加速截向开放短角，A 在右侧补位并保留横向间距。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "I 字陣型 + 約定分邊",
+          "summary": "網前人居中蹲守，發球後依約定分邊。",
+          "whenToUse": [
+            "接發人已適應常規站位，兩人能提前約定移動方向。"
+          ],
+          "cautions": [
+            "網前人起身與移動要避開發球線路，不能兩人同時守同一側。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "中路發球",
+              "description": "C 以低姿態避開球路，A 發向對角發球區。"
+            },
+            {
+              "shot": 2,
+              "title": "依約定守左側",
+              "description": "C 封左半場，A 守右側與身後空間。"
+            },
+            {
+              "shot": 3,
+              "title": "截擊打開短角",
+              "description": "C 守住約定的左側後加速截向開放短角，A 在右側補位並保留橫向間距。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 0.7,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": 0,
+              "y": 3.5
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "serve",
+            "target": {
+              "x": -1.6039999999999999,
+              "y": -5.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2.2,
+                "y": 9
+              },
+              "C": {
+                "x": -1.8,
+                "y": 3
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": -2.6,
+              "y": 2.3000000000000007
+            },
+            "recovery": {
+              "A": {
+                "x": 2.2,
+                "y": 7
+              },
+              "B": {
+                "x": -2,
+                "y": -11.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -5.00033,
+              "y": -3.0000400000000003
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 5
+              },
+              "C": {
+                "x": -2,
+                "y": 2.2
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-australian",
+      "slug": "australian",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-serving",
+      "shotsCount": 4,
+      "durationSec": 8.29,
+      "diagramSvg": "assets/diagrams/australian.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/australian/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/australian/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/australian/"
+      },
+      "locales": {
+        "en": {
+          "title": "Australian Formation + Force Down the Line",
+          "summary": "Server and net partner start on the same side to take away the returner's favorite crosscourt lane.",
+          "whenToUse": [
+            "The opponent hits steady crosscourt returns but lacks comfort redirecting down the line."
+          ],
+          "cautions": [
+            "The server must sprint across immediately after serving to cover the exposed down-the-line alley."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Same-Side Serve Setup",
+              "description": "C starts on the same side as server A; A immediately moves left after contact."
+            },
+            {
+              "shot": 2,
+              "title": "Cover the Line Return",
+              "description": "A intercepts the forced down-the-line return on the left while C pinches toward center."
+            },
+            {
+              "shot": 3,
+              "title": "Test Crosscourt vs Net",
+              "description": "A sends a crosscourt ball toward D at net while C stays ready on the right side."
+            },
+            {
+              "shot": 4,
+              "title": "Net Volley Reply",
+              "description": "D volleys back toward A's side, requiring both sides to adjust for the next exchange."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "澳式站位 + 逼直线",
+          "summary": "发球人与搭档同侧，打破习惯性斜线接发。",
+          "whenToUse": [
+            "对手斜线接发很稳定，但直线变化较弱。"
+          ],
+          "cautions": [
+            "发球人必须及时覆盖开放的直线通道。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "同侧站位发球",
+              "description": "C 留在 A 同侧，A 发球后立即向左移动。"
+            },
+            {
+              "shot": 2,
+              "title": "覆盖直线接发",
+              "description": "A 接住左侧直线球，C 向中路靠拢。"
+            },
+            {
+              "shot": 3,
+              "title": "斜线试压网前",
+              "description": "A 从左侧打回斜线，D 能在网前截回；C 留在右侧准备下一拍，A 保留后场覆盖。"
+            },
+            {
+              "shot": 4,
+              "title": "网前截击回压",
+              "description": "D 在网前截击，将球回压 A 一侧；对手需要调整站位并准备下一拍。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "澳式站位 + 逼直線",
+          "summary": "發球人與搭檔同側，打破習慣性斜線接發。",
+          "whenToUse": [
+            "對手斜線接發很穩定，但直線變化較弱。"
+          ],
+          "cautions": [
+            "發球人必須及時覆蓋開放的直線通道。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "同側站位發球",
+              "description": "C 留在 A 同側，A 發球後立即向左移動。"
+            },
+            {
+              "shot": 2,
+              "title": "覆蓋直線接發",
+              "description": "A 接住左側直線球，C 向中路靠攏。"
+            },
+            {
+              "shot": 3,
+              "title": "斜線試壓網前",
+              "description": "A 從左側打回斜線，D 能在網前截回；C 留在右側準備下一拍，A 保留後場覆蓋。"
+            },
+            {
+              "shot": 4,
+              "title": "網前截擊回壓",
+              "description": "D 在網前截擊，將球回壓 A 一側；對手需要調整站位並準備下一拍。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "serve",
+            "target": {
+              "x": -1.5999999999999996,
+              "y": -5.5
+            },
+            "recovery": {
+              "A": {
+                "x": -2.8,
+                "y": 9
+              },
+              "C": {
+                "x": 1.5,
+                "y": 2.5
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": -3.609,
+              "y": 8.641000000000002
+            },
+            "recovery": {
+              "B": {
+                "x": -2.5,
+                "y": -11.5
+              },
+              "C": {
+                "x": 0.4,
+                "y": 2.4
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "D",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.1280000000000001,
+              "y": -5.5
+            },
+            "recovery": {
+              "A": {
+                "x": -2.3,
+                "y": 8
+              },
+              "C": {
+                "x": 1,
+                "y": 2.2
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "D",
+            "receiver": "A",
+            "stroke": "volley",
+            "target": {
+              "x": -4,
+              "y": 10.5
+            },
+            "recovery": {
+              "A": {
+                "x": -4.1629626343954005,
+                "y": 11.129240160662771
+              },
+              "B": {
+                "x": 0.38736134185584126,
+                "y": -11.5
+              },
+              "C": {
+                "x": 0.690849732948721,
+                "y": 4.8
+              },
+              "D": {
+                "x": -0.672065797937563,
+                "y": -2.3499999999999996
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-fake-poach",
+      "slug": "fake-poach",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-serving",
+      "shotsCount": 3,
+      "durationSec": 7.56,
+      "diagramSvg": "assets/diagrams/fake-poach.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/fake-poach/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/fake-poach/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/fake-poach/"
+      },
+      "locales": {
+        "en": {
+          "title": "Fake Poach + Guard the Line",
+          "summary": "Flash an early poach signal to tempt a line return, then snap back to shut down the alley.",
+          "whenToUse": [
+            "You notice the returner watching the net player and redirecting down the line whenever they see movement."
+          ],
+          "cautions": [
+            "Keep your weight balanced during the fake step—never overcommit so far that you cannot recover to the alley."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Serve & Fake Step",
+              "description": "C takes one controlled step toward the middle while A stays ready to cover crosscourt."
+            },
+            {
+              "shot": 2,
+              "title": "Snap Back to Shut the Line",
+              "description": "C pulls back into the alley and intercepts the baited down-the-line return."
+            },
+            {
+              "shot": 3,
+              "title": "Short-Angle Volley Finish",
+              "description": "After cutting off the line return, C puts the volley away into the open short angle ahead of the returner."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "假抢网 + 守直线",
+          "summary": "先给出抢网信号，再回到直线通道。",
+          "whenToUse": [
+            "对手会根据网前人的提前移动改变接发方向。"
+          ],
+          "cautions": [
+            "假动作要留得住重心，不能真把直线完全让开。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "发球与假移动",
+              "description": "C 向中路迈一步，A 保持对斜线的覆盖。"
+            },
+            {
+              "shot": 2,
+              "title": "回撤封直线",
+              "description": "C 收回重心守直线，截住接发人的变线。"
+            },
+            {
+              "shot": 3,
+              "title": "封直线后截短角",
+              "description": "C 截住直线来球后，加速截向后场接发人前方的短角空档。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "假搶網 + 守直線",
+          "summary": "先給出搶網訊號，再回到直線通道。",
+          "whenToUse": [
+            "對手會根據網前人的提前移動改變接發方向。"
+          ],
+          "cautions": [
+            "假動作要留得住重心，不能真把直線完全讓開。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "發球與假移動",
+              "description": "C 向中路邁一步，A 保持對斜線的覆蓋。"
+            },
+            {
+              "shot": 2,
+              "title": "回撤封直線",
+              "description": "C 收回重心守直線，截住接發人的變線。"
+            },
+            {
+              "shot": 3,
+              "title": "封直線後截短角",
+              "description": "C 截住直線來球後，加速截向後場接發人前方的短角空檔。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "serve",
+            "target": {
+              "x": -1.5999999999999996,
+              "y": -5.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 9
+              },
+              "C": {
+                "x": -0.3,
+                "y": 2.8
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": -3,
+              "y": 2.8000000000000007
+            },
+            "recovery": {
+              "A": {
+                "x": 1.5,
+                "y": 8
+              },
+              "B": {
+                "x": -2.3,
+                "y": -11.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -5.00013,
+              "y": -1.5004099999999996
+            },
+            "recovery": {
+              "A": {
+                "x": 1.8,
+                "y": 6
+              },
+              "C": {
+                "x": -2.1,
+                "y": 2.3
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-low-return",
+      "slug": "low-return",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-returning",
+      "shotsCount": 3,
+      "durationSec": 6.81,
+      "diagramSvg": "assets/diagrams/low-return.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/low-return/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/low-return/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/low-return/"
+      },
+      "locales": {
+        "en": {
+          "title": "Low Crosscourt Return + Follow Forward",
+          "summary": "Keep the return away from the net poacher, find the rushing server low, and follow in together.",
+          "whenToUse": [
+            "Facing a serve-and-volleyer when the net partner has not sealed the crosscourt return lane."
+          ],
+          "cautions": [
+            "A crosscourt return does not guarantee a low volley—watch the server's contact and split-step before closing in."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Crosscourt to the Server",
+              "description": "A steers the return past net player D toward incoming server B as C steps up the left lane."
+            },
+            {
+              "shot": 2,
+              "title": "Absorb the First Volley",
+              "description": "A handles B's reply on the right while C guards the left and center without crossing lanes."
+            },
+            {
+              "shot": 3,
+              "title": "Drive Through the Middle",
+              "description": "With both opponents up at net, A drives the reply firmly deep between them while C covers the open side."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "斜线接发 + 跟进",
+          "summary": "接发绕开网前搭档，沿斜线找到发球人，再随回球推进。",
+          "whenToUse": [
+            "面对发球上网，网前搭档没有封住斜线接发通道。"
+          ],
+          "cautions": [
+            "斜线接发不保证对手只能低位截击；跟进前观察回球，在对手击球前完成垫步。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "斜线找到发球人",
+              "description": "A 绕开 D，将接发送向正在上网的 B；C 沿自己的左侧通道前移。"
+            },
+            {
+              "shot": 2,
+              "title": "跟进接住回截",
+              "description": "A 在右侧接住 B 的回截，C 守左侧与中路，不跨进 A 的通道。"
+            },
+            {
+              "shot": 3,
+              "title": "加速截穿中路",
+              "description": "两名对手都在前场，A 把回截加速送进两人之间的深区，C 守住另一侧。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "斜線接發 + 跟進",
+          "summary": "接發繞開網前搭檔，沿斜線找到發球人，再隨回球推進。",
+          "whenToUse": [
+            "面對發球上網，網前搭檔沒有封住斜線接發通道。"
+          ],
+          "cautions": [
+            "斜線接發不保證對手只能低位截擊；跟進前觀察回球，在對手擊球前完成墊步。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "斜線找到發球人",
+              "description": "A 繞開 D，將接發送向正在上網的 B；C 沿自己的左側通道前移。"
+            },
+            {
+              "shot": 2,
+              "title": "跟進接住回截",
+              "description": "A 在右側接住 B 的回截，C 守左側與中路，不跨進 A 的通道。"
+            },
+            {
+              "shot": 3,
+              "title": "加速截穿中路",
+              "description": "兩名對手都在前場，A 把回截加速送進兩人之間的深區，C 守住另一側。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 3.4,
+              "y": 12
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -2.5,
+              "y": -7
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 6
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2.3,
+              "y": -2.5
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -2.4,
+              "y": -5.800000000000001
+            },
+            "recovery": {
+              "A": {
+                "x": 2.3,
+                "y": 8
+              },
+              "C": {
+                "x": -2.2,
+                "y": 4
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "volley",
+            "target": {
+              "x": 2.6999999999999997,
+              "y": 6.500000000000001
+            },
+            "recovery": {
+              "B": {
+                "x": -2.2,
+                "y": -4
+              },
+              "C": {
+                "x": -1.7,
+                "y": 3.2
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": 0.00038999999999989043,
+              "y": -10.804300000000001
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 3.8
+              },
+              "C": {
+                "x": -1.5,
+                "y": 2.6
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-return-line",
+      "slug": "return-line",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-returning",
+      "shotsCount": 3,
+      "durationSec": 6.58,
+      "diagramSvg": "assets/diagrams/return-line.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/return-line/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/return-line/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/return-line/"
+      },
+      "locales": {
+        "en": {
+          "title": "Down-the-Line Return + Pinch the Middle",
+          "summary": "When the net poacher leaves the alley early, strike down the line and immediately cover center.",
+          "whenToUse": [
+            "The opponent's net player poaches early and leaves a clear down-the-line passing corridor."
+          ],
+          "cautions": [
+            "The down-the-line alley has smaller margin over a higher part of the net—leave safe sideline clearance."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Down-the-Line Strike",
+              "description": "A drives the return past D's outside edge while C immediately pinches toward center."
+            },
+            {
+              "shot": 2,
+              "title": "Cover the Center Counter",
+              "description": "C intercepts the hurried middle reply while A protects the right half of the court."
+            },
+            {
+              "shot": 3,
+              "title": "Opposite Short-Angle Volley",
+              "description": "C redirects the middle ball into the open opposite short angle as A tracks forward."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "接发直线 + 防中路",
+          "summary": "趁网前人向中间移动，变直线后及时补中路。",
+          "whenToUse": [
+            "对方网前人提前抢网，直线通道已经打开。"
+          ],
+          "cautions": [
+            "直线可用宽度较小，要留出边线余量。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "变直线穿越",
+              "description": "A 攻击 D 外侧，C 向中路移动防下一拍。"
+            },
+            {
+              "shot": 2,
+              "title": "预防中路回球",
+              "description": "C 提前覆盖中路，A 守住右半场。"
+            },
+            {
+              "shot": 3,
+              "title": "反侧短角截击",
+              "description": "C 把中路来球送向反侧的短角，A 跟进守住另一半场。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "接發直線 + 防中路",
+          "summary": "趁網前人向中間移動，變直線後及時補中路。",
+          "whenToUse": [
+            "對方網前人提前搶網，直線通道已經打開。"
+          ],
+          "cautions": [
+            "直線可用寬度較小，要留出邊線餘量。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "變直線穿越",
+              "description": "A 攻擊 D 外側，C 向中路移動防下一拍。"
+            },
+            {
+              "shot": 2,
+              "title": "預防中路回球",
+              "description": "C 提前覆蓋中路，A 守住右半場。"
+            },
+            {
+              "shot": 3,
+              "title": "反側短角截擊",
+              "description": "C 把中路來球送向反側的短角，A 跟進守住另一半場。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 3.2,
+              "y": 12
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -2.5,
+              "y": -10
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 5
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 0.3,
+              "y": -2.5
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "D",
+            "stroke": "topspin",
+            "target": {
+              "x": 4.07,
+              "y": -6.096
+            },
+            "recovery": {
+              "A": {
+                "x": 1.8,
+                "y": 9.5
+              },
+              "B": {
+                "x": -1.8,
+                "y": -10
+              },
+              "C": {
+                "x": -0.8,
+                "y": 4
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "D",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": -0.2999999999999998,
+              "y": 3.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 7
+              },
+              "B": {
+                "x": -1.5,
+                "y": -8
+              },
+              "D": {
+                "x": 3,
+                "y": -6
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -4.50036,
+              "y": -2.00014
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 5
+              },
+              "C": {
+                "x": -1.5,
+                "y": 3
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-return-lob",
+      "slug": "return-lob",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-returning",
+      "shotsCount": 3,
+      "durationSec": 7.16,
+      "diagramSvg": "assets/diagrams/return-lob.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/return-lob/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/return-lob/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/return-lob/"
+      },
+      "locales": {
+        "en": {
+          "title": "Topspin Return Lob + Advance Together",
+          "summary": "Lift a deep lob over the aggressive net player to force an opponent switch, then close the net together.",
+          "whenToUse": [
+            "The opposing net player crowds the net tightly, leaving high space overhead for a deep lob."
+          ],
+          "cautions": [
+            "A short or low lob will be put away with an overhead—confirm the ball clears the net player before moving forward."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Lob Over the Net Player",
+              "description": "B scrambles across to chase the lob as D switches back; A and C advance together once the ball clears."
+            },
+            {
+              "shot": 2,
+              "title": "Step In on the Defensive Reply",
+              "description": "A meets the scrambled reply inside the court while C covers left and center."
+            },
+            {
+              "shot": 3,
+              "title": "Short-Angle Volley Finish",
+              "description": "Before B can recover forward, A punches a volley into the open short angle in front of them."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "接发挑高 + 共同前压",
+          "summary": "挑过网前人，让对手转身，搭档一起向前。",
+          "whenToUse": [
+            "对方网前人压得很近，有足够空间打出有高度的挑高。"
+          ],
+          "cautions": [
+            "挑高不够深或不够高会被高压，先确认球已越过对手再前压。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "挑高越过网前",
+              "description": "B 从后场横移去接挑高，D 换到另一侧并退到发球线后；A 与 C 随已越过对手的挑高前压。"
+            },
+            {
+              "shot": 2,
+              "title": "转身救球后跟进",
+              "description": "A 在场内接球，C 守住左侧与中间；对方 D 留在换边后的后侧，等待 B 的救球结果。"
+            },
+            {
+              "shot": 3,
+              "title": "挑高后再截短角",
+              "description": "B 刚从后场救回挑高，A 截到其前方的短角空档，C 与 A 保持横向间距。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "接發挑高 + 共同前壓",
+          "summary": "挑過網前人，讓對手轉身，搭檔一起向前。",
+          "whenToUse": [
+            "對方網前人壓得很近，有足夠空間打出有高度的挑高。"
+          ],
+          "cautions": [
+            "挑高不夠深或不夠高會被高壓，先確認球已越過對手再前壓。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "挑高越過網前",
+              "description": "B 從後場橫移去接挑高，D 換到另一側並退到發球線後；A 與 C 隨已越過對手的挑高前壓。"
+            },
+            {
+              "shot": 2,
+              "title": "轉身救球後跟進",
+              "description": "A 在場內接球，C 守住左側與中間；對方 D 留在換邊後的後側，等待 B 的救球結果。"
+            },
+            {
+              "shot": 3,
+              "title": "挑高后再截短角",
+              "description": "B 剛從後場救回挑高，A 截到其前方的短角空檔，C 與 A 保持橫向間距。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 3,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -2.5,
+              "y": -9
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 6
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -2
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "lob",
+            "target": {
+              "x": 3.609,
+              "y": -9.25
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 8
+              },
+              "C": {
+                "x": -2,
+                "y": 4
+              },
+              "D": {
+                "x": -2.5,
+                "y": -7
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "topspin",
+            "target": {
+              "x": 1.8,
+              "y": 5
+            },
+            "recovery": {
+              "B": {
+                "x": 2.7,
+                "y": -11
+              },
+              "C": {
+                "x": -1.7,
+                "y": 3
+              },
+              "D": {
+                "x": -2,
+                "y": -7
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": 4.497000000000001,
+              "y": -2.99965
+            },
+            "recovery": {
+              "A": {
+                "x": 1.8,
+                "y": 3
+              },
+              "C": {
+                "x": -1.7,
+                "y": 2.8
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-two-up",
+      "slug": "two-up",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-net-defense",
+      "shotsCount": 3,
+      "durationSec": 6.59,
+      "diagramSvg": "assets/diagrams/two-up.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/two-up/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/two-up/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/two-up/"
+      },
+      "locales": {
+        "en": {
+          "title": "Both at Net + Deep-Then-Short Combo",
+          "summary": "Pin the opponents behind the baseline with a deep volley first, then drop the next ball into the short angle.",
+          "whenToUse": [
+            "Your pair holds both spots at the net while the opponents remain pinned near the baseline."
+          ],
+          "cautions": [
+            "Avoid crowding right on top of the net together—stay alert for lobs and protect the center gap."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Deep Pinning Volley",
+              "description": "A punches a deep volley to hold the opponents back as C slides gently toward center."
+            },
+            {
+              "shot": 2,
+              "title": "Partner Covers Middle Reply",
+              "description": "C handles the middle reply on their side while A protects the opposite half."
+            },
+            {
+              "shot": 3,
+              "title": "Short-Angle Putaway",
+              "description": "With the opponents still stuck deep, C angles the next volley softly into the open forecourt."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "双上网 + 深浅结合",
+          "summary": "先用深截击把对手留在底线，再把下一拍送进短角空档。",
+          "whenToUse": [
+            "已经建立双上网站位，对手仍在底线。"
+          ],
+          "cautions": [
+            "不要两人同时贴网，留意挑高和两人中间的空档。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "深截击压底线",
+              "description": "A 压深，C 随球向中间靠拢。"
+            },
+            {
+              "shot": 2,
+              "title": "搭档接中路球",
+              "description": "C 处理靠自己一侧的中路球，A 守另一半。"
+            },
+            {
+              "shot": 3,
+              "title": "深截击后放短角",
+              "description": "先把对手留在底线，再由 C 将下一拍截向开放的短角，A 保持另一侧覆盖。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "雙上網 + 深淺結合",
+          "summary": "先用深截擊把對手留在底線，再把下一拍送進短角空檔。",
+          "whenToUse": [
+            "已經建立雙上網站位，對手仍在底線。"
+          ],
+          "cautions": [
+            "不要兩人同時貼網，留意挑高與兩人中間的空檔。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "深截擊壓底線",
+              "description": "A 壓深，C 隨球向中間靠攏。"
+            },
+            {
+              "shot": 2,
+              "title": "搭檔接中路球",
+              "description": "C 處理靠自己一側的中路球，A 守另一半。"
+            },
+            {
+              "shot": 3,
+              "title": "深截擊後放短角",
+              "description": "先把對手留在底線，再由 C 將下一拍截向開放的短角，A 保持另一側覆蓋。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 3
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 3,
+              "y": -12.5
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -1.654,
+              "y": -10.224
+            },
+            "recovery": {
+              "A": {
+                "x": 1.5,
+                "y": 3
+              },
+              "C": {
+                "x": -1.6,
+                "y": 2.5
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": -0.8,
+              "y": 2.4000000000000004
+            },
+            "recovery": {
+              "A": {
+                "x": 2.1,
+                "y": 2.8
+              },
+              "B": {
+                "x": -2,
+                "y": -11
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "D",
+            "stroke": "volley",
+            "target": {
+              "x": 4.50004,
+              "y": -1.99959
+            },
+            "recovery": {
+              "A": {
+                "x": 2.7,
+                "y": 2.7
+              },
+              "C": {
+                "x": -0.8,
+                "y": 2.5
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-middle-pressure",
+      "slug": "middle-pressure",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-net-defense",
+      "shotsCount": 3,
+      "durationSec": 5.54,
+      "diagramSvg": "assets/diagrams/middle-pressure.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/middle-pressure/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/middle-pressure/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/middle-pressure/"
+      },
+      "locales": {
+        "en": {
+          "title": "Sustained Middle Pressure",
+          "summary": "Direct replies cleanly between both opponents to squeeze angles while keeping your left-right defense intact.",
+          "whenToUse": [
+            "Both opponents are at the net or their middle communication looks hesitant."
+          ],
+          "cautions": [
+            "The middle is not unguarded—floating balls high or soft will still be volleyed away, so keep outer lanes protected."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Topspin Through the Middle",
+              "description": "A sends a heavy ball between B and D while C recovers toward center without surrendering the left lane."
+            },
+            {
+              "shot": 2,
+              "title": "Partner Stabilizes the Reply",
+              "description": "C absorbs the reply and A recovers cleanly rather than rushing alone."
+            },
+            {
+              "shot": 3,
+              "title": "Repeat Center Pressure",
+              "description": "C directs another ball into the middle seam while A guards the right half for the next shot."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "连续压中路",
+          "summary": "连续向两人之间回球，保持左右防守，等待更好的进攻机会。",
+          "whenToUse": [
+            "对手双上网，或两人中间的沟通不稳定。"
+          ],
+          "cautions": [
+            "中路并非无人防守；回球过软或过高仍会被截击，两人要留住左右底线通道。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "上旋送向中路",
+              "description": "A 把球送向两人之间，B 仍可横移截击；C 向中央恢复但保留左侧间距。"
+            },
+            {
+              "shot": 2,
+              "title": "搭档稳住来球",
+              "description": "C 接球，A 随球恢复，不独自冲网。"
+            },
+            {
+              "shot": 3,
+              "title": "继续回向中间",
+              "description": "C 再把球送向中间，A 留住右半场并准备下一拍；这段展示持续组织，不保证直接得分。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "連續壓中路",
+          "summary": "連續向兩人之間回球，保持左右防守，等待更好的進攻機會。",
+          "whenToUse": [
+            "對手雙上網，或兩人中間的溝通不穩定。"
+          ],
+          "cautions": [
+            "中路並非無人防守；回球過軟或過高仍會被截擊，兩人要留住左右底線通道。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "上旋送向中路",
+              "description": "A 把球送向兩人之間，B 仍可橫移截擊；C 向中央恢復但保留左側間距。"
+            },
+            {
+              "shot": 2,
+              "title": "搭檔穩住來球",
+              "description": "C 接球，A 隨球恢復，不獨自衝網。"
+            },
+            {
+              "shot": 3,
+              "title": "繼續回向中間",
+              "description": "C 再把球送向中間，A 留住右半場並準備下一拍；這段展示持續組織，不保證直接得分。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -2,
+              "y": -3
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -0.3999999999999999,
+              "y": -3.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 11
+              },
+              "C": {
+                "x": -1.8,
+                "y": 11
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "volley",
+            "target": {
+              "x": -2.053,
+              "y": 9.724
+            },
+            "recovery": {
+              "A": {
+                "x": 1.5,
+                "y": 10.8
+              },
+              "B": {
+                "x": -1.5,
+                "y": -3
+              },
+              "D": {
+                "x": 1.8,
+                "y": -3
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "D",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.5,
+              "y": -3.5
+            },
+            "recovery": {
+              "A": {
+                "x": 1.6,
+                "y": 9
+              },
+              "C": {
+                "x": -1.5,
+                "y": 10
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-two-back",
+      "slug": "two-back",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-net-defense",
+      "shotsCount": 4,
+      "durationSec": 6.07,
+      "diagramSvg": "assets/diagrams/two-back.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/two-back/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/two-back/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/two-back/"
+      },
+      "locales": {
+        "en": {
+          "title": "Two-Back Defense + Advance on the Short Ball",
+          "summary": "Defend deep together on the baseline until a short ball invites both partners forward in sync.",
+          "whenToUse": [
+            "Returns are under heavy pressure and a lone net player keeps getting targeted."
+          ],
+          "cautions": [
+            "Staying back indefinitely cedes control—recognize short balls quickly and move forward together."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Crosscourt Deep Build",
+              "description": "A sends a steady ball toward B while C anchors the opposite baseline waiting for a short reply."
+            },
+            {
+              "shot": 2,
+              "title": "C Reads the Short Ball",
+              "description": "C sprints forward to attack the short ball while A advances in sync so front-back spacing doesn't tear."
+            },
+            {
+              "shot": 3,
+              "title": "Step Inside to Pressure D",
+              "description": "C hits from inside the court toward D while A closes to the service line, watching the net reply."
+            },
+            {
+              "shot": 4,
+              "title": "Net Volley Reply",
+              "description": "D volleys back toward C's side, requiring coordinated adjustment for the next exchange."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "双底线防守 + 等短球",
+          "summary": "两人退后平衡防守，等来短球再共同推进。",
+          "whenToUse": [
+            "接发受到压制，单个网前人容易被针对。"
+          ],
+          "cautions": [
+            "长期站后会让出主动权，不能忽略短球后的前压机会。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "斜线送向网前",
+              "description": "A 沿斜线把球送向 B，C 守另一侧底线，等待对方回出可以前移的球。"
+            },
+            {
+              "shot": 2,
+              "title": "C 识别短球",
+              "description": "C 前冲接短球，A 同步向前避免前后脱节。"
+            },
+            {
+              "shot": 3,
+              "title": "进场继续组织",
+              "description": "C 从场内将球送向 D，A 跟进到发球线附近；两人继续观察对方回球，不把前移当成已经得分。"
+            },
+            {
+              "shot": 4,
+              "title": "网前截击回压",
+              "description": "D 在网前截击，将球回压 C 一侧；对手需要调整站位并准备下一拍。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "雙底線防守 + 等短球",
+          "summary": "兩人退後平衡防守，等來短球再共同推進。",
+          "whenToUse": [
+            "接發受到壓制，單個網前人容易被針對。"
+          ],
+          "cautions": [
+            "長期站後會讓出主動權，不能忽略短球後的前壓機會。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "斜線送向網前",
+              "description": "A 沿斜線把球送向 B，C 守另一側底線，等待對方回出可以前移的球。"
+            },
+            {
+              "shot": 2,
+              "title": "C 識別短球",
+              "description": "C 前衝接短球，A 同步向前避免前後脫節。"
+            },
+            {
+              "shot": 3,
+              "title": "進場繼續組織",
+              "description": "C 從場內將球送向 D，A 跟進到發球線附近；兩人繼續觀察對方回球，不把前移當成已經得分。"
+            },
+            {
+              "shot": 4,
+              "title": "網前截擊回壓",
+              "description": "D 在網前截擊，將球回壓 C 一側；對手需要調整站位並準備下一拍。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -2,
+              "y": -3
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -2.2,
+              "y": -3
+            },
+            "recovery": {
+              "A": {
+                "x": 1.8,
+                "y": 11.5
+              },
+              "C": {
+                "x": -2,
+                "y": 11.5
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "volley",
+            "target": {
+              "x": -2.287,
+              "y": 6.135
+            },
+            "recovery": {
+              "A": {
+                "x": 1.8,
+                "y": 8.5
+              },
+              "B": {
+                "x": -2,
+                "y": -3
+              },
+              "D": {
+                "x": 2,
+                "y": -2.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "D",
+            "stroke": "topspin",
+            "target": {
+              "x": 1.6,
+              "y": -4
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 5.5
+              },
+              "C": {
+                "x": -2,
+                "y": 5
+              }
+            }
+          },
+          {
+            "shot": 4,
+            "hitter": "D",
+            "receiver": "C",
+            "stroke": "volley",
+            "target": {
+              "x": -4,
+              "y": 5.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2.8947418986888067,
+                "y": 4.8
+              },
+              "B": {
+                "x": -4.360742235282409,
+                "y": -3.15
+              },
+              "C": {
+                "x": -4.352591815831323,
+                "y": 6.046057699706515
+              },
+              "D": {
+                "x": 1.1656345623669706,
+                "y": -2.5
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-lob-switch",
+      "slug": "lob-switch",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-net-defense",
+      "shotsCount": 3,
+      "durationSec": 8.37,
+      "diagramSvg": "assets/diagrams/lob-switch.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/lob-switch/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/lob-switch/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/lob-switch/"
+      },
+      "locales": {
+        "en": {
+          "title": "Switch Sides After Being Lobbed",
+          "summary": "One partner sprints diagonally back for the lob while the lobbed net player crosses behind to cover the vacated half.",
+          "whenToUse": [
+            "The net player is lobbed overhead and their partner has the better angle to chase the ball down."
+          ],
+          "cautions": [
+            "Call 'switch!' loudly—the lobbed player must never stay at net watching or collide on the same path."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Opponent Lobs Over C",
+              "description": "A drops diagonally back to chase the lob while C clears A's path in front and switches to the deep right half."
+            },
+            {
+              "shot": 2,
+              "title": "A Buys Time With a High Reply",
+              "description": "A lifts a defensive lob back to earn recovery time as C anchors the right side."
+            },
+            {
+              "shot": 3,
+              "title": "Rebalance After Switching",
+              "description": "C handles the next reply while A has recovered to the left half, restoring two-back balance."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "被挑高后的换位补防",
+          "summary": "一人转身追球，另一人换边退守，避免同时追球。",
+          "whenToUse": [
+            "网前人被挑过，搭档能从更合适的位置追球。"
+          ],
+          "cautions": [
+            "必须喊出换位，另一人不能留在网前看球或冲入同一路线。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "对手挑过 C",
+              "description": "A 斜退追球，C 先从前侧绕开 A 的退路，再换到右后方。"
+            },
+            {
+              "shot": 2,
+              "title": "A 挑高争取时间",
+              "description": "A 用挑高争取恢复时间，C 守右半场。"
+            },
+            {
+              "shot": 3,
+              "title": "换位后重新组织",
+              "description": "C 接下一拍，A 已回到左侧，两人恢复平衡。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "被挑高後的換位補防",
+          "summary": "一人轉身追球，另一人換邊退守，避免同時追球。",
+          "whenToUse": [
+            "網前人被挑過，搭檔能從更合適的位置追球。"
+          ],
+          "cautions": [
+            "必須喊出換位，另一人不能留在網前看球或衝入同一路線。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "對手挑過 C",
+              "description": "A 斜退追球，C 先從前側繞開 A 的退路，再換到右後方。"
+            },
+            {
+              "shot": 2,
+              "title": "A 挑高爭取時間",
+              "description": "A 用挑高爭取恢復時間，C 守右半場。"
+            },
+            {
+              "shot": 3,
+              "title": "換位後重新組織",
+              "description": "C 接下一拍，A 已回到左側，兩人恢復平衡。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 3
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -2,
+              "y": -8
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "lob",
+            "target": {
+              "x": -3.479,
+              "y": 10.009
+            },
+            "recovery": {
+              "B": {
+                "x": -2,
+                "y": -5
+              },
+              "C": {
+                "x": 2.5,
+                "y": 9.5
+              },
+              "D": {
+                "x": 2,
+                "y": -3
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "A",
+            "receiver": "D",
+            "stroke": "lob",
+            "target": {
+              "x": 1.8680000000000003,
+              "y": -9.224
+            },
+            "recovery": {
+              "A": {
+                "x": -2,
+                "y": 11.5
+              },
+              "B": {
+                "x": -2,
+                "y": -9
+              },
+              "C": {
+                "x": 2,
+                "y": 11.5
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "D",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": 2.787,
+              "y": 8.553999999999998
+            },
+            "recovery": {
+              "A": {
+                "x": -2,
+                "y": 11
+              },
+              "B": {
+                "x": -2,
+                "y": -9
+              },
+              "D": {
+                "x": 2,
+                "y": -11
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-beat-i",
+      "slug": "beat-i",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-net-defense",
+      "shotsCount": 3,
+      "durationSec": 7.06,
+      "diagramSvg": "assets/diagrams/beat-i.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/beat-i/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/beat-i/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/beat-i/"
+      },
+      "locales": {
+        "en": {
+          "title": "Beating the I-Formation: Return Back Through the Middle",
+          "summary": "Spot which way the crouching net player breaks and steer the return right through the vacated middle.",
+          "whenToUse": [
+            "Against an I-formation where the net player visibly commits toward one sideline after the serve."
+          ],
+          "cautions": [
+            "If the net player holds the middle instead of breaking wide, adjust to the open wing rather than hitting mechanically."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Drive Into the Vacated Middle",
+              "description": "With D committing wide, A sends the return past D's reach so deep server B has to play from the center."
+            },
+            {
+              "shot": 2,
+              "title": "Partner Closes on the High Reply",
+              "description": "Spotting a lifted reply from B, C steps forward to intercept while A watches for a lob."
+            },
+            {
+              "shot": 3,
+              "title": "Angled Putaway",
+              "description": "With D still pinned on the far side, C volleys into the open short angle ahead of B."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "破解 I 字阵型：回中路",
+          "summary": "观察网前人离开中央，把接发球压回中路。",
+          "whenToUse": [
+            "对方 I 字阵型网前人发球后明显向一边移动；本段从接发时刻开始。"
+          ],
+          "cautions": [
+            "若网前人没有让出中间，要根据实际位置调整，不机械打中路。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "压回开放中路",
+              "description": "D 已经移到外侧，A 将球送过其覆盖范围，让后场 B 处理中路接发。"
+            },
+            {
+              "shot": 2,
+              "title": "搭档前压拦截",
+              "description": "C 看见来球较高后前压，A 留意挑高。"
+            },
+            {
+              "shot": 3,
+              "title": "截向反侧短角",
+              "description": "D 仍在另一侧前场，C 将截击送向后场 B 身前的短角，A 沿右侧保持覆盖。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "破解 I 字陣型：回中路",
+          "summary": "觀察網前人離開中央，把接發球壓回中路。",
+          "whenToUse": [
+            "對方 I 字陣型網前人發球後明顯向一邊移動；本段從接發時刻開始。"
+          ],
+          "cautions": [
+            "若網前人沒有讓出中間，要根據實際位置調整，不機械打中路。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "壓回開放中路",
+              "description": "D 已經移到外側，A 將球送過其覆蓋範圍，讓後場 B 處理中路接發。"
+            },
+            {
+              "shot": 2,
+              "title": "搭檔前壓攔截",
+              "description": "C 看見來球較高後前壓，A 留意挑高。"
+            },
+            {
+              "shot": 3,
+              "title": "截向反側短角",
+              "description": "D 仍在另一側前場，C 將截擊送向後場 B 身前的短角，A 沿右側保持覆蓋。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 3,
+              "y": 12
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -0.5,
+              "y": -10
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 6
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 4.2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": 0.5640000000000001,
+              "y": -9.315000000000001
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 10
+              },
+              "C": {
+                "x": -1.5,
+                "y": 5
+              },
+              "D": {
+                "x": 4.2,
+                "y": -3
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "C",
+            "stroke": "topspin",
+            "target": {
+              "x": -0.8,
+              "y": 3.5
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 8
+              },
+              "B": {
+                "x": -1,
+                "y": -11
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "C",
+            "receiver": "B",
+            "stroke": "volley",
+            "target": {
+              "x": -4.50011,
+              "y": -2.00014
+            },
+            "recovery": {
+              "A": {
+                "x": 2,
+                "y": 5
+              },
+              "C": {
+                "x": -1.2,
+                "y": 2.5
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "library-lob-cover",
+      "slug": "lob-cover",
+      "sport": "tennis",
+      "mode": "doubles",
+      "category": "doubles-net-defense",
+      "shotsCount": 3,
+      "durationSec": 8.5,
+      "diagramSvg": "assets/diagrams/lob-cover.svg",
+      "webUrl": {
+        "en": "https://www.playspherely.com/tactics/tennis/lob-cover/",
+        "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/lob-cover/",
+        "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/lob-cover/"
+      },
+      "locales": {
+        "en": {
+          "title": "One-Up One-Back: Switch & Drop Behind a Lob",
+          "summary": "When a lob clears the net player in one-up one-back, the baseline partner covers across while the net player drops back to the opposite service line.",
+          "whenToUse": [
+            "Baseline partner A has time to reach a lob over net player C and the pair needs to close the gap between them."
+          ],
+          "cautions": [
+            "C must cross and drop to guard the open half first—only move back up once your deep reply pushes the opponents back."
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "Deep Baseline Rally",
+              "description": "A anchors the baseline while C holds net presence without hugging the tape."
+            },
+            {
+              "shot": 2,
+              "title": "Switch & Drop Behind the Lob",
+              "description": "A moves laterally for the lob behind C; C calls the switch and drops back to the right service line facing play."
+            },
+            {
+              "shot": 3,
+              "title": "Reset Deep and Hold Defense",
+              "description": "A sends a deep neutral ball from the left while C holds the right service line until an offensive chance appears."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "title": "一前一后：挑高后换边退守",
+          "summary": "从一前一后开始；挑高越过 C 后，A 横移接球，C 换边退到发球线后。",
+          "whenToUse": [
+            "后场 A 有时间接住挑过 C 的球，需要通过换边缩小两人之间的空档。"
+          ],
+          "cautions": [
+            "C 先横移并后退保护空档；只有确认回球压住对手或逼出弱球后才重新向网前推进。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "底线深斜线",
+              "description": "A 留后场，C 保持网前威胁但不贴网。"
+            },
+            {
+              "shot": 2,
+              "title": "换边并退守挑高",
+              "description": "A 横移接 C 身后的球；C 喊出换位，向右后方退到发球线后，面向对手守住空档。"
+            },
+            {
+              "shot": 3,
+              "title": "送深后保持防守",
+              "description": "A 稳住后送回深球并守左侧；C 留在右侧发球线后等对方回应，此时还没有出现重新上网的机会。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "title": "一前一後：挑高後換邊退守",
+          "summary": "從一前一後開始；挑高越過 C 後，A 橫移接球，C 換邊退到發球線後。",
+          "whenToUse": [
+            "後場 A 有時間接住挑過 C 的球，需要透過換邊縮小兩人之間的空檔。"
+          ],
+          "cautions": [
+            "C 先橫移並後退保護空檔；只有確認回球壓住對手或逼出弱球後才重新向網前推進。"
+          ],
+          "steps": [
+            {
+              "shot": 1,
+              "title": "底線深斜線",
+              "description": "A 留後場，C 保持網前威脅但不貼網。"
+            },
+            {
+              "shot": 2,
+              "title": "換邊並退守挑高",
+              "description": "A 橫移接 C 身後的球；C 喊出換位，向右後方退到發球線後，面向對手守住空檔。"
+            },
+            {
+              "shot": 3,
+              "title": "送深後保持防守",
+              "description": "A 穩住後送回深球並守左側；C 留在右側發球線後等對方回應，此時還沒有出現重新上網的機會。"
+            }
+          ]
+        }
+      },
+      "court2d": {
+        "players": [
+          {
+            "id": "A",
+            "team": "blue",
+            "initial": {
+              "x": 2,
+              "y": 12.5
+            }
+          },
+          {
+            "id": "B",
+            "team": "red",
+            "initial": {
+              "x": -3,
+              "y": -12.5
+            }
+          },
+          {
+            "id": "C",
+            "team": "blue",
+            "initial": {
+              "x": -2,
+              "y": 3
+            }
+          },
+          {
+            "id": "D",
+            "team": "red",
+            "initial": {
+              "x": 2,
+              "y": -3
+            }
+          }
+        ],
+        "shots": [
+          {
+            "shot": 1,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -2.6980000000000004,
+              "y": -9.076
+            },
+            "recovery": {
+              "A": {
+                "x": 1,
+                "y": 11.5
+              },
+              "C": {
+                "x": -1.8,
+                "y": 3.5
+              }
+            }
+          },
+          {
+            "shot": 2,
+            "hitter": "B",
+            "receiver": "A",
+            "stroke": "lob",
+            "target": {
+              "x": -3.3129999999999997,
+              "y": 9.363
+            },
+            "recovery": {
+              "B": {
+                "x": -2.5,
+                "y": -10
+              },
+              "C": {
+                "x": 2.3,
+                "y": 7
+              },
+              "D": {
+                "x": 2,
+                "y": -3
+              }
+            }
+          },
+          {
+            "shot": 3,
+            "hitter": "A",
+            "receiver": "B",
+            "stroke": "topspin",
+            "target": {
+              "x": -2.604,
+              "y": -9.063
+            },
+            "recovery": {
+              "A": {
+                "x": -1.5,
+                "y": 11
+              },
+              "C": {
+                "x": 2,
+                "y": 7
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

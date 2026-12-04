@@ -1,0 +1,239 @@
+{
+  "id": "library-australian",
+  "slug": "australian",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-serving",
+  "shotsCount": 4,
+  "durationSec": 8.29,
+  "diagramSvg": "assets/diagrams/australian.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/australian/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/australian/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/australian/"
+  },
+  "locales": {
+    "en": {
+      "title": "Australian Formation + Force Down the Line",
+      "summary": "Server and net partner start on the same side to take away the returner's favorite crosscourt lane.",
+      "whenToUse": [
+        "The opponent hits steady crosscourt returns but lacks comfort redirecting down the line."
+      ],
+      "cautions": [
+        "The server must sprint across immediately after serving to cover the exposed down-the-line alley."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Same-Side Serve Setup",
+          "description": "C starts on the same side as server A; A immediately moves left after contact."
+        },
+        {
+          "shot": 2,
+          "title": "Cover the Line Return",
+          "description": "A intercepts the forced down-the-line return on the left while C pinches toward center."
+        },
+        {
+          "shot": 3,
+          "title": "Test Crosscourt vs Net",
+          "description": "A sends a crosscourt ball toward D at net while C stays ready on the right side."
+        },
+        {
+          "shot": 4,
+          "title": "Net Volley Reply",
+          "description": "D volleys back toward A's side, requiring both sides to adjust for the next exchange."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "澳式站位 + 逼直线",
+      "summary": "发球人与搭档同侧，打破习惯性斜线接发。",
+      "whenToUse": [
+        "对手斜线接发很稳定，但直线变化较弱。"
+      ],
+      "cautions": [
+        "发球人必须及时覆盖开放的直线通道。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "同侧站位发球",
+          "description": "C 留在 A 同侧，A 发球后立即向左移动。"
+        },
+        {
+          "shot": 2,
+          "title": "覆盖直线接发",
+          "description": "A 接住左侧直线球，C 向中路靠拢。"
+        },
+        {
+          "shot": 3,
+          "title": "斜线试压网前",
+          "description": "A 从左侧打回斜线，D 能在网前截回；C 留在右侧准备下一拍，A 保留后场覆盖。"
+        },
+        {
+          "shot": 4,
+          "title": "网前截击回压",
+          "description": "D 在网前截击，将球回压 A 一侧；对手需要调整站位并准备下一拍。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "澳式站位 + 逼直線",
+      "summary": "發球人與搭檔同側，打破習慣性斜線接發。",
+      "whenToUse": [
+        "對手斜線接發很穩定，但直線變化較弱。"
+      ],
+      "cautions": [
+        "發球人必須及時覆蓋開放的直線通道。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "同側站位發球",
+          "description": "C 留在 A 同側，A 發球後立即向左移動。"
+        },
+        {
+          "shot": 2,
+          "title": "覆蓋直線接發",
+          "description": "A 接住左側直線球，C 向中路靠攏。"
+        },
+        {
+          "shot": 3,
+          "title": "斜線試壓網前",
+          "description": "A 從左側打回斜線，D 能在網前截回；C 留在右側準備下一拍，A 保留後場覆蓋。"
+        },
+        {
+          "shot": 4,
+          "title": "網前截擊回壓",
+          "description": "D 在網前截擊，將球回壓 A 一側；對手需要調整站位並準備下一拍。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "serve",
+        "target": {
+          "x": -1.5999999999999996,
+          "y": -5.5
+        },
+        "recovery": {
+          "A": {
+            "x": -2.8,
+            "y": 9
+          },
+          "C": {
+            "x": 1.5,
+            "y": 2.5
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.609,
+          "y": 8.641000000000002
+        },
+        "recovery": {
+          "B": {
+            "x": -2.5,
+            "y": -11.5
+          },
+          "C": {
+            "x": 0.4,
+            "y": 2.4
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "D",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.1280000000000001,
+          "y": -5.5
+        },
+        "recovery": {
+          "A": {
+            "x": -2.3,
+            "y": 8
+          },
+          "C": {
+            "x": 1,
+            "y": 2.2
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "D",
+        "receiver": "A",
+        "stroke": "volley",
+        "target": {
+          "x": -4,
+          "y": 10.5
+        },
+        "recovery": {
+          "A": {
+            "x": -4.1629626343954005,
+            "y": 11.129240160662771
+          },
+          "B": {
+            "x": 0.38736134185584126,
+            "y": -11.5
+          },
+          "C": {
+            "x": 0.690849732948721,
+            "y": 4.8
+          },
+          "D": {
+            "x": -0.672065797937563,
+            "y": -2.3499999999999996
+          }
+        }
+      }
+    ]
+  }
+}

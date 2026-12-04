@@ -1,0 +1,298 @@
+{
+  "id": "library-nadal",
+  "slug": "nadal",
+  "sport": "tennis",
+  "mode": "singles",
+  "category": "singles-construction",
+  "shotsCount": 7,
+  "durationSec": 17.66,
+  "diagramSvg": "assets/diagrams/nadal.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/nadal/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/nadal/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/nadal/"
+  },
+  "locales": {
+    "en": {
+      "title": "Pin One Corner, Then Attack Down the Line",
+      "summary": "Shift the opponent's court anchor to one corner before firing into the open line.",
+      "whenToUse": [
+        "Incoming ball gives you time to run around to your inside-out forehand and pressure one side.",
+        "The opponent's recovery clearly biases the backhand corner, exposing the opposite sideline."
+      ],
+      "cautions": [
+        "Running around your backhand exposes your own wide forehand side—judge ball quality and recover quickly.",
+        "Choose a balanced ball for the down-the-line change and keep margin inside the lines."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Run-Around Inside-Out",
+          "description": "Blue steps left to hit an inside-out forehand crosscourt, pulling Red toward the backhand corner."
+        },
+        {
+          "shot": 2,
+          "title": "Opponent Reply",
+          "description": "Ball returns toward middle; Red attempts to recover toward center."
+        },
+        {
+          "shot": 3,
+          "title": "Repeat Corner Pressure",
+          "description": "Another heavy inside-out forehand forces Red to reverse back into the same corner."
+        },
+        {
+          "shot": 4,
+          "title": "Opponent Reply",
+          "description": "Red is stretched again and struggles to reclaim central court."
+        },
+        {
+          "shot": 5,
+          "title": "Lock the Position",
+          "description": "A third ball into the same corner pins Red's stance further off-center."
+        },
+        {
+          "shot": 6,
+          "title": "Late Partial Recovery",
+          "description": "Red takes only half a step back toward center, still shaded toward the backhand side."
+        },
+        {
+          "shot": 7,
+          "title": "Inside-In Line Strike",
+          "description": "Blue accelerates inside-in down the open left line, forcing Red to sprint across the entire baseline."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "压偏一侧，再打直线",
+      "summary": "先让站位偏移，再利用另一侧",
+      "whenToUse": [
+        "来球给自己留下绕到正手击球的时间，能持续压住对手的一侧。",
+        "对手站位明显偏向反手角，另一侧出现可利用的空档。"
+      ],
+      "cautions": [
+        "绕正手会暴露自己的另一侧；需判断来球质量，并及时恢复覆盖。",
+        "直线进攻应选择平衡的击球机会，保留落点余量，不只追求贴边。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "绕正手 · 反斜线",
+          "description": "蓝方向左绕到反手位，用正手斜线；红方被带向右侧反手角；蓝方只向中央恢复一部分"
+        },
+        {
+          "shot": 2,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 3,
+          "title": "再压反手",
+          "description": "重复正手反斜线；红方刚回中又被迫折返；保持绕正手准备位置"
+        },
+        {
+          "shot": 4,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 5,
+          "title": "固定站位",
+          "description": "第三次攻击相同角落；红方站位越来越偏右；蓝方准备同样的绕正手动作"
+        },
+        {
+          "shot": 6,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方受压后向内回位半步，仍偏在反手侧"
+        },
+        {
+          "shot": 7,
+          "title": "正手直线抢攻",
+          "description": "沿蓝方左侧直线加速攻击空档；红方横跨整个底线追球；蓝方向中央恢复"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "壓偏一側，再打直線",
+      "summary": "先讓站位偏移，再利用另一側空檔。",
+      "whenToUse": [
+        "來球留有繞到正手擊球的時間，能持續壓住對手同一側。",
+        "對手站位明顯偏向反手角，另一側出現可利用空間。"
+      ],
+      "cautions": [
+        "繞正手會暴露自身另一側；須判斷來球品質並及時回位覆蓋。",
+        "直線進攻應挑選平衡機會，保留落點餘量而非只求貼邊。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "繞正手・反斜線",
+          "description": "藍方向左繞到反手位打出正手斜線；紅方被帶向右側反手角；藍方僅向中央恢復部分站位。"
+        },
+        {
+          "shot": 2,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 3,
+          "title": "再壓反手",
+          "description": "重複正手反斜線；紅方剛回中又被迫折返；維持繞正手準備位置。"
+        },
+        {
+          "shot": 4,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 5,
+          "title": "固定站位",
+          "description": "第三次攻擊相同角落；紅方站位越來越偏右；藍方維持相同準備動作。"
+        },
+        {
+          "shot": 6,
+          "title": "對手回球",
+          "description": "回到藍方中路；藍方調整腳步迎球；紅方受壓後僅向內回位半步，仍偏在反手側。"
+        },
+        {
+          "shot": 7,
+          "title": "正手直線搶攻",
+          "description": "沿藍方左側直線加速攻擊空檔；紅方橫跨整條底線追球；藍方向中央恢復。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": -3.5,
+          "y": 12.2
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": 0,
+          "y": -12.3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.2,
+          "y": -10.6
+        },
+        "recovery": {
+          "A": {
+            "x": -1.2,
+            "y": 12
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.4,
+          "y": 10
+        },
+        "recovery": {
+          "B": {
+            "x": 2.2,
+            "y": -12
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.5,
+          "y": -10.9
+        },
+        "recovery": {
+          "A": {
+            "x": -1.5,
+            "y": 11.8
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.5,
+          "y": 10
+        },
+        "recovery": {
+          "B": {
+            "x": 2.4,
+            "y": -12
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": 3.7,
+          "y": -11
+        },
+        "recovery": {
+          "A": {
+            "x": -1.8,
+            "y": 11.5
+          }
+        }
+      },
+      {
+        "shot": 6,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.4,
+          "y": 9.8
+        },
+        "recovery": {
+          "B": {
+            "x": 3.3,
+            "y": -11.8
+          }
+        }
+      },
+      {
+        "shot": 7,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -3.9,
+          "y": -8.5
+        },
+        "recovery": {
+          "A": {
+            "x": -1,
+            "y": 11
+          }
+        }
+      }
+    ]
+  }
+}

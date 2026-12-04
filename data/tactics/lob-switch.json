@@ -1,0 +1,208 @@
+{
+  "id": "library-lob-switch",
+  "slug": "lob-switch",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-net-defense",
+  "shotsCount": 3,
+  "durationSec": 8.37,
+  "diagramSvg": "assets/diagrams/lob-switch.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/lob-switch/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/lob-switch/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/lob-switch/"
+  },
+  "locales": {
+    "en": {
+      "title": "Switch Sides After Being Lobbed",
+      "summary": "One partner sprints diagonally back for the lob while the lobbed net player crosses behind to cover the vacated half.",
+      "whenToUse": [
+        "The net player is lobbed overhead and their partner has the better angle to chase the ball down."
+      ],
+      "cautions": [
+        "Call 'switch!' loudly—the lobbed player must never stay at net watching or collide on the same path."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Opponent Lobs Over C",
+          "description": "A drops diagonally back to chase the lob while C clears A's path in front and switches to the deep right half."
+        },
+        {
+          "shot": 2,
+          "title": "A Buys Time With a High Reply",
+          "description": "A lifts a defensive lob back to earn recovery time as C anchors the right side."
+        },
+        {
+          "shot": 3,
+          "title": "Rebalance After Switching",
+          "description": "C handles the next reply while A has recovered to the left half, restoring two-back balance."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "被挑高后的换位补防",
+      "summary": "一人转身追球，另一人换边退守，避免同时追球。",
+      "whenToUse": [
+        "网前人被挑过，搭档能从更合适的位置追球。"
+      ],
+      "cautions": [
+        "必须喊出换位，另一人不能留在网前看球或冲入同一路线。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "对手挑过 C",
+          "description": "A 斜退追球，C 先从前侧绕开 A 的退路，再换到右后方。"
+        },
+        {
+          "shot": 2,
+          "title": "A 挑高争取时间",
+          "description": "A 用挑高争取恢复时间，C 守右半场。"
+        },
+        {
+          "shot": 3,
+          "title": "换位后重新组织",
+          "description": "C 接下一拍，A 已回到左侧，两人恢复平衡。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "被挑高後的換位補防",
+      "summary": "一人轉身追球，另一人換邊退守，避免同時追球。",
+      "whenToUse": [
+        "網前人被挑過，搭檔能從更合適的位置追球。"
+      ],
+      "cautions": [
+        "必須喊出換位，另一人不能留在網前看球或衝入同一路線。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "對手挑過 C",
+          "description": "A 斜退追球，C 先從前側繞開 A 的退路，再換到右後方。"
+        },
+        {
+          "shot": 2,
+          "title": "A 挑高爭取時間",
+          "description": "A 用挑高爭取恢復時間，C 守右半場。"
+        },
+        {
+          "shot": 3,
+          "title": "換位後重新組織",
+          "description": "C 接下一拍，A 已回到左側，兩人恢復平衡。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 3
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -2,
+          "y": -8
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "lob",
+        "target": {
+          "x": -3.479,
+          "y": 10.009
+        },
+        "recovery": {
+          "B": {
+            "x": -2,
+            "y": -5
+          },
+          "C": {
+            "x": 2.5,
+            "y": 9.5
+          },
+          "D": {
+            "x": 2,
+            "y": -3
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "A",
+        "receiver": "D",
+        "stroke": "lob",
+        "target": {
+          "x": 1.8680000000000003,
+          "y": -9.224
+        },
+        "recovery": {
+          "A": {
+            "x": -2,
+            "y": 11.5
+          },
+          "B": {
+            "x": -2,
+            "y": -9
+          },
+          "C": {
+            "x": 2,
+            "y": 11.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "D",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": 2.787,
+          "y": 8.553999999999998
+        },
+        "recovery": {
+          "A": {
+            "x": -2,
+            "y": 11
+          },
+          "B": {
+            "x": -2,
+            "y": -9
+          },
+          "D": {
+            "x": 2,
+            "y": -11
+          }
+        }
+      }
+    ]
+  }
+}

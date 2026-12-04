@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Scope: This license covers the tactical datasets (`data/`), court diagram SVGs (`assets/`), coaching guides (`docs/`), and multi-language documentation (`README*.md`) in this repository. Executable scripts (`scripts/`), JSON Schemas (`schema/`), and AI Agent Skills (`skills/`) are separately licensed under the MIT License (see `LICENSE-CODE`). Note: Interactive 3D motion-capture playback hosted externally on https://www.playspherely.com/tactics/ is subject to separate attribution notices on that web service.
+
+================================================================================
+
+Creative Commons Legal Code
+
+CC BY 4.0 — Attribution 4.0 International
+
+You are free to:
+  * Share — copy and redistribute the material in any medium or format for any purpose, even commercially.
+  * Adapt — remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+  * Attribution — You must give appropriate credit (e.g., credit "Spherely Open Tennis Tactics Library (github.com/Spherely/awesome-tennis-tactics)"), provide a link to the license, and indicate if changes were made.
+  * No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode.txt

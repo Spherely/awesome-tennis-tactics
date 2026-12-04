@@ -1,0 +1,196 @@
+{
+  "id": "library-two-up",
+  "slug": "two-up",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-net-defense",
+  "shotsCount": 3,
+  "durationSec": 6.59,
+  "diagramSvg": "assets/diagrams/two-up.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/two-up/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/two-up/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/two-up/"
+  },
+  "locales": {
+    "en": {
+      "title": "Both at Net + Deep-Then-Short Combo",
+      "summary": "Pin the opponents behind the baseline with a deep volley first, then drop the next ball into the short angle.",
+      "whenToUse": [
+        "Your pair holds both spots at the net while the opponents remain pinned near the baseline."
+      ],
+      "cautions": [
+        "Avoid crowding right on top of the net together—stay alert for lobs and protect the center gap."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Deep Pinning Volley",
+          "description": "A punches a deep volley to hold the opponents back as C slides gently toward center."
+        },
+        {
+          "shot": 2,
+          "title": "Partner Covers Middle Reply",
+          "description": "C handles the middle reply on their side while A protects the opposite half."
+        },
+        {
+          "shot": 3,
+          "title": "Short-Angle Putaway",
+          "description": "With the opponents still stuck deep, C angles the next volley softly into the open forecourt."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "双上网 + 深浅结合",
+      "summary": "先用深截击把对手留在底线，再把下一拍送进短角空档。",
+      "whenToUse": [
+        "已经建立双上网站位，对手仍在底线。"
+      ],
+      "cautions": [
+        "不要两人同时贴网，留意挑高和两人中间的空档。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "深截击压底线",
+          "description": "A 压深，C 随球向中间靠拢。"
+        },
+        {
+          "shot": 2,
+          "title": "搭档接中路球",
+          "description": "C 处理靠自己一侧的中路球，A 守另一半。"
+        },
+        {
+          "shot": 3,
+          "title": "深截击后放短角",
+          "description": "先把对手留在底线，再由 C 将下一拍截向开放的短角，A 保持另一侧覆盖。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "雙上網 + 深淺結合",
+      "summary": "先用深截擊把對手留在底線，再把下一拍送進短角空檔。",
+      "whenToUse": [
+        "已經建立雙上網站位，對手仍在底線。"
+      ],
+      "cautions": [
+        "不要兩人同時貼網，留意挑高與兩人中間的空檔。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "深截擊壓底線",
+          "description": "A 壓深，C 隨球向中間靠攏。"
+        },
+        {
+          "shot": 2,
+          "title": "搭檔接中路球",
+          "description": "C 處理靠自己一側的中路球，A 守另一半。"
+        },
+        {
+          "shot": 3,
+          "title": "深截擊後放短角",
+          "description": "先把對手留在底線，再由 C 將下一拍截向開放的短角，A 保持另一側覆蓋。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 3
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 3,
+          "y": -12.5
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -1.654,
+          "y": -10.224
+        },
+        "recovery": {
+          "A": {
+            "x": 1.5,
+            "y": 3
+          },
+          "C": {
+            "x": -1.6,
+            "y": 2.5
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": -0.8,
+          "y": 2.4000000000000004
+        },
+        "recovery": {
+          "A": {
+            "x": 2.1,
+            "y": 2.8
+          },
+          "B": {
+            "x": -2,
+            "y": -11
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "D",
+        "stroke": "volley",
+        "target": {
+          "x": 4.50004,
+          "y": -1.99959
+        },
+        "recovery": {
+          "A": {
+            "x": 2.7,
+            "y": 2.7
+          },
+          "C": {
+            "x": -0.8,
+            "y": 2.5
+          }
+        }
+      }
+    ]
+  }
+}

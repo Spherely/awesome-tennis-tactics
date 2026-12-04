@@ -1,0 +1,204 @@
+{
+  "id": "library-return-lob",
+  "slug": "return-lob",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-returning",
+  "shotsCount": 3,
+  "durationSec": 7.16,
+  "diagramSvg": "assets/diagrams/return-lob.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/return-lob/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/return-lob/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/return-lob/"
+  },
+  "locales": {
+    "en": {
+      "title": "Topspin Return Lob + Advance Together",
+      "summary": "Lift a deep lob over the aggressive net player to force an opponent switch, then close the net together.",
+      "whenToUse": [
+        "The opposing net player crowds the net tightly, leaving high space overhead for a deep lob."
+      ],
+      "cautions": [
+        "A short or low lob will be put away with an overhead—confirm the ball clears the net player before moving forward."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Lob Over the Net Player",
+          "description": "B scrambles across to chase the lob as D switches back; A and C advance together once the ball clears."
+        },
+        {
+          "shot": 2,
+          "title": "Step In on the Defensive Reply",
+          "description": "A meets the scrambled reply inside the court while C covers left and center."
+        },
+        {
+          "shot": 3,
+          "title": "Short-Angle Volley Finish",
+          "description": "Before B can recover forward, A punches a volley into the open short angle in front of them."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "接发挑高 + 共同前压",
+      "summary": "挑过网前人，让对手转身，搭档一起向前。",
+      "whenToUse": [
+        "对方网前人压得很近，有足够空间打出有高度的挑高。"
+      ],
+      "cautions": [
+        "挑高不够深或不够高会被高压，先确认球已越过对手再前压。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "挑高越过网前",
+          "description": "B 从后场横移去接挑高，D 换到另一侧并退到发球线后；A 与 C 随已越过对手的挑高前压。"
+        },
+        {
+          "shot": 2,
+          "title": "转身救球后跟进",
+          "description": "A 在场内接球，C 守住左侧与中间；对方 D 留在换边后的后侧，等待 B 的救球结果。"
+        },
+        {
+          "shot": 3,
+          "title": "挑高后再截短角",
+          "description": "B 刚从后场救回挑高，A 截到其前方的短角空档，C 与 A 保持横向间距。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "接發挑高 + 共同前壓",
+      "summary": "挑過網前人，讓對手轉身，搭檔一起向前。",
+      "whenToUse": [
+        "對方網前人壓得很近，有足夠空間打出有高度的挑高。"
+      ],
+      "cautions": [
+        "挑高不夠深或不夠高會被高壓，先確認球已越過對手再前壓。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "挑高越過網前",
+          "description": "B 從後場橫移去接挑高，D 換到另一側並退到發球線後；A 與 C 隨已越過對手的挑高前壓。"
+        },
+        {
+          "shot": 2,
+          "title": "轉身救球後跟進",
+          "description": "A 在場內接球，C 守住左側與中間；對方 D 留在換邊後的後側，等待 B 的救球結果。"
+        },
+        {
+          "shot": 3,
+          "title": "挑高后再截短角",
+          "description": "B 剛從後場救回挑高，A 截到其前方的短角空檔，C 與 A 保持橫向間距。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 3,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -2.5,
+          "y": -9
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 6
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -2
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "lob",
+        "target": {
+          "x": 3.609,
+          "y": -9.25
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 8
+          },
+          "C": {
+            "x": -2,
+            "y": 4
+          },
+          "D": {
+            "x": -2.5,
+            "y": -7
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 1.8,
+          "y": 5
+        },
+        "recovery": {
+          "B": {
+            "x": 2.7,
+            "y": -11
+          },
+          "C": {
+            "x": -1.7,
+            "y": 3
+          },
+          "D": {
+            "x": -2,
+            "y": -7
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": 4.497000000000001,
+          "y": -2.99965
+        },
+        "recovery": {
+          "A": {
+            "x": 1.8,
+            "y": 3
+          },
+          "C": {
+            "x": -1.7,
+            "y": 2.8
+          }
+        }
+      }
+    ]
+  }
+}

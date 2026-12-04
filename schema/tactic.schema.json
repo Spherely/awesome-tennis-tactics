@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenTennisTactic",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "sport",
+    "mode",
+    "category",
+    "shotsCount",
+    "durationSec",
+    "webUrl",
+    "locales",
+    "court2d"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^library-[a-z0-9-]+$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "sport": { "const": "tennis" },
+    "mode": { "enum": ["singles", "doubles"] },
+    "category": {
+      "enum": [
+        "singles-construction",
+        "doubles-serving",
+        "doubles-returning",
+        "doubles-net-defense"
+      ]
+    },
+    "shotsCount": { "type": "integer", "minimum": 1 },
+    "durationSec": { "type": "number", "exclusiveMinimum": 0 },
+    "webUrl": {
+      "type": "object",
+      "required": ["en", "zh-Hans", "zh-Hant"],
+      "properties": {
+        "en": { "type": "string", "format": "uri" },
+        "zh-Hans": { "type": "string", "format": "uri" },
+        "zh-Hant": { "type": "string", "format": "uri" }
+      }
+    },
+    "diagramSvg": { "type": "string", "pattern": "^assets/diagrams/[a-z0-9-]+\\.svg$" },
+    "locales": {
+      "type": "object",
+      "required": ["en", "zh-Hans", "zh-Hant"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["title", "summary", "whenToUse", "cautions", "steps"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 1 },
+          "whenToUse": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "cautions": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["shot", "title", "description"],
+              "properties": {
+                "shot": { "type": "integer", "minimum": 1 },
+                "title": { "type": "string", "minLength": 1 },
+                "description": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "court2d": {
+      "type": "object",
+      "required": ["players", "shots"],
+      "properties": {
+        "players": { "type": "array", "minItems": 2 },
+        "shots": { "type": "array", "minItems": 1 }
+      }
+    }
+  }
+}

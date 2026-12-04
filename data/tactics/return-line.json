@@ -1,0 +1,204 @@
+{
+  "id": "library-return-line",
+  "slug": "return-line",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-returning",
+  "shotsCount": 3,
+  "durationSec": 6.58,
+  "diagramSvg": "assets/diagrams/return-line.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/return-line/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/return-line/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/return-line/"
+  },
+  "locales": {
+    "en": {
+      "title": "Down-the-Line Return + Pinch the Middle",
+      "summary": "When the net poacher leaves the alley early, strike down the line and immediately cover center.",
+      "whenToUse": [
+        "The opponent's net player poaches early and leaves a clear down-the-line passing corridor."
+      ],
+      "cautions": [
+        "The down-the-line alley has smaller margin over a higher part of the net—leave safe sideline clearance."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Down-the-Line Strike",
+          "description": "A drives the return past D's outside edge while C immediately pinches toward center."
+        },
+        {
+          "shot": 2,
+          "title": "Cover the Center Counter",
+          "description": "C intercepts the hurried middle reply while A protects the right half of the court."
+        },
+        {
+          "shot": 3,
+          "title": "Opposite Short-Angle Volley",
+          "description": "C redirects the middle ball into the open opposite short angle as A tracks forward."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "接发直线 + 防中路",
+      "summary": "趁网前人向中间移动，变直线后及时补中路。",
+      "whenToUse": [
+        "对方网前人提前抢网，直线通道已经打开。"
+      ],
+      "cautions": [
+        "直线可用宽度较小，要留出边线余量。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "变直线穿越",
+          "description": "A 攻击 D 外侧，C 向中路移动防下一拍。"
+        },
+        {
+          "shot": 2,
+          "title": "预防中路回球",
+          "description": "C 提前覆盖中路，A 守住右半场。"
+        },
+        {
+          "shot": 3,
+          "title": "反侧短角截击",
+          "description": "C 把中路来球送向反侧的短角，A 跟进守住另一半场。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "接發直線 + 防中路",
+      "summary": "趁網前人向中間移動，變直線後及時補中路。",
+      "whenToUse": [
+        "對方網前人提前搶網，直線通道已經打開。"
+      ],
+      "cautions": [
+        "直線可用寬度較小，要留出邊線餘量。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "變直線穿越",
+          "description": "A 攻擊 D 外側，C 向中路移動防下一拍。"
+        },
+        {
+          "shot": 2,
+          "title": "預防中路回球",
+          "description": "C 提前覆蓋中路，A 守住右半場。"
+        },
+        {
+          "shot": 3,
+          "title": "反側短角截擊",
+          "description": "C 把中路來球送向反側的短角，A 跟進守住另一半場。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 3.2,
+          "y": 12
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -2.5,
+          "y": -10
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 5
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 0.3,
+          "y": -2.5
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "D",
+        "stroke": "topspin",
+        "target": {
+          "x": 4.07,
+          "y": -6.096
+        },
+        "recovery": {
+          "A": {
+            "x": 1.8,
+            "y": 9.5
+          },
+          "B": {
+            "x": -1.8,
+            "y": -10
+          },
+          "C": {
+            "x": -0.8,
+            "y": 4
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "D",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": -0.2999999999999998,
+          "y": 3.5
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 7
+          },
+          "B": {
+            "x": -1.5,
+            "y": -8
+          },
+          "D": {
+            "x": 3,
+            "y": -6
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -4.50036,
+          "y": -2.00014
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 5
+          },
+          "C": {
+            "x": -1.5,
+            "y": 3
+          }
+        }
+      }
+    ]
+  }
+}

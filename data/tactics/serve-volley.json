@@ -1,0 +1,200 @@
+{
+  "id": "library-serve-volley",
+  "slug": "serve-volley",
+  "sport": "tennis",
+  "mode": "singles",
+  "category": "singles-construction",
+  "shotsCount": 3,
+  "durationSec": 7.69,
+  "diagramSvg": "assets/diagrams/serve-volley.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/serve-volley/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/serve-volley/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/serve-volley/"
+  },
+  "locales": {
+    "en": {
+      "title": "Punishing a Deep Return Position",
+      "summary": "The deeper the returner stands behind the baseline, the more open court sits at the net.",
+      "whenToUse": [
+        "Your opponent stands unusually deep on return, leaving wide space forward after your serve."
+      ],
+      "cautions": [
+        "This is a positioning model; serve quality and the actual incoming return determine whether rushing the net is safe."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Serve and Move Forward",
+          "description": "Hit a legal diagonal serve while Red returns 4–5m behind the baseline; Blue advances immediately toward the service line."
+        },
+        {
+          "shot": 2,
+          "title": "Absorb the Return",
+          "description": "Return lands toward Blue's middle; Blue adjusts footwork into the volley while Red tries to recover centrally."
+        },
+        {
+          "shot": 3,
+          "title": "Short-Angle Volley",
+          "description": "Angled volley into the opposite forecourt forces Red to sprint diagonally from deep behind the baseline."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "惩罚过深的接发站位",
+      "summary": "接发站得更深，前场就更远",
+      "whenToUse": [
+        "对手接发站位明显偏深，发球后有前压空间。"
+      ],
+      "cautions": [
+        "这是站位选择的教学示意；发球质量和实际来球决定能否上网。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "发球后向前",
+          "description": "合法对角发球；红方在底线后四至五米接发；蓝方立刻向发球线前进"
+        },
+        {
+          "shot": 2,
+          "title": "对手回球",
+          "description": "回到蓝方中路；蓝方调整脚步迎球；红方尝试向中央恢复"
+        },
+        {
+          "shot": 3,
+          "title": "短角截击",
+          "description": "截击放到另一侧前场；红方从深后场斜向冲刺；蓝方继续向网前压进"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "懲罰過深的接發站位",
+      "summary": "接發站得越深，前場空檔就越大。",
+      "whenToUse": [
+        "對手接發站位明顯偏深，發球後擁有充足向前壓進空間。"
+      ],
+      "cautions": [
+        "這是站位選擇的教學示意；發球品質與實際來球決定能否上網。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "發球後向前",
+          "description": "合法對角發球；紅方在底線後四至五公尺接發；藍方立刻向發球線推進。"
+        },
+        {
+          "shot": 2,
+          "title": "對手回球",
+          "description": "球回到藍方中路；藍方調整腳步迎球；紅方嘗試向中央恢復。"
+        },
+        {
+          "shot": 3,
+          "title": "短角截擊",
+          "description": "截擊放到另一側前場；紅方從深後場斜向衝刺；藍方繼續向網前壓進。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 1,
+          "y": 12.3
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -1.6,
+          "y": -16.4
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "serve",
+        "target": {
+          "x": -1.2,
+          "y": -5.7
+        },
+        "recovery": {
+          "A": {
+            "x": 0.6,
+            "y": 6.6
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.8036679536679534,
+          "y": 5
+        },
+        "recovery": {
+          "B": {
+            "x": -1.4,
+            "y": -15.8
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": 2.8,
+          "y": -2.5
+        },
+        "recovery": {
+          "A": {
+            "x": 0.8,
+            "y": 2.2
+          }
+        }
+      },
+      {
+        "shot": 4,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "topspin",
+        "target": {
+          "x": 1.5633423967226783,
+          "y": 2.5
+        },
+        "recovery": {
+          "B": {
+            "x": 2,
+            "y": -2
+          }
+        }
+      },
+      {
+        "shot": 5,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -2.8,
+          "y": -3.5
+        },
+        "recovery": {
+          "A": {
+            "x": 0,
+            "y": 2
+          }
+        }
+      }
+    ]
+  }
+}

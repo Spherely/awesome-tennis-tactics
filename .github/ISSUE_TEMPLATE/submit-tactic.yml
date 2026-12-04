@@ -1,0 +1,64 @@
+name: Submit a Tennis Tactic
+description: Propose a new singles or doubles tennis tactic pattern with situation triggers and shot-by-shot cues.
+title: "[Tactic]: "
+labels: ["tactic-submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing a tennis tactic! Accepted patterns are formatted into `data/tactics.json`, paired with an SVG diagram, and considered for interactive 3D replay on [playspherely.com/tactics/](https://www.playspherely.com/tactics/).
+  - type: input
+    id: tactic_name
+    attributes:
+      label: Tactic Name
+      description: Concise action-oriented title (e.g., "Wide Serve + Partner Poach")
+      placeholder: "e.g., Deep Crosscourt Lock + Inside-Out Finish"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Match Format
+      options:
+        - Singles
+        - Doubles
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Tactical Phase
+      options:
+        - Serve +1 / Serving Formation
+        - Return Pattern
+        - Baseline Construction
+        - Net Play & Intercept
+        - Defensive Recovery / Lob Switch
+    validations:
+      required: true
+  - type: textarea
+    id: when_to_use
+    attributes:
+      label: When to Use (Trigger Situations)
+      description: When does a player or doubles pair look for this pattern?
+    validations:
+      required: true
+  - type: textarea
+    id: shot_sequence
+    attributes:
+      label: Step-by-Step Shot Sequence & Recovery Cues
+      description: List each shot and player movement (e.g., "1. Wide serve out wide; 2. Net partner crosses middle; 3. Server covers DTL alley").
+    validations:
+      required: true
+  - type: textarea
+    id: cautions
+    attributes:
+      label: Boundaries & Common Mistakes
+      description: What breaks this pattern, or what assumption must hold?
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Optional Attribution / Pro Match Inspiration
+      placeholder: "Optional handle, coach name, or match clip reference"

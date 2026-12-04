@@ -1,0 +1,196 @@
+{
+  "id": "library-body-poach",
+  "slug": "body-poach",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-serving",
+  "shotsCount": 3,
+  "durationSec": 7.55,
+  "diagramSvg": "assets/diagrams/body-poach.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/body-poach/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/body-poach/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/body-poach/"
+  },
+  "locales": {
+    "en": {
+      "title": "Body Serve + Squeeze the Middle",
+      "summary": "Jam the returner's swing path with a body serve so both partners close off the center lane.",
+      "whenToUse": [
+        "The returner uses a big backswing and struggles when jammed by a serve into the body."
+      ],
+      "cautions": [
+        "A short, weak body serve invites an aggressive swing; the net player should stay still until contact so they don't tip their move."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Body Serve",
+          "description": "A serves directly at the returner's hip/body while C stays low and balanced at the net."
+        },
+        {
+          "shot": 2,
+          "title": "Middle Volley Intercept",
+          "description": "C steps from the left to cut off the jammed middle reply while A holds the right lane without switching early."
+        },
+        {
+          "shot": 3,
+          "title": "Finish Into Open Space",
+          "description": "C punches the volley into the open space ahead of the returner and resets left while A tracks forward."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "追身发球 + 封中路",
+      "summary": "限制接发挥拍空间，两人一起压缩中路。",
+      "whenToUse": [
+        "对手接发准备幅度大，追身发球能限制角度。"
+      ],
+      "cautions": [
+        "发球落点过浅会给对手抢攻机会，网前人不要过早暴露方向。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "追身发球",
+          "description": "A 发向对手身体方向，C 保持低重心等待。"
+        },
+        {
+          "shot": 2,
+          "title": "中路截击",
+          "description": "C 从左侧封住中路回球，A 留在右侧覆盖直线和身后，不提前换边。"
+        },
+        {
+          "shot": 3,
+          "title": "封中路后截向空档",
+          "description": "C 截向接发人前方的空档后回到左侧，A 沿右侧跟进，两人保持左右分工。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "追身發球 + 封中路",
+      "summary": "限制接發揮拍空間，兩人一起壓縮中路。",
+      "whenToUse": [
+        "對手接發準備幅度大，追身發球能限制角度。"
+      ],
+      "cautions": [
+        "發球落點過淺會給對手搶攻機會，網前人不要過早暴露方向。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "追身發球",
+          "description": "A 發向對手身體方向，C 保持低重心等待。"
+        },
+        {
+          "shot": 2,
+          "title": "中路截擊",
+          "description": "C 從左側封住中路回球，A 留在右側覆蓋直線與身後，不提前換邊。"
+        },
+        {
+          "shot": 3,
+          "title": "封中路後截向空檔",
+          "description": "C 截向接發人前方的空檔後回到左側，A 沿右側跟進，兩人保持左右分工。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 2,
+          "y": 12.5
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -3,
+          "y": -12.5
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 3
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2,
+          "y": -3
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "serve",
+        "target": {
+          "x": -1.3975903614457832,
+          "y": -5.5
+        },
+        "recovery": {
+          "A": {
+            "x": 1.8,
+            "y": 9
+          },
+          "C": {
+            "x": -1,
+            "y": 2.5
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "C",
+        "stroke": "topspin",
+        "target": {
+          "x": 0.20000000000000018,
+          "y": 2.799999999999999
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 8
+          },
+          "B": {
+            "x": -2,
+            "y": -11.5
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "C",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": -4.50061,
+          "y": -5.000420000000001
+        },
+        "recovery": {
+          "A": {
+            "x": 2.2,
+            "y": 5.5
+          },
+          "C": {
+            "x": -1.3,
+            "y": 2.6
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "library-low-return",
+  "slug": "low-return",
+  "sport": "tennis",
+  "mode": "doubles",
+  "category": "doubles-returning",
+  "shotsCount": 3,
+  "durationSec": 6.81,
+  "diagramSvg": "assets/diagrams/low-return.svg",
+  "webUrl": {
+    "en": "https://www.playspherely.com/tactics/tennis/low-return/",
+    "zh-Hans": "https://www.playspherely.com/zh-hans/tactics/tennis/low-return/",
+    "zh-Hant": "https://www.playspherely.com/zh-hant/tactics/tennis/low-return/"
+  },
+  "locales": {
+    "en": {
+      "title": "Low Crosscourt Return + Follow Forward",
+      "summary": "Keep the return away from the net poacher, find the rushing server low, and follow in together.",
+      "whenToUse": [
+        "Facing a serve-and-volleyer when the net partner has not sealed the crosscourt return lane."
+      ],
+      "cautions": [
+        "A crosscourt return does not guarantee a low volley—watch the server's contact and split-step before closing in."
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "Crosscourt to the Server",
+          "description": "A steers the return past net player D toward incoming server B as C steps up the left lane."
+        },
+        {
+          "shot": 2,
+          "title": "Absorb the First Volley",
+          "description": "A handles B's reply on the right while C guards the left and center without crossing lanes."
+        },
+        {
+          "shot": 3,
+          "title": "Drive Through the Middle",
+          "description": "With both opponents up at net, A drives the reply firmly deep between them while C covers the open side."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "斜线接发 + 跟进",
+      "summary": "接发绕开网前搭档，沿斜线找到发球人，再随回球推进。",
+      "whenToUse": [
+        "面对发球上网，网前搭档没有封住斜线接发通道。"
+      ],
+      "cautions": [
+        "斜线接发不保证对手只能低位截击；跟进前观察回球，在对手击球前完成垫步。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "斜线找到发球人",
+          "description": "A 绕开 D，将接发送向正在上网的 B；C 沿自己的左侧通道前移。"
+        },
+        {
+          "shot": 2,
+          "title": "跟进接住回截",
+          "description": "A 在右侧接住 B 的回截，C 守左侧与中路，不跨进 A 的通道。"
+        },
+        {
+          "shot": 3,
+          "title": "加速截穿中路",
+          "description": "两名对手都在前场，A 把回截加速送进两人之间的深区，C 守住另一侧。"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "title": "斜線接發 + 跟進",
+      "summary": "接發繞開網前搭檔，沿斜線找到發球人，再隨回球推進。",
+      "whenToUse": [
+        "面對發球上網，網前搭檔沒有封住斜線接發通道。"
+      ],
+      "cautions": [
+        "斜線接發不保證對手只能低位截擊；跟進前觀察回球，在對手擊球前完成墊步。"
+      ],
+      "steps": [
+        {
+          "shot": 1,
+          "title": "斜線找到發球人",
+          "description": "A 繞開 D，將接發送向正在上網的 B；C 沿自己的左側通道前移。"
+        },
+        {
+          "shot": 2,
+          "title": "跟進接住回截",
+          "description": "A 在右側接住 B 的回截，C 守左側與中路，不跨進 A 的通道。"
+        },
+        {
+          "shot": 3,
+          "title": "加速截穿中路",
+          "description": "兩名對手都在前場，A 把回截加速送進兩人之間的深區，C 守住另一側。"
+        }
+      ]
+    }
+  },
+  "court2d": {
+    "players": [
+      {
+        "id": "A",
+        "team": "blue",
+        "initial": {
+          "x": 3.4,
+          "y": 12
+        }
+      },
+      {
+        "id": "B",
+        "team": "red",
+        "initial": {
+          "x": -2.5,
+          "y": -7
+        }
+      },
+      {
+        "id": "C",
+        "team": "blue",
+        "initial": {
+          "x": -2,
+          "y": 6
+        }
+      },
+      {
+        "id": "D",
+        "team": "red",
+        "initial": {
+          "x": 2.3,
+          "y": -2.5
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot": 1,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "topspin",
+        "target": {
+          "x": -2.4,
+          "y": -5.800000000000001
+        },
+        "recovery": {
+          "A": {
+            "x": 2.3,
+            "y": 8
+          },
+          "C": {
+            "x": -2.2,
+            "y": 4
+          }
+        }
+      },
+      {
+        "shot": 2,
+        "hitter": "B",
+        "receiver": "A",
+        "stroke": "volley",
+        "target": {
+          "x": 2.6999999999999997,
+          "y": 6.500000000000001
+        },
+        "recovery": {
+          "B": {
+            "x": -2.2,
+            "y": -4
+          },
+          "C": {
+            "x": -1.7,
+            "y": 3.2
+          }
+        }
+      },
+      {
+        "shot": 3,
+        "hitter": "A",
+        "receiver": "B",
+        "stroke": "volley",
+        "target": {
+          "x": 0.00038999999999989043,
+          "y": -10.804300000000001
+        },
+        "recovery": {
+          "A": {
+            "x": 2,
+            "y": 3.8
+          },
+          "C": {
+            "x": -1.5,
+            "y": 2.6
+          }
+        }
+      }
+    ]
+  }
+}
