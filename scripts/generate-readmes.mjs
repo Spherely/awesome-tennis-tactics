@@ -387,9 +387,9 @@ const COPY = {
       ["풋워크 및 타이밍", "텍스트 단계 설명", "60fps 3D 모캡 + 샷별 스크러빙", "내 실제 경기 영상 검증"],
       ["카메라 각도", "고정 탑뷰 다이어그램", "전체 / 베이스라인 / 탑뷰 전환", "원폰 실전 촬영 분석"],
       ["피드백", "오픈 JSON 데이터셋", "상황별 전술 패턴 비교", "AI 랠리 자동 컷편집 + AI 코칭"],
-      ["접근성", "무료 오픈소스 (CC BY 4.0)", "웹에서 바로 실행 (로그인 불필요)", "[Spherely 앱 다운로드](https://www.playspherely.com/download/)"],
+      ["접근성", "무료 오픈소스 (CC BY 4.0)", "웹에서 바로 실행 (로그인 불필요)", "[Spherely 앱 다운로드](https://www.playspherely.com/download/?lang=ko)"],
     ],
-    ctaBannerLine: "**[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/tactics/)**",
+    ctaBannerLine: "**[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/ko/tactics/)**",
     navHeading: "빠른 이동",
     navItems: [
       ["#featured-tactics", "대표 전술 카드 12선 (SVG 다이어그램)"],
@@ -415,7 +415,7 @@ const COPY = {
     cautionLabel: "실전 유의사항",
     replayLinkText: "👉 3D 인터랙티브 리플레이 보기 →",
     allHeading: "전체 20개 전술 목록",
-    allIntro: "전체 구조화 데이터는 `data/tactics.json`에 있으며 **[playspherely.com/tactics/](https://www.playspherely.com/tactics/)** 에서도 필터링할 수 있습니다.",
+    allIntro: "전체 구조화 데이터는 `data/tactics.json`에 있으며 **[playspherely.com/ko/tactics/](https://www.playspherely.com/ko/tactics/)** 에서도 필터링할 수 있습니다.",
     allCols: ["#", "전술 이름", "종목", "분류", "샷 수", "핵심 요약", "3D 보기"],
     skillHeading: "실전 플레이북 및 AI 코치 Skill",
     skillBody:
@@ -433,7 +433,7 @@ const COPY = {
     ],
     contribHeading: "전술 기여하기",
     contribBody: "**[전술 제안 Issue 양식](.github/ISSUE_TEMPLATE/submit-tactic.yml)** 또는 Pull Request(`CONTRIBUTING.md`)로 새로운 전술을 제안해 주세요.",
-    footerNote: "Maintained by [Spherely](https://www.playspherely.com/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
+    footerNote: "Maintained by [Spherely](https://www.playspherely.com/ko/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
   },
 };
 
@@ -645,6 +645,7 @@ function renderLlmsTxt() {
     "- Interactive 3D Tactics Library (Traditional Chinese): https://www.playspherely.com/zh-hant/tactics/",
     "- Interactive 3D Tactics Library (Spanish): https://www.playspherely.com/es/tactics/",
     "- Interactive 3D Tactics Library (Japanese): https://www.playspherely.com/ja/tactics/",
+    "- Interactive 3D Tactics Library (Korean): https://www.playspherely.com/ko/tactics/",
     "- Structured Catalog JSON: data/tactics.json",
     "- JSON Schema: schema/tactic.schema.json",
     "- AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md",

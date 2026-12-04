@@ -338,10 +338,10 @@ export const README_META = [
     lang: "ko",
     file: "README.ko.md",
     label: "한국어",
-    hubUrl: "https://www.playspherely.com/tactics/",
-    tennisUrl: "https://www.playspherely.com/tennis/",
+    hubUrl: "https://www.playspherely.com/ko/tactics/",
+    tennisUrl: "https://www.playspherely.com/ko/tennis/",
     filmingUrl: "https://www.playspherely.com/guides/how-to-film-for-ai-coaching/",
-    downloadUrl: "https://www.playspherely.com/download/",
+    downloadUrl: "https://www.playspherely.com/download/?lang=ko",
     webPathPrefix: "https://www.playspherely.com/tactics/tennis/",
   },
 ];

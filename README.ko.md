@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.playspherely.com/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Spherely 3D 전술 보드 열기" width="100%" /></a>
+<a href="https://www.playspherely.com/ko/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Spherely 3D 전술 보드 열기" width="100%" /></a>
 
 # Awesome Tennis Tactics
 
@@ -10,7 +10,7 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 ![20개 전술-단식 및 복식](https://img.shields.io/badge/20%EA%B0%9C%20%EC%A0%84%EC%88%A0-%EB%8B%A8%EC%8B%9D%20%EB%B0%8F%20%EB%B3%B5%EC%8B%9D-2563eb?style=flat-square) ![3D 리플레이-playspherely.com](https://img.shields.io/badge/3D%20%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4-playspherely.com-0f766e?style=flat-square) ![Agent Skill-포함](https://img.shields.io/badge/Agent%20Skill-%ED%8F%AC%ED%95%A8-7c3aed?style=flat-square) ![라이선스-CC BY 4.0 / MIT](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-CC%20BY%204.0%20%2F%20MIT-334155?style=flat-square)
 
-**[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/tactics/)**
+**[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/ko/tactics/)**
 
 </div>
 
@@ -24,7 +24,7 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 | 풋워크 및 타이밍 | 텍스트 단계 설명 | 60fps 3D 모캡 + 샷별 스크러빙 | 내 실제 경기 영상 검증 |
 | 카메라 각도 | 고정 탑뷰 다이어그램 | 전체 / 베이스라인 / 탑뷰 전환 | 원폰 실전 촬영 분석 |
 | 피드백 | 오픈 JSON 데이터셋 | 상황별 전술 패턴 비교 | AI 랠리 자동 컷편집 + AI 코칭 |
-| 접근성 | 무료 오픈소스 (CC BY 4.0) | 웹에서 바로 실행 (로그인 불필요) | [Spherely 앱 다운로드](https://www.playspherely.com/download/) |
+| 접근성 | 무료 오픈소스 (CC BY 4.0) | 웹에서 바로 실행 (로그인 불필요) | [Spherely 앱 다운로드](https://www.playspherely.com/download/?lang=ko) |
 
 ## 빠른 이동
 
@@ -259,7 +259,7 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 <h2 id="all-20-tactics">전체 20개 전술 목록</h2>
 
-전체 구조화 데이터는 `data/tactics.json`에 있으며 **[playspherely.com/tactics/](https://www.playspherely.com/tactics/)** 에서도 필터링할 수 있습니다.
+전체 구조화 데이터는 `data/tactics.json`에 있으며 **[playspherely.com/ko/tactics/](https://www.playspherely.com/ko/tactics/)** 에서도 필터링할 수 있습니다.
 
 | # | 전술 이름 | 종목 | 분류 | 샷 수 | 핵심 요약 | 3D 보기 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -284,7 +284,7 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 | 19 | **I 포메이션 공략: 비어 있는 중앙 리턴** (`beat-i`) | 복식 | 복식 네트 & 수비 전환 (6) | 3 | 전위가 움직이는 방향을 읽고 비워진 중앙으로 리턴을 보냅니다. | [3D →](https://www.playspherely.com/tactics/tennis/beat-i/) |
 | 20 | **원업 원백: 로브 후 스위치 백업** (`lob-cover`) | 복식 | 복식 네트 & 수비 전환 (6) | 3 | 후위 파트너가 로브를 처리하는 동안 전위는 반대편 서비스라인으로 물러나 빈틈을 메웁니다. | [3D →](https://www.playspherely.com/tactics/tennis/lob-cover/) |
 
-> **[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/tactics/)**
+> **[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/ko/tactics/)**
 
 ---
 
@@ -340,4 +340,4 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 ---
 
-<div align="center"><sub>Maintained by [Spherely](https://www.playspherely.com/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT</sub></div>
+<div align="center"><sub>Maintained by [Spherely](https://www.playspherely.com/ko/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT</sub></div>
