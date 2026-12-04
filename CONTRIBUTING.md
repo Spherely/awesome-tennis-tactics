@@ -10,7 +10,7 @@ Thank you for helping grow the open-source tennis tactics knowledge base! Coache
 3. Accepted submissions are structured into `data/tactics.json`, turned into vector court diagrams, and linked to interactive 3D playback on [playspherely.com/tactics/](https://www.playspherely.com/tactics/).
 
 ### Option 2: Submit a Pull Request Directly
-1. Fork this repository and edit or add a tactic JSON following `schema/tactic.schema.json`.
+1. Fork this repository and edit or add a tactic JSON following `schema/tactic.schema.json` and [ITF Court Geometry & Coordinate Reference](docs/court-geometry-reference.md).
 2. Keep every tactic honest about **real match assumptions & boundaries** (never claim a tactic guarantees winning the point).
 3. Regenerate SVG diagrams & multi-language READMEs and validate locally:
    ```bash
