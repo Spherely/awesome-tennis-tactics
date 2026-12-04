@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.playspherely.com/ja/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — Spherely 3D戦術ボードを開く" width="100%" /></a>
+<a href="https://www.playspherely.com/ja/tactics/"><img src="assets/banner.png" alt="Awesome Tennis Tactics — Spherely 3D戦術ボードを開く" width="100%" /></a>
 
 # Awesome Tennis Tactics（オープンテニス戦術ライブラリ）
 

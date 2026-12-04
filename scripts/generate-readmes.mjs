@@ -504,7 +504,7 @@ function renderReadme(meta) {
 
   lines.push(`<div align="center">`);
   lines.push("");
-  lines.push(`<a href="${meta.hubUrl}"><img src="assets/banner.svg" alt="${c.bannerAlt}" width="100%" /></a>`);
+  lines.push(`<a href="${meta.hubUrl}"><img src="assets/banner.png" alt="${c.bannerAlt}" width="100%" /></a>`);
   lines.push("");
   lines.push(`# ${c.title}`);
   lines.push("");

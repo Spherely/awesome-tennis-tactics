@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.playspherely.com/zh-hans/tactics/"><img src="assets/banner.svg" alt="Awesome Tennis Tactics — 打开小球圈 3D 网球战术面板" width="100%" /></a>
+<a href="https://www.playspherely.com/zh-hans/tactics/"><img src="assets/banner.png" alt="Awesome Tennis Tactics — 打开小球圈 3D 网球战术面板" width="100%" /></a>
 
 # Awesome Tennis Tactics · 开源网球单双打战术库
 
