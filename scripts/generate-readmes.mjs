@@ -433,7 +433,7 @@ const COPY = {
     ],
     contribHeading: "전술 기여하기",
     contribBody: "**[전술 제안 Issue 양식](.github/ISSUE_TEMPLATE/submit-tactic.yml)** 또는 Pull Request(`CONTRIBUTING.md`)로 새로운 전술을 제안해 주세요.",
-    footerNote: "Maintained by [Spherely](https://www.playspherely.com/ja/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
+    footerNote: "Maintained by [Spherely](https://www.playspherely.com/) · Data & Docs: CC BY 4.0 · Scripts & Skill: MIT",
   },
 };
 
