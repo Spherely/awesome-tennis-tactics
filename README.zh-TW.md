@@ -292,6 +292,7 @@
 
 - **[雙打臨場決策速查矩陣](docs/doubles-decision-matrix.md)** — 依對手站位快速查表應對。
 - **[單打回合構建指南](docs/singles-pattern-playbook.md)** — 將職業常見得分模型落實到日常練習。
+- **[俱樂部實戰訓練遊戲庫](docs/club-drills-from-tactics.md)** — 可直接用於場上練習的限制條件對抗訓練。
 - **AI 教練 Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — 可直接匯入 Claude Code、Cursor、Codex 或 Antigravity，依實戰問題檢索 `data/tactics.json` 並回傳對應 3D 回放連結。
 
 ---

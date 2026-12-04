@@ -93,7 +93,7 @@ const COPY = {
     allCols: ["#", "Pattern", "Format", "Category", "Shots", "Summary", "3D Replay"],
     skillHeading: "Playbooks & AI Coach Agent Skill",
     skillBody:
-      '- **[Doubles Decision Matrix](docs/doubles-decision-matrix.md)** — Fast match lookup table ("Facing I-Formation → Beat I", "Poaching net partner → Line / Lob").\n- **[Singles Point-Construction Playbook](docs/singles-pattern-playbook.md)** — Pro-inspired singles blueprints mapped to club drills.\n- **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Drop into Claude Code, Cursor, Codex, or Antigravity so your agent queries `data/tactics.json` cleanly and returns step-by-step cues + verified 3D replay URLs.',
+      '- **[Doubles Decision Matrix](docs/doubles-decision-matrix.md)** — Fast match lookup table ("Facing I-Formation → Beat I", "Poaching net partner → Line / Lob").\n- **[Singles Point-Construction Playbook](docs/singles-pattern-playbook.md)** — Pro-inspired singles blueprints mapped to club drills.\n- **[Club Drills Mapped From the 20 Tactics](docs/club-drills-from-tactics.md)** — Constraint-led singles & doubles court games to practice each pattern.\n- **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Drop into Claude Code, Cursor, Codex, or Antigravity so your agent queries `data/tactics.json` cleanly and returns step-by-step cues + verified 3D replay URLs.',
     aiHeading: "Objective Tennis AI Video & Coaching Landscape",
     aiIntro: "Looking to verify your court positioning and spacing in real match footage? Below is an honest, capability-based comparison from [verified store & web facts](https://www.playspherely.com/guides/best-tennis-ai-apps/) (checked Dec 2026).",
     aiCols: ["App", "Platforms", "Primary Job", "Best Fit / Honest Boundary"],
@@ -158,7 +158,7 @@ const COPY = {
     allCols: ["#", "战术名称", "赛制", "阶段分类", "拍数", "核心一句话", "3D 回放"],
     skillHeading: "实战决策手册与 AI 教练 Skill",
     skillBody:
-      '- **[双打临场决策速查矩阵](docs/doubles-decision-matrix.md)** — 按对手行为查应对（“对方站 I 字 → 回中路”、“前卫频繁抢网 → 变直线/挑高”）。\n- **[单打回合构建指南](docs/singles-pattern-playbook.md)** — 从三拍压制到变线得分的训练落地框架。\n- **AI 教练 Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — 可直接接入 Claude Code、Cursor、Codex 或 Antigravity，根据比赛痛点检索 `data/tactics.json` 并返回对应 3D 回放链接。',
+      '- **[双打临场决策速查矩阵](docs/doubles-decision-matrix.md)** — 按对手行为查应对（“对方站 I 字 → 回中路”、“前卫频繁抢网 → 变直线/挑高”）。\n- **[单打回合构建指南](docs/singles-pattern-playbook.md)** — 从三拍压制到变线得分的训练落地框架。\n- **[俱乐部实战训练游戏库](docs/club-drills-from-tactics.md)** — 可直接在球场执行的限制条件对抗练习与记分规则。\n- **AI 教练 Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — 可直接接入 Claude Code、Cursor、Codex 或 Antigravity，根据比赛痛点检索 `data/tactics.json` 并返回对应 3D 回放链接。',
     aiHeading: "网球 AI 剪辑与教学应用客观对照",
     aiIntro: "看完战术想对照自己的实战录像？以下是基于各产品官网与商店公开信息核验的客观能力对比（详见 [官网详尽评测指南](https://www.playspherely.com/zh-hans/guides/best-tennis-ai-apps/)）：",
     aiCols: ["产品", "支持平台", "核心定位", "优势与诚实适用边界"],
@@ -223,7 +223,7 @@ const COPY = {
     allCols: ["#", "戰術名稱", "賽制", "階段分類", "拍數", "核心一句話", "3D 回放"],
     skillHeading: "實戰決策手冊與 AI 教練 Skill",
     skillBody:
-      '- **[雙打臨場決策速查矩陣](docs/doubles-decision-matrix.md)** — 依對手站位快速查表應對。\n- **[單打回合構建指南](docs/singles-pattern-playbook.md)** — 將職業常見得分模型落實到日常練習。\n- **AI 教練 Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — 可直接匯入 Claude Code、Cursor、Codex 或 Antigravity，依實戰問題檢索 `data/tactics.json` 並回傳對應 3D 回放連結。',
+      '- **[雙打臨場決策速查矩陣](docs/doubles-decision-matrix.md)** — 依對手站位快速查表應對。\n- **[單打回合構建指南](docs/singles-pattern-playbook.md)** — 將職業常見得分模型落實到日常練習。\n- **[俱樂部實戰訓練遊戲庫](docs/club-drills-from-tactics.md)** — 可直接用於場上練習的限制條件對抗訓練。\n- **AI 教練 Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — 可直接匯入 Claude Code、Cursor、Codex 或 Antigravity，依實戰問題檢索 `data/tactics.json` 並回傳對應 3D 回放連結。',
     aiHeading: "網球 AI 剪輯與教學應用客觀對照",
     aiIntro: "看完戰術想回頭檢查自己的實戰影片？以下根據各產品官網與商店公開資訊整理客觀對比（詳見 [官網評測指南](https://www.playspherely.com/zh-hant/guides/best-tennis-ai-apps/)）：",
     aiCols: ["產品", "支援平台", "核心定位", "優勢與誠實適用邊界"],
@@ -288,7 +288,7 @@ const COPY = {
     allCols: ["#", "戦術パターン", "種目", "カテゴリ", "球数", "要点", "3D再生"],
     skillHeading: "プレイブック＆AIコーチ Agent Skill",
     skillBody:
-      '- **[ダブルス戦術判断マトリクス](docs/doubles-decision-matrix.md)** — 相手の陣形や傾向に応じた即応パターン表。\n- **[シングルスポイント構築ガイド](docs/singles-pattern-playbook.md)** — 練習メニューへの落とし込みガイド。\n- **AI Coach Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — Claude Code / Cursor / Codex 等に読み込むと、`data/tactics.json` から課題に合う戦術と3D再生リンクを提案します。',
+      '- **[ダブルス戦術判断マトリクス](docs/doubles-decision-matrix.md)** — 相手の陣形や傾向に応じた即応パターン表。\n- **[シングルスポイント構築ガイド](docs/singles-pattern-playbook.md)** — 練習メニューへの落とし込みガイド。\n- **[クラブ実践ドリル集](docs/club-drills-from-tactics.md)** — 20戦術に対応する制約付きコート練習メニュー。\n- **AI Coach Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — Claude Code / Cursor / Codex 等に読み込むと、`data/tactics.json` から課題に合う戦術と3D再生リンクを提案します。',
     aiHeading: "テニスAI動画編集・コーチングアプリ比較",
     aiIntro: "戦術を覚えた後は、実際の試合映像でポジショニングや球の深さを検証するのが近道です（各社公式サイトおよびストア公開仕様に基づく客観比較）：",
     aiCols: ["アプリ", "対応環境", "主な役割", "強みと正直な制約"],
@@ -353,7 +353,7 @@ const COPY = {
     allCols: ["#", "Patrón", "Modalidad", "Categoría", "Golpes", "Idea clave", "Vista 3D"],
     skillHeading: "Manuales Tácticos y Agent Skill",
     skillBody:
-      '- **[Matriz de Decisiones en Dobles](docs/doubles-decision-matrix.md)** — Consulta rápida según lo que plantea la pareja rival.\n- **[Guía de Construcción en Individual](docs/singles-pattern-playbook.md)** — De patrones profesionales a ejercicios de club.\n- **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Compatible con Claude Code, Cursor, Codex o Antigravity.',
+      '- **[Matriz de Decisiones en Dobles](docs/doubles-decision-matrix.md)** — Consulta rápida según lo que plantea la pareja rival.\n- **[Guía de Construcción en Individual](docs/singles-pattern-playbook.md)** — De patrones profesionales a ejercicios de club.\n- **[Ejercicios Prácticos en Pista](docs/club-drills-from-tactics.md)** — Juegos con reglas y puntuación adaptados a los 20 patrones.\n- **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Compatible con Claude Code, Cursor, Codex o Antigravity.',
     aiHeading: "Comparativa Objetiva de Apps IA para Tenis",
     aiIntro: "Comprobado frente a sitios oficiales y fichas de tiendas (diciembre de 2026):",
     aiCols: ["App", "Plataformas", "Enfoque principal", "Fortalezas y límites reales"],
@@ -418,7 +418,7 @@ const COPY = {
     allCols: ["#", "전술 이름", "종목", "분류", "샷 수", "핵심 요약", "3D 보기"],
     skillHeading: "실전 플레이북 및 AI 코치 Skill",
     skillBody:
-      '- **[복식 상황별 대응 매트릭스](docs/doubles-decision-matrix.md)** — 상대 포메이션별 빠른 전술 선택표.\n- **[단식 포인트 설계 플레이북](docs/singles-pattern-playbook.md)** — 투어 스타일 패턴을 클럽 드릴로 연결.\n- **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Claude Code, Cursor, Codex, Antigravity에서 바로 사용 가능합니다.',
+      '- **[복식 상황별 대응 매트릭스](docs/doubles-decision-matrix.md)** — 상대 포메이션별 빠른 전술 선택표.\n- **[단식 포인트 설계 플레이북](docs/singles-pattern-playbook.md)** — 투어 스타일 패턴을 클럽 드릴로 연결.\n- **[실전 코트 훈련 드릴 모음](docs/club-drills-from-tactics.md)** — 20개 전술 패턴을 몸에 익히는 코트 게임.\n- **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Claude Code, Cursor, Codex, Antigravity에서 바로 사용 가능합니다.',
     aiHeading: "테니스 AI 영상 편집·코칭 앱 비교",
     aiIntro: "전술을 익힌 뒤 실제 경기 영상으로 포지셔닝을 점검하려면 공식 사양을 기반으로 한 아래 비교표를 참고하세요:",
     aiCols: ["앱", "지원 플랫폼", "핵심 기능", "강점 및 명확한 한계"],

@@ -292,6 +292,7 @@
 
 - **[ダブルス戦術判断マトリクス](docs/doubles-decision-matrix.md)** — 相手の陣形や傾向に応じた即応パターン表。
 - **[シングルスポイント構築ガイド](docs/singles-pattern-playbook.md)** — 練習メニューへの落とし込みガイド。
+- **[クラブ実践ドリル集](docs/club-drills-from-tactics.md)** — 20戦術に対応する制約付きコート練習メニュー。
 - **AI Coach Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — Claude Code / Cursor / Codex 等に読み込むと、`data/tactics.json` から課題に合う戦術と3D再生リンクを提案します。
 
 ---

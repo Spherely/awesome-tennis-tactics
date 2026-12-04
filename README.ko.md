@@ -292,6 +292,7 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 - **[복식 상황별 대응 매트릭스](docs/doubles-decision-matrix.md)** — 상대 포메이션별 빠른 전술 선택표.
 - **[단식 포인트 설계 플레이북](docs/singles-pattern-playbook.md)** — 투어 스타일 패턴을 클럽 드릴로 연결.
+- **[실전 코트 훈련 드릴 모음](docs/club-drills-from-tactics.md)** — 20개 전술 패턴을 몸에 익히는 코트 게임.
 - **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Claude Code, Cursor, Codex, Antigravity에서 바로 사용 가능합니다.
 
 ---

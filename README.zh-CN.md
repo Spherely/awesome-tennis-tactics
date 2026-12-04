@@ -292,6 +292,7 @@
 
 - **[双打临场决策速查矩阵](docs/doubles-decision-matrix.md)** — 按对手行为查应对（“对方站 I 字 → 回中路”、“前卫频繁抢网 → 变直线/挑高”）。
 - **[单打回合构建指南](docs/singles-pattern-playbook.md)** — 从三拍压制到变线得分的训练落地框架。
+- **[俱乐部实战训练游戏库](docs/club-drills-from-tactics.md)** — 可直接在球场执行的限制条件对抗练习与记分规则。
 - **AI 教练 Skill（[`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md)）** — 可直接接入 Claude Code、Cursor、Codex 或 Antigravity，根据比赛痛点检索 `data/tactics.json` 并返回对应 3D 回放链接。
 
 ---

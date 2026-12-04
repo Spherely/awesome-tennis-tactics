@@ -292,6 +292,7 @@ Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[pl
 
 - **[Matriz de Decisiones en Dobles](docs/doubles-decision-matrix.md)** — Consulta rápida según lo que plantea la pareja rival.
 - **[Guía de Construcción en Individual](docs/singles-pattern-playbook.md)** — De patrones profesionales a ejercicios de club.
+- **[Ejercicios Prácticos en Pista](docs/club-drills-from-tactics.md)** — Juegos con reglas y puntuación adaptados a los 20 patrones.
 - **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Compatible con Claude Code, Cursor, Codex o Antigravity.
 
 ---

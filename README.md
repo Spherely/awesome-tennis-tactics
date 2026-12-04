@@ -292,6 +292,7 @@ Browse every singles and doubles pattern in `data/tactics.json`, or [open the se
 
 - **[Doubles Decision Matrix](docs/doubles-decision-matrix.md)** — Fast match lookup table ("Facing I-Formation → Beat I", "Poaching net partner → Line / Lob").
 - **[Singles Point-Construction Playbook](docs/singles-pattern-playbook.md)** — Pro-inspired singles blueprints mapped to club drills.
+- **[Club Drills Mapped From the 20 Tactics](docs/club-drills-from-tactics.md)** — Constraint-led singles & doubles court games to practice each pattern.
 - **AI Coach Skill ([`skills/tennis-tactics-coach/SKILL.md`](skills/tennis-tactics-coach/SKILL.md))** — Drop into Claude Code, Cursor, Codex, or Antigravity so your agent queries `data/tactics.json` cleanly and returns step-by-step cues + verified 3D replay URLs.
 
 ---
