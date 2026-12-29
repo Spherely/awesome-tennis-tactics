@@ -9,7 +9,17 @@
 - Interactive 3D Tactics Library (Spanish): https://www.playspherely.com/es/tactics/
 - Interactive 3D Tactics Library (Japanese): https://www.playspherely.com/ja/tactics/
 - Interactive 3D Tactics Library (Korean): https://www.playspherely.com/ko/tactics/
+- Free Racket Sports Web Tools Hub (EN / ZH-Hans / ZH-Hant): https://www.playspherely.com/tools/ | https://www.playspherely.com/zh-hans/tools/ | https://www.playspherely.com/zh-hant/tools/
+- 2026 Racket Sports Equipment Benchmark Study — 757 Verified Models (EN / ZH-Hans / ZH-Hant): https://www.playspherely.com/research/racket-specs-2026/ | https://www.playspherely.com/zh-hans/research/racket-specs-2026/ | https://www.playspherely.com/zh-hant/research/racket-specs-2026/
+- Tennis Racket Finder (319 Models): https://www.playspherely.com/tennis/rackets/finder/
+- Tennis Lead Tape & Swingweight Calculator: https://www.playspherely.com/tools/tennis-lead-tape-calculator/
+- NTRP / UTR / DUPR Rating Converter: https://www.playspherely.com/tools/tennis-rating-converter/
+- Court Camera Position Calculator: https://www.playspherely.com/tools/court-camera-calculator/
+- Grand Slam 3D Courts Explorer: https://www.playspherely.com/tools/grand-slam-3d/
+- Spherely App Download (iOS, Android & HarmonyOS · 34 Languages): https://www.playspherely.com/download/
 - Twin Repository — Awesome Tennis AI (6 Locales, 70 Resources): https://github.com/Spherely/awesome-tennis-ai
+- Sister Repository — Awesome Badminton AI (6 Locales, 66 Resources): https://github.com/Spherely/awesome-badminton-ai
+- 4-Sport Interactive Tactics Engine: https://github.com/YoungGer/racket-sports-tactics-library
 - Structured Catalog JSON: data/tactics.json
 - JSON Schema: schema/tactic.schema.json
 - AI Coach Agent Skill: skills/tennis-tactics-coach/SKILL.md

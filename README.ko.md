@@ -18,19 +18,20 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 ## GitHub 저장소 + 3D 웹 보드 + Spherely 앱 함께 쓰기
 
-| 기능 | GitHub README (현재) | Spherely 3D 웹 보드 | Spherely 앱 (iOS / Android) |
+| 기능 | GitHub README (현재) | Spherely 3D 웹 보드 | Spherely 앱 (iOS / Android / HarmonyOS) |
 | :--- | :--- | :--- | :--- |
-| 탐색 및 검색 | 정적 Markdown + 2D SVG | 인터랙티브 3D 코트 + 실시간 검색 | 개인 누적 훈련 기록 |
+| 탐색 및 검색 | 정적 Markdown + 2D SVG | 인터랙티브 3D 코트 + 실시간 검색 | 개인 누적 훈련 기록 (34개 언어) |
 | 풋워크 및 타이밍 | 텍스트 단계 설명 | 60fps 3D 모캡 + 샷별 스크러빙 | 내 실제 경기 영상 검증 |
 | 카메라 각도 | 고정 탑뷰 다이어그램 | 전체 / 베이스라인 / 탑뷰 전환 | 원폰 실전 촬영 분석 |
-| 피드백 | 오픈 JSON 데이터셋 | 상황별 전술 패턴 비교 | AI 랠리 자동 컷편집 + AI 코칭 |
-| 접근성 | 무료 오픈소스 (CC BY 4.0) | 웹에서 바로 실행 (로그인 불필요) | [Spherely 앱 다운로드](https://www.playspherely.com/download/?lang=ko) |
+| 피드백 | 오픈 JSON 데이터셋 | 패턴 비교 + 35+ 무료 웹 도구 | AI 랠리 자동 컷편집 + AI 코칭 |
+| 접근성 | 무료 오픈소스 (CC BY 4.0) | 웹에서 바로 실행 (로그인 불필요) | [Spherely 앱 다운로드](https://www.playspherely.com/download/) |
 
 ## 빠른 이동
 
 - [대표 전술 카드 12선 (SVG 다이어그램)](#featured-tactics)
 - [전체 20개 전술 인덱스 및 3D 링크](#all-20-tactics)
 - [실전 플레이북 및 AI 코치 Skill](#playbooks-and-ai-skill)
+- [무료 웹 도구 허브 & 2026 장비 데이터 연구 (757개 모델)](#companion-tools-research)
 - [테니스 AI 앱 객관적 비교 및 촬영 팁](#tennis-ai-landscape)
 - [오픈소스 테니스 비전·모캡 저장소](#open-datasets-cv)
 
@@ -297,13 +298,27 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 
 ---
 
+<h2 id="companion-tools-research">무료 웹 도구 허브 & 2026 라켓 장비 데이터 연구 (757개 모델)</h2>
+
+전술 학습과 함께 로그인 없이 바로 쓰는 무료 계산기와 2026년 실측 장비 연구입니다 (`playspherely.com/sitemap.xml` 검증 완료):
+
+- **[무료 라켓 스포츠 웹 도구 허브 (35+ 계산기 및 스코어보드)](https://www.playspherely.com/tools/)**
+- **[2026 라켓 장비 벤치마크 데이터 연구 (757개 모델: 테니스 319·배드민턴 225·피클볼 109·스트링 104)](https://www.playspherely.com/research/racket-specs-2026/)**
+- **[테니스 라켓 파인더 (319개 모델 스펙 필터)](https://www.playspherely.com/tennis/rackets/finder/)**
+- **[납테이프 & 스윙웨이트 계산기](https://www.playspherely.com/tools/tennis-lead-tape-calculator/)**
+- **[NTRP ↔ UTR ↔ DUPR 레이팅 변환기](https://www.playspherely.com/tools/tennis-rating-converter/)**
+- **[스마트폰 코트 촬영 각도 계산기](https://www.playspherely.com/tools/court-camera-calculator/)**
+- **[그랜드슬램 3D 코트 익스플로러](https://www.playspherely.com/tools/grand-slam-3d/)**
+
+---
+
 <h2 id="tennis-ai-landscape">테니스 AI 영상 편집·코칭 앱 비교</h2>
 
 전술을 익힌 뒤 실제 경기 영상으로 포지셔닝을 점검하려면 공식 사양을 기반으로 한 아래 비교표를 참고하세요:
 
 | 앱 | 지원 플랫폼 | 핵심 기능 | 강점 및 명확한 한계 |
 | :--- | :--- | :--- | :--- |
-| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android | AI rally auto-editing + AI stroke coaching + training profile | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
+| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android, HarmonyOS (34 languages) | AI rally auto-editing + AI stroke coaching + training profile + 35+ free web tools | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
 | **[SwingVision](https://swing.vision/)** | iOS, iPadOS, Apple Watch, Android (13+ import) | Fence-mounted match tracking, heatmaps & live Apple Watch line calls | Deepest Apple match telemetry & line calls; live in-app recording/Watch line calls require Apple hardware |
 | **[AceCue](https://acecue.app/)** | iOS, Android | Short stroke clip AI scoring (6 strokes, top-3 fixes & drills) | Fast cross-platform stroke phase feedback; single-stroke clip focus rather than full-match rally cutting |
 | **[FormCourt](https://formcourt.com/)** | iPhone only (iOS 17+) | On-device 31-checkpoint pose scoring for serve, forehand, backhand | Published checkpoint rubric & local processing; iPhone-only with no full-match highlight cutting |
@@ -327,6 +342,8 @@ SVG 코트 다이어그램, 단계별 코칭 포인트, AI 코치 에이전트 S
 | Repository | Focus |
 | :--- | :--- |
 | [`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai) | Twin open-source registry of 70 verified Tennis AI resources (consumer coaching apps, smart courts, AI ball machines, CV models, datasets & papers) in 6 locales. |
+| [`Spherely/awesome-badminton-ai`](https://github.com/Spherely/awesome-badminton-ai) | Sister open-source registry of 66 verified Badminton AI resources (TrackNet/MonoTrack/WASB shuttlecock tracking, CoachAI/ShuttleSet datasets & papers) in 6 locales. |
+| [`YoungGer/racket-sports-tactics-library`](https://github.com/YoungGer/racket-sports-tactics-library) | Open-source 4-sport (Tennis, Pickleball, Badminton, Table Tennis) 2D/3D tactics engine, 69 challenge lessons, and deterministic physics validator. |
 | [`ArtLabss/tennis-tracking`](https://github.com/ArtLabss/tennis-tracking) | Monocular Python HawkEye pipeline combining court detection, player tracking, and ball bounce estimation. |
 | [`yastrebksv/TrackNet`](https://github.com/yastrebksv/TrackNet) | PyTorch TrackNet implementation for high-speed small-ball heatmap tracking across broadcast & match frames. |
 | [`MaximeBataille/tennis_tracking`](https://github.com/MaximeBataille/tennis_tracking) | End-to-end tennis match player + ball detection pipeline built on court homography and TrackNet. |

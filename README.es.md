@@ -18,19 +18,20 @@ Biblioteca abierta de 20 patrones tácticos de tenis (individual y dobles) con d
 
 ## ¿Por Qué Combinar Este Repositorio con el Tablero 3D?
 
-| Capacidad | GitHub README (Aquí) | Tablero Web 3D Spherely | App Spherely (iOS y Android) |
+| Capacidad | GitHub README (Aquí) | Tablero Web 3D Spherely | App Spherely (iOS, Android y HarmonyOS) |
 | :--- | :--- | :--- | :--- |
-| Lectura y búsqueda | Markdown estático + SVG 2D | Pista 3D interactiva + búsqueda en vivo | Historial completo de entrenamiento |
+| Lectura y búsqueda | Markdown estático + SVG 2D | Pista 3D interactiva + búsqueda en vivo | Historial completo (34 idiomas) |
 | Movimiento y ritmo | Secuencia en texto | Captura 3D a 60fps paso a paso | Tus propios vídeos reales de partido |
 | Ángulos de cámara | Vista cenital fija | Vistas General / Fondo / Cenital | Grabación con un solo teléfono |
-| Análisis práctico | Dataset JSON CC BY 4.0 | Comparar patrones antes de jugar | Edición automática de rallies + Coach IA |
-| Acceso | Código y datos abiertos | Gratis en la web sin registro | [Descargar Spherely App](https://www.playspherely.com/download/?lang=es) |
+| Análisis práctico | Dataset JSON CC BY 4.0 | Comparar patrones + 35+ herramientas web | Edición automática de rallies + Coach IA |
+| Acceso | Código y datos abiertos | Gratis en la web sin registro | [Descargar Spherely App](https://www.playspherely.com/download/) |
 
 ## Navegación Rápida
 
 - [12 Tarjetas Destacadas con Diagramas SVG](#featured-tactics)
 - [Índice Completo de los 20 Patrones en 3D](#all-20-tactics)
 - [Guías Prácticas y Agent Skill](#playbooks-and-ai-skill)
+- [Herramientas Web Gratuitas y Estudio 2026 (757 Modelos)](#companion-tools-research)
 - [Comparativa Honesta de Apps IA y Grabación](#tennis-ai-landscape)
 - [Repositorios Abiertos de Visión por Computador](#open-datasets-cv)
 
@@ -297,13 +298,27 @@ Todos los datos viven en `data/tactics.json`, o explóralos con filtros en **[pl
 
 ---
 
+<h2 id="companion-tools-research">Herramientas Web Gratuitas y Estudio de Material 2026 (757 Modelos)</h2>
+
+Complementa la táctica con calculadoras gratuitas sin registro y el estudio 2026 de material (enlaces verificados en `playspherely.com/sitemap.xml`):
+
+- **[Suite Gratuita de Herramientas Web (35+ calculadoras y marcadores)](https://www.playspherely.com/tools/)**
+- **[Estudio de Datos de Material 2026 (757 modelos: 319 tenis, 225 bádminton, 109 pickleball, 104 cordajes)](https://www.playspherely.com/research/racket-specs-2026/)**
+- **[Buscador de Raquetas de Tenis (319 modelos)](https://www.playspherely.com/tennis/rackets/finder/)**
+- **[Calculadora de Cinta de Plomo y Swingweight](https://www.playspherely.com/tools/tennis-lead-tape-calculator/)**
+- **[Conversor de Nivel NTRP ↔ UTR ↔ DUPR](https://www.playspherely.com/tools/tennis-rating-converter/)**
+- **[Calculadora de Posición de Cámara en Pista](https://www.playspherely.com/tools/court-camera-calculator/)**
+- **[Explorador 3D de Pistas de Grand Slam](https://www.playspherely.com/tools/grand-slam-3d/)**
+
+---
+
 <h2 id="tennis-ai-landscape">Comparativa Objetiva de Apps IA para Tenis</h2>
 
 Comprobado frente a sitios oficiales y fichas de tiendas (diciembre de 2026):
 
 | App | Plataformas | Enfoque principal | Fortalezas y límites reales |
 | :--- | :--- | :--- | :--- |
-| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android | AI rally auto-editing + AI stroke coaching + training profile | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
+| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android, HarmonyOS (34 languages) | AI rally auto-editing + AI stroke coaching + training profile + 35+ free web tools | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
 | **[SwingVision](https://swing.vision/)** | iOS, iPadOS, Apple Watch, Android (13+ import) | Fence-mounted match tracking, heatmaps & live Apple Watch line calls | Deepest Apple match telemetry & line calls; live in-app recording/Watch line calls require Apple hardware |
 | **[AceCue](https://acecue.app/)** | iOS, Android | Short stroke clip AI scoring (6 strokes, top-3 fixes & drills) | Fast cross-platform stroke phase feedback; single-stroke clip focus rather than full-match rally cutting |
 | **[FormCourt](https://formcourt.com/)** | iPhone only (iOS 17+) | On-device 31-checkpoint pose scoring for serve, forehand, backhand | Published checkpoint rubric & local processing; iPhone-only with no full-match highlight cutting |
@@ -327,6 +342,8 @@ Proyectos verificados de seguimiento de bola, líneas de pista y biomecánica:
 | Repository | Focus |
 | :--- | :--- |
 | [`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai) | Twin open-source registry of 70 verified Tennis AI resources (consumer coaching apps, smart courts, AI ball machines, CV models, datasets & papers) in 6 locales. |
+| [`Spherely/awesome-badminton-ai`](https://github.com/Spherely/awesome-badminton-ai) | Sister open-source registry of 66 verified Badminton AI resources (TrackNet/MonoTrack/WASB shuttlecock tracking, CoachAI/ShuttleSet datasets & papers) in 6 locales. |
+| [`YoungGer/racket-sports-tactics-library`](https://github.com/YoungGer/racket-sports-tactics-library) | Open-source 4-sport (Tennis, Pickleball, Badminton, Table Tennis) 2D/3D tactics engine, 69 challenge lessons, and deterministic physics validator. |
 | [`ArtLabss/tennis-tracking`](https://github.com/ArtLabss/tennis-tracking) | Monocular Python HawkEye pipeline combining court detection, player tracking, and ball bounce estimation. |
 | [`yastrebksv/TrackNet`](https://github.com/yastrebksv/TrackNet) | PyTorch TrackNet implementation for high-speed small-ball heatmap tracking across broadcast & match frames. |
 | [`MaximeBataille/tennis_tracking`](https://github.com/MaximeBataille/tennis_tracking) | End-to-end tennis match player + ball detection pipeline built on court homography and TrackNet. |

@@ -18,12 +18,12 @@ Open-source library of 20 verified singles & doubles tennis tactics with 2D vect
 
 ## Why Use Both This Repo & the Interactive 3D Board?
 
-| Capability | GitHub README (Here) | Spherely 3D Web Board | Spherely App (iOS & Android) |
+| Capability | GitHub README (Here) | Spherely 3D Web Board | Spherely App (iOS, Android & HarmonyOS) |
 | :--- | :--- | :--- | :--- |
-| Reading & Search | Static Markdown + 2D SVG | Interactive 3D court + live search | Full training history |
+| Reading & Search | Static Markdown + 2D SVG | Interactive 3D court + live search | Full training history (34 languages) |
 | Player Motion & Timing | Text shot sequence | 60fps 3D MoCap + step scrubber | Your real match clips |
 | Camera Angles | Fixed top-down diagram | Overview / Baseline / Overhead views | Multi-angle phone footage |
-| Video & Feedback | Pattern theory & JSON dataset | Compare patterns against match scenarios | AI rally auto-editing + AI coaching |
+| Video & Feedback | Pattern theory & JSON dataset | Compare patterns + 35+ free web tools | AI rally auto-editing + AI coaching |
 | Cost & Access | Free & Open Source (CC BY 4.0) | Free on web (no login required) | [Download Spherely App](https://www.playspherely.com/download/) |
 
 ## Quick Navigation
@@ -31,6 +31,7 @@ Open-source library of 20 verified singles & doubles tennis tactics with 2D vect
 - [Featured Pattern Cards (12 Shown · Static Preview)](#featured-tactics)
 - [Complete 20-Pattern Directory & 3D Links](#all-20-tactics)
 - [Playbooks & AI Coach Agent Skill](#playbooks-and-ai-skill)
+- [Free Companion Web Tools & 2026 Gear Study (757 Models)](#companion-tools-research)
 - [Objective Tennis AI Apps & Filming Guides](#tennis-ai-landscape)
 - [Open-Source Tennis CV & MoCap Repos](#open-datasets-cv)
 
@@ -297,13 +298,27 @@ Browse every singles and doubles pattern in `data/tactics.json`, or [open the se
 
 ---
 
+<h2 id="companion-tools-research">Free Companion Web Tools & 2026 Equipment Study (757 Models)</h2>
+
+Pair tactical study with Spherely's free, no-login browser calculators and primary-source 2026 equipment data (every link verified in `playspherely.com/sitemap.xml`):
+
+- **[Free Racket Sports Web Tools Hub (35+ Calculators & Scoreboards)](https://www.playspherely.com/tools/)**
+- **[2026 Racket Sports Equipment Benchmark Study — 757 Verified Models (319 Tennis, 225 Badminton, 109 Pickleball, 104 Strings)](https://www.playspherely.com/research/racket-specs-2026/)**
+- **[Tennis Racket Finder (319 Models Filtered by Weight, RA & Swingweight)](https://www.playspherely.com/tennis/rackets/finder/)**
+- **[Tennis Lead Tape & Swingweight Calculator](https://www.playspherely.com/tools/tennis-lead-tape-calculator/)**
+- **[NTRP ↔ UTR ↔ DUPR Rating Converter](https://www.playspherely.com/tools/tennis-rating-converter/)**
+- **[Single-Phone Court Camera Position Calculator](https://www.playspherely.com/tools/court-camera-calculator/)**
+- **[Grand Slam 3D Courts Explorer](https://www.playspherely.com/tools/grand-slam-3d/)**
+
+---
+
 <h2 id="tennis-ai-landscape">Objective Tennis AI Video & Coaching Landscape</h2>
 
 Looking to verify your court positioning and spacing in real match footage? Below is an honest, capability-based comparison from [verified store & web facts](https://www.playspherely.com/guides/best-tennis-ai-apps/) (checked Dec 2026).
 
 | App | Platforms | Primary Job | Best Fit / Honest Boundary |
 | :--- | :--- | :--- | :--- |
-| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android | AI rally auto-editing + AI stroke coaching + training profile | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
+| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android, HarmonyOS (34 languages) | AI rally auto-editing + AI stroke coaching + training profile + 35+ free web tools | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
 | **[SwingVision](https://swing.vision/)** | iOS, iPadOS, Apple Watch, Android (13+ import) | Fence-mounted match tracking, heatmaps & live Apple Watch line calls | Deepest Apple match telemetry & line calls; live in-app recording/Watch line calls require Apple hardware |
 | **[AceCue](https://acecue.app/)** | iOS, Android | Short stroke clip AI scoring (6 strokes, top-3 fixes & drills) | Fast cross-platform stroke phase feedback; single-stroke clip focus rather than full-match rally cutting |
 | **[FormCourt](https://formcourt.com/)** | iPhone only (iOS 17+) | On-device 31-checkpoint pose scoring for serve, forehand, backhand | Published checkpoint rubric & local processing; iPhone-only with no full-match highlight cutting |
@@ -327,6 +342,8 @@ Building your own tennis ball tracker, court homography model, or research bench
 | Repository | Focus |
 | :--- | :--- |
 | [`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai) | Twin open-source registry of 70 verified Tennis AI resources (consumer coaching apps, smart courts, AI ball machines, CV models, datasets & papers) in 6 locales. |
+| [`Spherely/awesome-badminton-ai`](https://github.com/Spherely/awesome-badminton-ai) | Sister open-source registry of 66 verified Badminton AI resources (TrackNet/MonoTrack/WASB shuttlecock tracking, CoachAI/ShuttleSet datasets & papers) in 6 locales. |
+| [`YoungGer/racket-sports-tactics-library`](https://github.com/YoungGer/racket-sports-tactics-library) | Open-source 4-sport (Tennis, Pickleball, Badminton, Table Tennis) 2D/3D tactics engine, 69 challenge lessons, and deterministic physics validator. |
 | [`ArtLabss/tennis-tracking`](https://github.com/ArtLabss/tennis-tracking) | Monocular Python HawkEye pipeline combining court detection, player tracking, and ball bounce estimation. |
 | [`yastrebksv/TrackNet`](https://github.com/yastrebksv/TrackNet) | PyTorch TrackNet implementation for high-speed small-ball heatmap tracking across broadcast & match frames. |
 | [`MaximeBataille/tennis_tracking`](https://github.com/MaximeBataille/tennis_tracking) | End-to-end tennis match player + ball detection pipeline built on court homography and TrackNet. |

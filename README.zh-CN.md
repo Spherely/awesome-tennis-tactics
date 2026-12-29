@@ -18,19 +18,20 @@
 
 ## 为什么推荐「GitHub 仓库 + 小球圈 3D 官网 + App」协同使用？
 
-| 能力维度 | GitHub README（本仓） | 小球圈 3D 战术网页端 | 小球圈 App（iOS / Android） |
+| 能力维度 | GitHub README（本仓） | 小球圈 3D 战术网页端 | 小球圈 App（iOS / Android / 鸿蒙） |
 | :--- | :--- | :--- | :--- |
-| 阅读与检索 | 静态图文 + 2D 矢量示意图 | 3D 真人动捕回放 + 实时关键词筛选 | 个人长期成长档案 |
+| 阅读与检索 | 静态图文 + 2D 矢量示意图 | 3D 真人动捕回放 + 实时关键词筛选 | 个人长期成长档案（34 语种） |
 | 步法与时间差 | 静态文字分步 | 60fps 逐拍进度条 + 分腿步时机同步 | 对应你自己的真实比赛录像 |
 | 观察视角 | 固定俯视视角 | 全场 / 底线 / 俯视多机位自由切换 | 手机单机位实战记录 |
-| 视频核对与闭环 | 开源 JSON 数据 + 教练投稿模板 | 对照典型战局预习空间与分工 | AI 自动剪掉死球回合 + AI 教练诊断 |
-| 使用门槛 | 完全开源免费（CC BY 4.0） | 网页打开即看（免登录） | [前往下载小球圈 App](https://www.playspherely.com/download/?lang=zh-Hans) |
+| 视频核对与闭环 | 开源 JSON 数据 + 教练投稿模板 | 对照典型战局 + 35+ 免费在线工具 | AI 自动剪掉死球回合 + AI 教练诊断 |
+| 使用门槛 | 完全开源免费（CC BY 4.0） | 网页打开即看（免登录） | [前往下载小球圈 App](https://www.playspherely.com/download/) |
 
 ## 快速导航
 
 - [精选 12 套战术图解卡片（静态预览）](#featured-tactics)
 - [全部 20 套战术速查表与 3D 直达链接](#all-20-tactics)
 - [实战速查手册与 AI 教练 Skill](#playbooks-and-ai-skill)
+- [免费在线挥拍工具与 2026 球拍装备研究（757 款）](#companion-tools-research)
 - [客观网球 AI 工具对照与拍摄指南](#tennis-ai-landscape)
 - [开源网球视觉追踪与动捕仓库](#open-datasets-cv)
 
@@ -297,13 +298,27 @@
 
 ---
 
+<h2 id="companion-tools-research">免费在线挥拍工具与 2026 球拍装备研究（757 款基准）</h2>
+
+看完战术可以直接配合小球圈免登录浏览器工具与 2026 年度实测装备数据（全量链接均命中 `playspherely.com/sitemap.xml`）：
+
+- **[免费挥拍运动在线工具箱（35+ 计算器与电子计分板）](https://www.playspherely.com/zh-hans/tools/)**
+- **[2026 球拍装备年度数据研究（757 款基准：319 网球拍 / 225 羽球拍 / 109 匹克球拍 / 104 网球线）](https://www.playspherely.com/zh-hans/research/racket-specs-2026/)**
+- **[网球选拍器（319 款网球拍按空拍重、硬度 RA 与挥重筛选）](https://www.playspherely.com/zh-hans/tennis/rackets/finder/)**
+- **[网球铅片配重与挥重计算器（Lead Tape Calculator）](https://www.playspherely.com/zh-hans/tools/tennis-lead-tape-calculator/)**
+- **[NTRP ↔ UTR ↔ DUPR 评级换算与自测器](https://www.playspherely.com/zh-hans/tools/tennis-rating-converter/)**
+- **[单手机球场拍摄机位计算器（Court Camera Calculator）](https://www.playspherely.com/zh-hans/tools/court-camera-calculator/)**
+- **[四大满贯 3D 球场交互浏览（Grand Slam 3D）](https://www.playspherely.com/zh-hans/tools/grand-slam-3d/)**
+
+---
+
 <h2 id="tennis-ai-landscape">网球 AI 剪辑与教学应用客观对照</h2>
 
 看完战术想对照自己的实战录像？以下是基于各产品官网与商店公开信息核验的客观能力对比（详见 [官网详尽评测指南](https://www.playspherely.com/zh-hans/guides/best-tennis-ai-apps/)）：
 
 | 产品 | 支持平台 | 核心定位 | 优势与诚实适用边界 |
 | :--- | :--- | :--- | :--- |
-| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android | AI rally auto-editing + AI stroke coaching + training profile | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
+| **[Spherely (小球圈)](https://www.playspherely.com/tennis/)** | iOS, Android, HarmonyOS (34 languages) | AI rally auto-editing + AI stroke coaching + training profile + 35+ free web tools | Covers 6 racket sports cross-platform in one workflow; not an automated line-call referee or official NTRP/UTR rating |
 | **[SwingVision](https://swing.vision/)** | iOS, iPadOS, Apple Watch, Android (13+ import) | Fence-mounted match tracking, heatmaps & live Apple Watch line calls | Deepest Apple match telemetry & line calls; live in-app recording/Watch line calls require Apple hardware |
 | **[AceCue](https://acecue.app/)** | iOS, Android | Short stroke clip AI scoring (6 strokes, top-3 fixes & drills) | Fast cross-platform stroke phase feedback; single-stroke clip focus rather than full-match rally cutting |
 | **[FormCourt](https://formcourt.com/)** | iPhone only (iOS 17+) | On-device 31-checkpoint pose scoring for serve, forehand, backhand | Published checkpoint rubric & local processing; iPhone-only with no full-match highlight cutting |
@@ -327,6 +342,8 @@
 | Repository | Focus |
 | :--- | :--- |
 | [`Spherely/awesome-tennis-ai`](https://github.com/Spherely/awesome-tennis-ai) | Twin open-source registry of 70 verified Tennis AI resources (consumer coaching apps, smart courts, AI ball machines, CV models, datasets & papers) in 6 locales. |
+| [`Spherely/awesome-badminton-ai`](https://github.com/Spherely/awesome-badminton-ai) | Sister open-source registry of 66 verified Badminton AI resources (TrackNet/MonoTrack/WASB shuttlecock tracking, CoachAI/ShuttleSet datasets & papers) in 6 locales. |
+| [`YoungGer/racket-sports-tactics-library`](https://github.com/YoungGer/racket-sports-tactics-library) | Open-source 4-sport (Tennis, Pickleball, Badminton, Table Tennis) 2D/3D tactics engine, 69 challenge lessons, and deterministic physics validator. |
 | [`ArtLabss/tennis-tracking`](https://github.com/ArtLabss/tennis-tracking) | Monocular Python HawkEye pipeline combining court detection, player tracking, and ball bounce estimation. |
 | [`yastrebksv/TrackNet`](https://github.com/yastrebksv/TrackNet) | PyTorch TrackNet implementation for high-speed small-ball heatmap tracking across broadcast & match frames. |
 | [`MaximeBataille/tennis_tracking`](https://github.com/MaximeBataille/tennis_tracking) | End-to-end tennis match player + ball detection pipeline built on court homography and TrackNet. |
