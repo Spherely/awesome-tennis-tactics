@@ -60,11 +60,13 @@ const COPY = {
     compareRows: [
       ["Reading & Search", "Static Markdown + 2D SVG", "Interactive 3D court + live search", "Full training history (34 languages)"],
       ["Player Motion & Timing", "Text shot sequence", "60fps 3D MoCap + step scrubber", "Your real match clips"],
-      ["Camera Angles", "Fixed top-down diagram", "Overview / Baseline / Overhead views", "Multi-angle phone footage"],
+      ["Camera Angles", "Fixed top-down diagram", "TV Broadcast / 3/4 Court / Top-Down", "Multi-angle phone footage"],
       ["Video & Feedback", "Pattern theory & JSON dataset", "Compare patterns + 35+ free web tools", "AI rally auto-editing + AI coaching"],
       ["Cost & Access", "Free & Open Source (CC BY 4.0)", "Free on web (no login required)", "[Download Spherely App](https://www.playspherely.com/download/)"],
     ],
     ctaBannerLine: "**[👉 Launch Interactive 3D Tactics Board (All 20 Patterns) →](https://www.playspherely.com/tactics/)**",
+    demoAlt: "Live 3D TV-Broadcast preview of the Tennis I-Formation doubles serve and net poach",
+    demoCaption: "Live 3D TV-Broadcast preview: I-Formation doubles serve & pre-planned poach — click to scrub all 20 patterns interactively.",
     navHeading: "Quick Navigation",
     navItems: [
       ["#featured-tactics", "Featured Pattern Cards (12 Shown · Static Preview)"],
@@ -137,11 +139,13 @@ const COPY = {
     compareRows: [
       ["阅读与检索", "静态图文 + 2D 矢量示意图", "3D 真人动捕回放 + 实时关键词筛选", "个人长期成长档案（34 语种）"],
       ["步法与时间差", "静态文字分步", "60fps 逐拍进度条 + 分腿步时机同步", "对应你自己的真实比赛录像"],
-      ["观察视角", "固定俯视视角", "全场 / 底线 / 俯视多机位自由切换", "手机单机位实战记录"],
+      ["观察视角", "固定俯视视角", "底线转播 / 全场斜角 / 俯视平面", "手机单机位实战记录"],
       ["视频核对与闭环", "开源 JSON 数据 + 教练投稿模板", "对照典型战局 + 35+ 免费在线工具", "AI 自动剪掉死球回合 + AI 教练诊断"],
       ["使用门槛", "完全开源免费（CC BY 4.0）", "网页打开即看（免登录）", "[前往下载小球圈 App](https://www.playspherely.com/download/)"],
     ],
     ctaBannerLine: "**[👉 立即打开在线 3D 网球战术板（全部 20 套交互回放）→](https://www.playspherely.com/zh-hans/tactics/)**",
+    demoAlt: "网球双打 I 字阵型 3D 底线转播视角动态回放预览",
+    demoCaption: "3D 底线转播视角实机预览：双打 I 字阵型发球与约定分边抢网 — 点击进入网页自由拖拽全部 20 套战术。",
     navHeading: "快速导航",
     navItems: [
       ["#featured-tactics", "精选 12 套战术图解卡片（静态预览）"],
@@ -214,11 +218,13 @@ const COPY = {
     compareRows: [
       ["閱讀與檢索", "靜態圖文 + 2D 向量示意圖", "3D 真人動捕回放 + 即時關鍵字篩選", "個人長期成長檔案（34 語種）"],
       ["步法與時間差", "靜態文字分步", "60fps 逐拍進度條 + 墊步時機同步", "對應你自己的真實比賽影片"],
-      ["觀察視角", "固定俯視視角", "全場 / 底線 / 俯視多視角切換", "單支手機實戰記錄"],
+      ["觀察視角", "固定俯視視角", "底線轉播 / 全場斜角 / 俯視平面", "單支手機實戰記錄"],
       ["影片核對與閉環", "開源 JSON 資料 + 教練投稿模板", "對照典型戰局 + 35+ 免費線上工具", "AI 自動剪除死球回合 + AI 教練回饋"],
       ["使用門檻", "完全開源免費（CC BY 4.0）", "網頁開啟即看（免登入）", "[前往下載小球圈 App](https://www.playspherely.com/download/)"],
     ],
     ctaBannerLine: "**[👉 立即開啟線上 3D 網球戰術板（全部 20 套互動回放）→](https://www.playspherely.com/zh-hant/tactics/)**",
+    demoAlt: "網球雙打 I 字陣型 3D 底線轉播視角動態回放預覽",
+    demoCaption: "3D 底線轉播視角實機預覽：雙打 I 字陣型發球與約定分邊搶網 — 點擊開啟網頁自由拖曳全部 20 套戰術。",
     navHeading: "快速導覽",
     navItems: [
       ["#featured-tactics", "精選 12 套戰術圖解卡片（靜態預覽）"],
@@ -291,11 +297,13 @@ const COPY = {
     compareRows: [
       ["閲覧と検索", "静的テキスト ＋ 2D SVG図", "3Dコート再生 ＋ ライブ検索", "個人の長期成長ログ（34 言語）"],
       ["フットワーク理解", "文字シーケンス", "60fps 3Dモーション＋コマ送り", "自身の試合映像で実行確認"],
-      ["カメラ視点", "俯瞰固定", "俯瞰 / ベースライン / 全体 切替", "スマホ1台の試合撮影映像"],
+      ["カメラ視点", "俯瞰固定", "中継視点 / 全体斜め / 真上視点", "スマホ1台の試合撮影映像"],
       ["フィードバック", "オープンJSONデータ", "試合比較 ＋ 35+ 無料Webツール", "AIラリー自動編集 ＋ AIフォーム診断"],
       ["利用条件", "オープンソース（CC BY 4.0）", "ブラウザで無料（登録不要）", "[Spherelyアプリをダウンロード](https://www.playspherely.com/download/)"],
     ],
     ctaBannerLine: "**[👉 インタラクティブ3D戦術ボードを開く（全20パターン）→](https://www.playspherely.com/ja/tactics/)**",
+    demoAlt: "テニスダブルス Iフォーメーション 3D中継視点リプレイプレビュー",
+    demoCaption: "3D 中継視点プレビュー：ダブルス Iフォーメーションのサーブ＆ポーチ — クリックして全20戦術を自在に再生。",
     navHeading: "クイックナビゲーション",
     navItems: [
       ["#featured-tactics", "注目12戦術カード（SVG図解プレビュー）"],
@@ -368,11 +376,13 @@ const COPY = {
     compareRows: [
       ["Lectura y búsqueda", "Markdown estático + SVG 2D", "Pista 3D interactiva + búsqueda en vivo", "Historial completo (34 idiomas)"],
       ["Movimiento y ritmo", "Secuencia en texto", "Captura 3D a 60fps paso a paso", "Tus propios vídeos reales de partido"],
-      ["Ángulos de cámara", "Vista cenital fija", "Vistas General / Fondo / Cenital", "Grabación con un solo teléfono"],
+      ["Ángulos de cámara", "Vista cenital fija", "Vista TV / Vista 3/4 / Cenital", "Grabación con un solo teléfono"],
       ["Análisis práctico", "Dataset JSON CC BY 4.0", "Comparar patrones + 35+ herramientas web", "Edición automática de rallies + Coach IA"],
       ["Acceso", "Código y datos abiertos", "Gratis en la web sin registro", "[Descargar Spherely App](https://www.playspherely.com/download/)"],
     ],
     ctaBannerLine: "**[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/es/tactics/)**",
+    demoAlt: "Vista previa 3D en ángulo TV de la Formación en I en dobles de tenis",
+    demoCaption: "Vista previa 3D en ángulo TV: saque y cobertura cruzada en Formación en I — haz clic para explorar los 20 patrones.",
     navHeading: "Navegación Rápida",
     navItems: [
       ["#featured-tactics", "12 Tarjetas Destacadas con Diagramas SVG"],
@@ -445,11 +455,13 @@ const COPY = {
     compareRows: [
       ["탐색 및 검색", "정적 Markdown + 2D SVG", "인터랙티브 3D 코트 + 실시간 검색", "개인 누적 훈련 기록 (34개 언어)"],
       ["풋워크 및 타이밍", "텍스트 단계 설명", "60fps 3D 모캡 + 샷별 스크러빙", "내 실제 경기 영상 검증"],
-      ["카메라 각도", "고정 탑뷰 다이어그램", "전체 / 베이스라인 / 탑뷰 전환", "원폰 실전 촬영 분석"],
+      ["카메라 각도", "고정 탑뷰 다이어그램", "중계 시점 / 전체 사선 / 탑뷰", "원폰 실전 촬영 분석"],
       ["피드백", "오픈 JSON 데이터셋", "패턴 비교 + 35+ 무료 웹 도구", "AI 랠리 자동 컷편집 + AI 코칭"],
       ["접근성", "무료 오픈소스 (CC BY 4.0)", "웹에서 바로 실행 (로그인 불필요)", "[Spherely 앱 다운로드](https://www.playspherely.com/download/)"],
     ],
     ctaBannerLine: "**[👉 인터랙티브 3D 전술 보드 실행하기 (20개 전체 패턴) →](https://www.playspherely.com/ko/tactics/)**",
+    demoAlt: "테니스 복식 I-포메이션 3D 중계 시점 리플레이 미리보기",
+    demoCaption: "3D 중계 시점 미리보기: 복식 I-포메이션 서브 & 네트 포치 — 클릭해 20개 전술을 직접 조작해 보세요.",
     navHeading: "빠른 이동",
     navItems: [
       ["#featured-tactics", "대표 전술 카드 12선 (SVG 다이어그램)"],
@@ -589,6 +601,9 @@ function renderReadme(meta) {
   lines.push(badgesLine(c.badges));
   lines.push("");
   lines.push(c.ctaBannerLine);
+  lines.push("");
+  lines.push(`<a href="${meta.hubUrl}"><img src="assets/demo-3d-tactics.gif" alt="${c.demoAlt}" width="82%" /></a>`);
+  lines.push(`<sub>${c.demoCaption}</sub>`);
   lines.push("");
   lines.push(`</div>`);
   lines.push("");

@@ -12,6 +12,9 @@ Biblioteca abierta de 20 patrones tácticos de tenis (individual y dobles) con d
 
 **[👉 Abrir Tablero Táctico 3D Interactivo (Los 20 Patrones) →](https://www.playspherely.com/es/tactics/)**
 
+<a href="https://www.playspherely.com/es/tactics/"><img src="assets/demo-3d-tactics.gif" alt="Vista previa 3D en ángulo TV de la Formación en I en dobles de tenis" width="82%" /></a>
+<sub>Vista previa 3D en ángulo TV: saque y cobertura cruzada en Formación en I — haz clic para explorar los 20 patrones.</sub>
+
 </div>
 
 ---
@@ -22,7 +25,7 @@ Biblioteca abierta de 20 patrones tácticos de tenis (individual y dobles) con d
 | :--- | :--- | :--- | :--- |
 | Lectura y búsqueda | Markdown estático + SVG 2D | Pista 3D interactiva + búsqueda en vivo | Historial completo (34 idiomas) |
 | Movimiento y ritmo | Secuencia en texto | Captura 3D a 60fps paso a paso | Tus propios vídeos reales de partido |
-| Ángulos de cámara | Vista cenital fija | Vistas General / Fondo / Cenital | Grabación con un solo teléfono |
+| Ángulos de cámara | Vista cenital fija | Vista TV / Vista 3/4 / Cenital | Grabación con un solo teléfono |
 | Análisis práctico | Dataset JSON CC BY 4.0 | Comparar patrones + 35+ herramientas web | Edición automática de rallies + Coach IA |
 | Acceso | Código y datos abiertos | Gratis en la web sin registro | [Descargar Spherely App](https://www.playspherely.com/download/) |
 

@@ -40,6 +40,7 @@ for (const item of catalog.tactics) {
 }
 
 assert.ok(fs.existsSync(path.join(repoRoot, "assets", "banner.png")), "Missing assets/banner.png");
+assert.ok(fs.existsSync(path.join(repoRoot, "assets", "demo-3d-tactics.gif")), "Missing assets/demo-3d-tactics.gif");
 
 // Verify all 12 featured tactics have full native translations in ja, es, ko
 for (const [slug, localesObj] of Object.entries(FEATURED_FULL_LOCALES)) {
@@ -61,6 +62,7 @@ for (const meta of README_META) {
   const text = fs.readFileSync(readmePath, "utf8");
   assert.ok(text.includes("playspherely.com"), `${meta.file} missing playspherely.com deep link`);
   assert.ok(text.includes("assets/banner.png"), `${meta.file} missing hero banner`);
+  assert.ok(text.includes("assets/demo-3d-tactics.gif"), `${meta.file} missing 3D tactics demo GIF`);
 
   if (meta.lang === "ja" || meta.lang === "es" || meta.lang === "ko") {
     for (const [slug, localesObj] of Object.entries(FEATURED_FULL_LOCALES)) {

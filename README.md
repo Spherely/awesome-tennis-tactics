@@ -12,6 +12,9 @@ Open-source library of 20 verified singles & doubles tennis tactics with 2D vect
 
 **[👉 Launch Interactive 3D Tactics Board (All 20 Patterns) →](https://www.playspherely.com/tactics/)**
 
+<a href="https://www.playspherely.com/tactics/"><img src="assets/demo-3d-tactics.gif" alt="Live 3D TV-Broadcast preview of the Tennis I-Formation doubles serve and net poach" width="82%" /></a>
+<sub>Live 3D TV-Broadcast preview: I-Formation doubles serve & pre-planned poach — click to scrub all 20 patterns interactively.</sub>
+
 </div>
 
 ---
@@ -22,7 +25,7 @@ Open-source library of 20 verified singles & doubles tennis tactics with 2D vect
 | :--- | :--- | :--- | :--- |
 | Reading & Search | Static Markdown + 2D SVG | Interactive 3D court + live search | Full training history (34 languages) |
 | Player Motion & Timing | Text shot sequence | 60fps 3D MoCap + step scrubber | Your real match clips |
-| Camera Angles | Fixed top-down diagram | Overview / Baseline / Overhead views | Multi-angle phone footage |
+| Camera Angles | Fixed top-down diagram | TV Broadcast / 3/4 Court / Top-Down | Multi-angle phone footage |
 | Video & Feedback | Pattern theory & JSON dataset | Compare patterns + 35+ free web tools | AI rally auto-editing + AI coaching |
 | Cost & Access | Free & Open Source (CC BY 4.0) | Free on web (no login required) | [Download Spherely App](https://www.playspherely.com/download/) |
 
